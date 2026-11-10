@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// TAM Longevity static site builder. Zero dependencies.
-// Edit _src/site.json (links, CTA target, contact, categories), _src/products.json (products)
+// TAM Longevity / CPI Longevity static site builder. Zero dependencies.
+// Edit _src/site.json (this site's links, CTA target, contact), _src/categories.json, _src/products.json (products)
 // and _src/pricing.json (Remedora costs and the price multiplier), then run:
 //   node _src/build.mjs            live build into the site root, ready for GitHub Pages
 //   node _src/build.mjs --preview  review build into _preview/, including "status": "draft" products
@@ -13,15 +13,27 @@ import { fileURLToPath } from 'url';
 const SRC = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(SRC, '..');
 const PREVIEW = process.argv.includes('--preview');
-const OUT = PREVIEW ? path.join(ROOT, '_preview') : ROOT;
-const site = JSON.parse(fs.readFileSync(path.join(SRC, 'site.json'), 'utf8'));
+// --site <folder> builds another brand from the same catalog (for example ../cpi-longevity).
+// That folder holds its own site.json, legal/*.md, assets/ (theme CSS, logo, photos) and output.
+const siteArg = process.argv.indexOf('--site');
+const SITE_DIR = siteArg > 0 ? path.resolve(process.argv[siteArg + 1]) : ROOT;
+const OTHER_SITE = SITE_DIR !== ROOT;
+const OUT = PREVIEW ? path.join(SITE_DIR, '_preview') : SITE_DIR;
+const site = JSON.parse(fs.readFileSync(OTHER_SITE ? path.join(SITE_DIR, 'site.json') : path.join(SRC, 'site.json'), 'utf8'));
+const LEGAL_DIR = OTHER_SITE ? path.join(SITE_DIR, 'legal') : path.join(SRC, 'legal');
+const sharedCategories = JSON.parse(fs.readFileSync(path.join(SRC, 'categories.json'), 'utf8'));
 const allProducts = JSON.parse(fs.readFileSync(path.join(SRC, 'products.json'), 'utf8'));
 const pricing = JSON.parse(fs.readFileSync(path.join(SRC, 'pricing.json'), 'utf8'));
 const faqData = JSON.parse(fs.readFileSync(path.join(SRC, 'faq.json'), 'utf8'));
 const YEAR = new Date().getFullYear();
 
+// A site can set "liveProducts" (a list of slugs) to choose its own live products; otherwise products.json decides.
+const statusOf = (p) => (site.liveProducts ? (site.liveProducts.includes(p.slug) ? 'live' : 'draft') : p.status);
+allProducts.forEach((p) => { p.status = statusOf(p); });
+// A site can describe its own photos ("photoAlts": { "<photo>": "alt text" }).
+const alt = (photo, fallback) => site.photoAlts?.[photo] ?? fallback;
 const products = allProducts.filter((p) => PREVIEW || p.status !== 'draft');
-const categories = site.categories
+const categories = sharedCategories
   .map((c) => ({ ...c, items: products.filter((p) => p.group === c.slug) }))
   .filter((c) => c.items.length);
 const catOf = (p) => categories.find((c) => c.slug === p.group);
@@ -96,6 +108,7 @@ function priceTable(s, caption) {
 const cta = (r, label = site.assessmentLabel, cls = '') =>
   `<a class="btn btn-gold ${cls}" href="${r}${site.assessmentUrl}">${label}${icon('arrow')}</a>`;
 const write = (rel, html) => {
+  html = html.split('{brand}').join(site.siteName);
   const out = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, html);
@@ -113,7 +126,7 @@ function head({ title, desc, r, canonical }) {
 <title>${title}</title>
 <meta name="description" content="${desc}">
 ${site.noindex ? '<meta name="robots" content="noindex, nofollow">\n' : ''}<link rel="canonical" href="${site.baseUrl}/${canonical}">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="${site.themeColor}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${site.siteName}">
 <meta property="og:title" content="${title}">
@@ -126,8 +139,8 @@ ${site.noindex ? '<meta name="robots" content="noindex, nofollow">\n' : ''}<link
 <link rel="manifest" href="${r}site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${r}assets/css/site.css">
+<link href="${site.fontsHref || 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap'}" rel="stylesheet">
+<link rel="stylesheet" href="${r}assets/css/site.css">${site.themeCss ? `\n<link rel="stylesheet" href="${r}assets/css/${site.themeCss}">` : ''}
 <script src="${r}assets/js/site.js" defer></script>
 </head>`;
 }
@@ -143,7 +156,7 @@ function header(r, localAnchors, active = '') {
   return `<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="logo" href="${r}" aria-label="TAM Longevity home"><img src="${r}assets/brand/tam-longevity-logo-gold.svg" alt="TAM Longevity" width="140" height="60"></a>
+    <a class="logo" href="${r}" aria-label="{brand} home"><img src="${r}assets/brand/${site.logo}" alt="{brand}" width="${site.logoWidth}" height="${site.logoHeight}"></a>
     <nav class="nav" id="site-nav" aria-label="Main">
       ${site.nav.map((n) => `<a href="${link(n)}">${n.label}</a>`).join('\n      ')}
     </nav>
@@ -190,7 +203,7 @@ function footer(r) {
   return `<footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <img src="${r}assets/brand/tam-longevity-logo-gold.svg" alt="TAM Longevity" width="150" height="64" loading="lazy">
+      <img src="${r}assets/brand/${site.logo}" alt="{brand}" width="${site.footerLogoWidth || 150}" height="${site.footerLogoHeight || 64}" loading="lazy">
       <p>Personalized online care with licensed healthcare providers.</p>
       ${contact ? `<ul class="footer-contact">${contact}</ul>` : ''}
     </div>
@@ -296,7 +309,7 @@ function isiBody(p) {
       <p>${i.pregnancy}</p>
       ${i.tellProvider ? `<p>${i.tellProvider}</p>` : ''}
       <p>This is a summary, not a complete list of risks. Your prescribing provider and dispensing pharmacist should review the full safety information relevant to your treatment.</p>
-      <p class="isi-report"><strong>To report a side effect,</strong> contact your care team or call TAM Longevity at <a href="tel:${site.contact.phone.replace(/[^0-9]/g, '')}">${site.contact.phone}</a>. For a medical emergency, call 911.</p>
+      <p class="isi-report"><strong>To report a side effect,</strong> contact your care team or call {brand} at <a href="tel:${site.contact.phone.replace(/[^0-9]/g, '')}">${site.contact.phone}</a>. For a medical emergency, call 911.</p>
       <p>${i.closing ? i.closing + ' ' : ''}You are encouraged to report negative side effects of prescription drugs to the FDA. Visit <a href="https://www.fda.gov/medwatch" rel="noopener">www.fda.gov/medwatch</a> or call 1-800-FDA-1088.</p>`;
 }
 
@@ -375,7 +388,7 @@ function productPage(p) {
   <div class="wrap hero-grid">
     <div class="hero-media reveal">${vial(p)}</div>
     <div class="hero-copy">
-      <p class="eyebrow">TAM Longevity</p>
+      <p class="eyebrow">{brand}</p>
       <h1>${title(p)}</h1>
       <p class="hero-sub">${p.category}</p>
       <p class="hero-intro">${p.heroIntro}</p>
@@ -400,7 +413,7 @@ function productPage(p) {
 ${p.formulas ? formulaSection(p) : ""}
 <section class="section included">
   <div class="wrap">
-    <h2 class="center reveal">What&rsquo;s Included With TAM Longevity</h2>
+    <h2 class="center reveal">What&rsquo;s Included With {brand}</h2>
     <ul class="cards4">
       ${included.map(([ic, h, t]) => `<li class="card reveal">${icon(ic, 'card-ico')}<div><h3>${h}</h3><p>${t}</p></div></li>`).join('\n      ')}
     </ul>
@@ -419,9 +432,9 @@ ${p.administration ? `<section class="section admin">
 <section class="section why">
   <div class="wrap">
     <div class="why-card reveal">
-      <picture class="why-img"><img src="../assets/img/${p.photo}-1024.webp" srcset="../assets/img/${p.photo}-640.webp 640w, ../assets/img/${p.photo}-1024.webp 1024w, ../assets/img/${p.photo}-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" alt="${p.photoAlt}" width="1024" height="576" loading="lazy"></picture>
+      <picture class="why-img"><img src="../assets/img/${p.photo}-1024.webp" srcset="../assets/img/${p.photo}-640.webp 640w, ../assets/img/${p.photo}-1024.webp 1024w, ../assets/img/${p.photo}-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" alt="${alt(p.photo, p.photoAlt)}" width="1024" height="576" loading="lazy"></picture>
       <div class="why-copy">
-        <p class="eyebrow">Why TAM Longevity</p>
+        <p class="eyebrow">Why {brand}</p>
         <h2>A Trusted Partner in Your Health Journey.</h2>
         <ul class="checks">
           <li>${icon('check')}Care from licensed U.S. healthcare providers</li>
@@ -462,7 +475,7 @@ ${ctaBand('../', 'Your Care Starts Here.', p.ctaSub, site.assessmentLabel, 'Pres
   <div class="isi-tray-body" id="isi-tray-body" hidden>${isiBody(p)}</div>
 </aside>`;
   write(`${p.slug}/index.html`, page({
-    title: `${title(p)} | TAM Longevity`,
+    title: `${title(p)} | {brand}`,
     desc: p.desc || `Explore ${title(p).toLowerCase()} for ${catOf(p).descPhrase} with a licensed healthcare provider. Prescription required. Not FDA-approved.`,
     depth: 1,
     canonical: `${p.slug}/`,
@@ -502,13 +515,13 @@ const SHIP_FAQ = { q: 'Where is my medication shipped from?', a: 'If prescribed,
 const RX_FAQ = { q: 'How is the medication prescribed?', a: 'You complete a secure online health assessment. A licensed healthcare provider reviews your information and, if treatment is appropriate, issues a prescription written for you.' };
 const SUPPORT_FAQ = { q: 'What kind of support will I receive during treatment?', a: 'Your care team is available for treatment-related questions and follow-up care throughout your program, and your provider can adjust your plan as needed.' };
 
-function whyBlock(r, heading, photo = 'couple-hub', alt = 'Smiling active middle-aged couple outdoors') {
+function whyBlock(r, heading, photo = 'couple-hub', photoAlt = 'Smiling active middle-aged couple outdoors') {
   return `<section class="section why hub-why">
   <div class="wrap">
     <div class="why-card reveal">
-      <picture class="why-img"><img src="${r}assets/img/${photo}-1024.webp" srcset="${r}assets/img/${photo}-640.webp 640w, ${r}assets/img/${photo}-1024.webp 1024w, ${r}assets/img/${photo}-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 40vw" alt="${alt}" width="1024" height="576" loading="lazy"></picture>
+      <picture class="why-img"><img src="${r}assets/img/${photo}-1024.webp" srcset="${r}assets/img/${photo}-640.webp 640w, ${r}assets/img/${photo}-1024.webp 1024w, ${r}assets/img/${photo}-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 40vw" alt="${alt(photo, photoAlt)}" width="1024" height="576" loading="lazy"></picture>
       <div class="why-copy">
-        <p class="eyebrow">Why TAM Longevity</p>
+        <p class="eyebrow">Why {brand}</p>
         <h2>${heading}</h2>
       </div>
       <ul class="checks checks-detail">
@@ -591,11 +604,11 @@ function homePage() {
     .join('\n    ');
   const names = categories.map((c) => c.name.toLowerCase());
   const faqs = [
-    { q: 'What treatments does TAM Longevity offer?', a: `TAM Longevity offers online evaluations for prescription treatment options in ${listOf(names)}. Every treatment requires a prescription from a licensed healthcare provider, who determines whether it is appropriate for you.` },
+    { q: 'What treatments does {brand} offer?', a: `{brand} offers online evaluations for prescription treatment options in ${listOf(names)}. Every treatment requires a prescription from a licensed healthcare provider, who determines whether it is appropriate for you.` },
     { q: 'Are compounded medications FDA-approved?', a: 'No. Compounded medications are not FDA-approved, and the FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. Compounded medications are prepared by a licensed pharmacy for an individual patient based on a valid prescription.' },
     RX_FAQ,
     SHIP_FAQ,
-    { q: 'Which states do you serve?', a: 'TAM Longevity serves patients in all 50 U.S. states through its network of licensed healthcare providers and pharmacy partners. Some treatments are not available in every state; any state limits are shown on the treatment page.' },
+    { q: 'Which states do you serve?', a: '{brand} serves patients in all 50 U.S. states through its network of licensed healthcare providers and pharmacy partners. Some treatments are not available in every state; any state limits are shown on the treatment page.' },
     { q: 'How much does it cost?', a: 'Starting prices are shown above and on each treatment page. Final pricing is confirmed with you before you are charged. No insurance is required.' },
     SUPPORT_FAQ
   ];
@@ -603,9 +616,9 @@ function homePage() {
 <section class="home-hero" data-sticky-after>
   <div class="wrap home-hero-grid">
     <div class="home-hero-copy">
-      <p class="eyebrow">TAM Longevity</p>
-      <h1>Personalized Care.<span>Licensed Providers.</span></h1>
-      <p class="hero-intro">Explore ${names.length > 1 ? `${count} prescription treatment options across ${names.length} areas of care` : `prescription treatment options for ${names[0]}`}, with licensed healthcare providers, personalized care, and ongoing support, all online.</p>
+      <p class="eyebrow">${site.homeEyebrow || '{brand}'}</p>
+      <h1>${site.homeTitle || 'Personalized Care.'}<span>${site.homeTitleSpan || 'Licensed Providers.'}</span></h1>
+      <p class="hero-intro">${site.homeIntroLead ? site.homeIntroLead + ' ' : ''}Explore ${names.length > 1 ? `${count} prescription treatment options across ${names.length} areas of care` : `prescription treatment options for ${names[0]}`}${site.homeIntroLead ? ', with personalized care and ongoing support, all online' : ', with licensed healthcare providers, personalized care, and ongoing support, all online'}.</p>
       <div class="home-hero-cta">${cta('', 'Get Started')}<a class="btn btn-ghost" href="#treatments">Browse Treatments</a></div>
       <ul class="hero-points">
         <li>${icon('check')}Licensed U.S. providers</li>
@@ -613,7 +626,7 @@ function homePage() {
         <li>${icon('check')}Shipped from licensed U.S. pharmacies</li>
       </ul>
     </div>
-    <picture class="home-hero-img reveal"><img src="assets/img/home-hero-1024.webp" srcset="assets/img/home-hero-640.webp 640w, assets/img/home-hero-1024.webp 1024w, assets/img/home-hero-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" alt="${site.homeHeroAlt}" width="1024" height="768" fetchpriority="high"></picture>
+    <picture class="home-hero-img reveal"><img src="assets/img/home-hero-1024.webp" srcset="assets/img/home-hero-640.webp 640w, assets/img/home-hero-1024.webp 1024w, assets/img/home-hero-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" alt="${alt('home-hero', site.homeHeroAlt)}" width="1024" height="768" fetchpriority="high"></picture>
   </div>
 </section>
 
@@ -640,7 +653,7 @@ ${ctaBand('', 'Start Your Journey Today.', 'Complete a medical assessment to exp
 `;
   const bar = `<div class="sticky-cta" id="sticky-cta" aria-hidden="true">${cta('', site.assessmentLabel, 'btn-block')}</div>`;
   write('index.html', page({
-    title: 'TAM Longevity | Personalized Care With Licensed Providers',
+    title: '{brand} | Personalized Care With Licensed Providers',
     desc: `Prescription treatment options in ${listOf(names)}, with licensed healthcare providers, personalized care, and ongoing support. Prescription required.`,
     depth: 0,
     canonical: '',
@@ -670,7 +683,7 @@ function categoryPage(c) {
   const body = `
 <section class="hub-hero">
   <div class="wrap center">
-    <p class="eyebrow">TAM Longevity</p>
+    <p class="eyebrow">{brand}</p>
     <h1>${c.heroTitle}<span>${c.heroSpan}</span></h1>
     <p class="hero-intro">${c.intro}</p>
   </div>
@@ -692,7 +705,7 @@ ${ctaBand(r, 'Start Your Journey Today.', 'Complete a medical assessment to expl
 `;
   const bar = `<div class="sticky-cta" id="sticky-cta" aria-hidden="true">${cta(r, site.assessmentLabel, 'btn-block')}</div>`;
   write(`${c.slug}/index.html`, page({
-    title: `${c.name} | TAM Longevity`,
+    title: `${c.name} | {brand}`,
     desc: `${c.intro} Prescription required.`,
     depth: 1,
     canonical: `${c.slug}/`,
@@ -707,7 +720,7 @@ ${ctaBand(r, 'Start Your Journey Today.', 'Complete a medical assessment to expl
 // ---------- simple content pages ----------
 function simplePage(slug, title, eyebrow, html, desc) {
   write(`${slug}/index.html`, page({
-    title: `${title} | TAM Longevity`,
+    title: `${title} | {brand}`,
     desc,
     depth: 1,
     canonical: `${slug}/`,
@@ -725,12 +738,14 @@ ${ctaBand('../', 'Your Care Starts Here.', 'Explore treatment options with a lic
 
 const soon = (what) => `<div class="placeholder"><p>${what}</p></div>`;
 
+// Another brand shares this site's base stylesheet and script; its theme CSS layers on top.
+if (OTHER_SITE) for (const f of ['assets/css/site.css', 'assets/js/site.js']) fs.cpSync(path.join(ROOT, f), path.join(SITE_DIR, f));
 if (PREVIEW) {
   // The review build is self-contained: copy the static files next to the generated pages.
   // Empty the folder rather than deleting it, so a local server running inside it keeps working.
   fs.mkdirSync(OUT, { recursive: true });
   for (const f of fs.readdirSync(OUT)) fs.rmSync(path.join(OUT, f), { recursive: true, force: true });
-  for (const f of ["assets", "site.webmanifest"]) fs.cpSync(path.join(ROOT, f), path.join(OUT, f), { recursive: true });
+  for (const f of ["assets", "site.webmanifest"]) fs.cpSync(path.join(SITE_DIR, f), path.join(OUT, f), { recursive: true });
 }
 homePage();
 categories.filter((c) => !isSingle(c)).forEach(categoryPage);
@@ -739,19 +754,19 @@ simplePage('get-started', 'Online Assessment', 'Get Started',
   `<p class="lead">Our secure online health assessment is being finalized and will open here soon.</p>
     <p>When it opens, you will answer questions about your medical history, current medications, and health goals. A licensed healthcare provider will review your information and determine whether treatment is appropriate.</p>
     <div class="chooser">${products.map((p) => `<a class="chooser-item" href="../${p.slug}/"><span>${title(p)}</span>${icon('arrow')}</a>`).join('')}</div>`,
-  'Start your TAM Longevity online health assessment.');
-simplePage('about', 'About TAM Longevity', 'About',
-  `<p class="lead">TAM Longevity is an online healthcare platform that connects patients with licensed medical providers for personalized medical evaluations, treatment options, and ongoing care.</p>
+  'Start your {brand} online health assessment.');
+simplePage('about', 'About {brand}', 'About',
+  `<p class="lead">{brand} is an online healthcare platform that connects patients with licensed medical providers for personalized medical evaluations, treatment options, and ongoing care.</p>
     <p>When medically appropriate, prescription medications may be dispensed and shipped directly to patients by licensed U.S. pharmacies.</p>
     <h2>Our Network</h2>
     <ul class="about-list">
-      <li><strong>Provider network.</strong> TAM Longevity works with <a href="https://locumtele.org/" rel="noopener" target="_blank">LocumTele</a>, a healthcare provider network that connects patients with licensed medical professionals for telehealth evaluations and treatment planning. Prescribing decisions are made independently by licensed healthcare providers based on each patient's medical needs.</li>
+      <li><strong>Provider network.</strong> {brand} works with <a href="https://locumtele.org/" rel="noopener" target="_blank">LocumTele</a>, a healthcare provider network that connects patients with licensed medical professionals for telehealth evaluations and treatment planning. Prescribing decisions are made independently by licensed healthcare providers based on each patient's medical needs.</li>
       <li><strong>Pharmacy partners.</strong> Prescriptions are fulfilled by licensed U.S. pharmacy partners, including <a href="https://rushpharmacy.com/" rel="noopener" target="_blank">Rush Pharmacy</a> and <a href="https://epiqscripts.com/" rel="noopener" target="_blank">Epiq Scripts</a>. The dispensing pharmacy may vary based on your location, medication availability, and applicable state requirements.</li>
-      <li><strong>Where we serve.</strong> TAM Longevity serves patients in all 50 U.S. states through its network of licensed healthcare providers and pharmacy partners. Specific treatments and medications may not be available in every state.</li>
+      <li><strong>Where we serve.</strong> {brand} serves patients in all 50 U.S. states through its network of licensed healthcare providers and pharmacy partners. Specific treatments and medications may not be available in every state.</li>
     </ul>
     <h2>Contact</h2>
     <p>${site.legalName}<br>${site.contact.address}<br><a href="tel:${site.contact.phone.replace(/[^0-9]/g, '')}">${site.contact.phone}</a><br><a href="mailto:${site.contact.email}">${site.contact.email}</a></p>`,
-  'About TAM Longevity: online medical evaluations with licensed providers and licensed U.S. pharmacy partners.');
+  'About {brand}: online medical evaluations with licensed providers and licensed U.S. pharmacy partners.');
 // Legal pages from _src/legal/<slug>.md
 //   "## " heading, "- " bullet, "!! " draft banner, "@@ a | b" address block,
 //   [BRACKETED NOTES] shown as highlighted draft notes while site.draft is true, removed otherwise.
@@ -779,21 +794,21 @@ function legalHtml(md) {
   return out.join('\n    ');
 }
 site.legal.forEach((l) => {
-  const md = fs.readFileSync(path.join(SRC, 'legal', `${l.slug}.md`), 'utf8');
+  const md = fs.readFileSync(path.join(LEGAL_DIR, `${l.slug}.md`), 'utf8');
   simplePage(l.slug, l.label, 'Legal', `<div class="legal">${legalHtml(md)}</div>`, `${site.legalName} ${l.label}.`);
 });
 
 // Full FAQ page from _src/faq.json
 simplePage('faq', 'Frequently Asked Questions', 'FAQ',
-  `<p class="lead">Find answers to common questions about TAM Longevity, our medical services, prescriptions, shipping, and patient support.</p>
+  `<p class="lead">Find answers to common questions about {brand}, our medical services, prescriptions, shipping, and patient support.</p>
     <nav class="faq-jump" aria-label="FAQ topics">${faqData.map((c, i) => `<a href="#topic-${i + 1}">${c.title}</a>`).join('')}</nav>
     ${faqData.map((c, i) => `<section class="faq-topic" id="topic-${i + 1}"><h2>${c.title}</h2>
     <div class="faq-list">${c.items.map((f) => `<details class="faq"><summary>${f.q}${icon('chevron')}</summary><div class="faq-a">${f.a.map((x) => (x.startsWith('<ol') ? x : `<p>${x}</p>`)).join('').replaceAll('{r}', '../')}</div></details>`).join('')}</div></section>`).join('\n    ')}`,
-  'Answers to common questions about TAM Longevity, prescriptions, shipping, billing, and our provider and pharmacy network.');
+  'Answers to common questions about {brand}, prescriptions, shipping, billing, and our provider and pharmacy network.');
 
 // 404 uses absolute paths because it can be served from any depth.
 write('404.html', page({
-  title: 'Page Not Found | TAM Longevity',
+  title: 'Page Not Found | {brand}',
   desc: 'Page not found.',
   depth: 0,
   canonical: '404.html',

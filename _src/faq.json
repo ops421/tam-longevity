@@ -1,25 +1,25 @@
 [
   {
-    "title": "About TAM Longevity",
+    "title": "About {brand}",
     "items": [
       {
-        "q": "What is TAM Longevity?",
+        "q": "What is {brand}?",
         "a": [
-          "TAM Longevity is an online healthcare platform that connects patients with licensed medical providers for personalized medical evaluations, treatment options, and ongoing care.",
+          "{brand} is an online healthcare platform that connects patients with licensed medical providers for personalized medical evaluations, treatment options, and ongoing care.",
           "When medically appropriate, prescription medications may be dispensed and shipped directly to patients by licensed U.S. pharmacies."
         ]
       },
       {
-        "q": "How does TAM Longevity work?",
+        "q": "How does {brand} work?",
         "a": [
           "Getting started is simple:",
           "<ol><li><strong>Complete Your Health Assessment:</strong> Provide information about your medical history, current medications, and health concerns.</li><li><strong>Connect With a Provider:</strong> A licensed healthcare provider reviews your information and determines whether treatment is appropriate.</li><li><strong>Receive Your Treatment Plan:</strong> Your provider discusses available options, potential risks, and recommended follow-up care.</li><li><strong>Receive Your Medication:</strong> If prescribed, medication is dispensed by a licensed pharmacy and shipped where permitted by law.</li></ol>"
         ]
       },
       {
-        "q": "What types of treatments does TAM Longevity offer?",
+        "q": "What types of treatments does {brand} offer?",
         "a": [
-          "TAM Longevity provides access to medical evaluations and treatment options in select areas of health and wellness.",
+          "{brand} provides access to medical evaluations and treatment options in select areas of health and wellness.",
           "Available treatments are listed on our website and may change as additional services become available.",
           "All prescription treatments require evaluation and authorization by a licensed healthcare provider."
         ]
@@ -41,7 +41,7 @@
       {
         "q": "Do I need health insurance?",
         "a": [
-          "Health insurance is not required to use TAM Longevity.",
+          "Health insurance is not required to use {brand}.",
           "You can review applicable pricing and payment terms before completing your purchase."
         ]
       },
@@ -67,7 +67,7 @@
       {
         "q": "Are the medications FDA-approved?",
         "a": [
-          "No. The medications currently offered through TAM Longevity are compounded medications, which are not FDA-approved. The FDA does not review compounded medications for safety, effectiveness, or quality before marketing.",
+          "No. The medications currently offered through {brand} are compounded medications, which are not FDA-approved. The FDA does not review compounded medications for safety, effectiveness, or quality before marketing.",
           "Compounded medications are not FDA-approved generic equivalents of any brand-name medication.",
           "The regulatory status of each medication is identified in its product information."
         ]
@@ -188,7 +188,7 @@
       {
         "q": "How do I request a refund?",
         "a": [
-          "Contact TAM Longevity customer support with your order number, purchase date, and a description of the issue.",
+          "Contact {brand} customer support with your order number, purchase date, and a description of the issue.",
           "Supporting photographs or additional documentation may be requested.",
           "Refund requests are reviewed individually in accordance with our Refund Policy."
         ]
@@ -208,14 +208,14 @@
       {
         "q": "What states do we serve?",
         "a": [
-          "TAM Longevity serves patients in all 50 U.S. states through its network of licensed healthcare providers and pharmacy partners.",
+          "{brand} serves patients in all 50 U.S. states through its network of licensed healthcare providers and pharmacy partners.",
           "Specific treatments and medications may not be available in every state. All services are subject to medical eligibility and applicable state laws."
         ]
       },
       {
         "q": "Who are our pharmacies?",
         "a": [
-          "TAM Longevity works with licensed U.S. pharmacy partners, including <strong>Rush Pharmacy</strong> and <strong>Epiq Scripts</strong>, to fulfill prescriptions.",
+          "{brand} works with licensed U.S. pharmacy partners, including <strong>Rush Pharmacy</strong> and <strong>Epiq Scripts</strong>, to fulfill prescriptions.",
           "The dispensing pharmacy may vary based on the patient's location, medication availability, and applicable state requirements.",
           "Learn more: <a href=\"https://rushpharmacy.com/\" rel=\"noopener\" target=\"_blank\">rushpharmacy.com</a> and <a href=\"https://epiqscripts.com/\" rel=\"noopener\" target=\"_blank\">epiqscripts.com</a>"
         ]
@@ -223,7 +223,7 @@
       {
         "q": "Who is our provider network?",
         "a": [
-          "TAM Longevity works with <strong>LocumTele</strong>, a healthcare provider network that connects patients with licensed medical professionals for telehealth evaluations and treatment planning.",
+          "{brand} works with <strong>LocumTele</strong>, a healthcare provider network that connects patients with licensed medical professionals for telehealth evaluations and treatment planning.",
           "Prescribing decisions are made independently by licensed healthcare providers based on each patient's medical needs.",
           "Learn more: <a href=\"https://locumtele.org/\" rel=\"noopener\" target=\"_blank\">locumtele.org</a>"
         ]

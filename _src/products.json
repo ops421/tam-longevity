@@ -77,7 +77,7 @@
       },
       {
         "q": "Do I need insurance?",
-        "a": "Insurance is not required to begin the TAM Longevity evaluation process."
+        "a": "Insurance is not required to begin the {brand} evaluation process."
       },
       {
         "q": "Who dispenses my medication?",
@@ -264,7 +264,7 @@
     "name": "Tirzepatide",
     "fullName": "Compounded Tirzepatide",
     "category": "Individualized Weight Management Care",
-    "heroIntro": "Explore compounded tirzepatide as a potential treatment option with licensed healthcare providers through TAM Longevity.",
+    "heroIntro": "Explore compounded tirzepatide as a potential treatment option with licensed healthcare providers through {brand}.",
     "cardBlurb": "A dual-acting treatment option that may support weight management when prescribed by a licensed provider.",
     "vialLabel": [
       "Tirzepatide",
@@ -402,7 +402,7 @@
     "fullName": "Compounded Tirzepatide",
     "formName": "Oral Rapid Dissolving Tablets",
     "category": "Needle-Free Individualized Weight Management",
-    "heroIntro": "Explore compounded tirzepatide in an oral rapid dissolving tablet as a potential needle-free treatment option with licensed healthcare providers through TAM Longevity.",
+    "heroIntro": "Explore compounded tirzepatide in an oral rapid dissolving tablet as a potential needle-free treatment option with licensed healthcare providers through {brand}.",
     "cardBlurb": "A needle-free, dual-acting option that may support weight management when prescribed by a licensed provider.",
     "vialLabel": [
       "Tirzepatide",
@@ -996,7 +996,8 @@
       ],
       "common": "nausea, flushing, injection-site reactions, headache, and vomiting.",
       "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. Stop use and contact your provider if you become pregnant.",
-      "tellProvider": "Tell your provider about all medical conditions and medications, including blood pressure or heart problems. PT-141 can slow the absorption of some medications taken by mouth, including naltrexone."
+      "tellProvider": "Tell your provider about all medical conditions and medications, including blood pressure or heart problems. PT-141 can slow the absorption of some medications taken by mouth, including naltrexone.",
+      "subject": "PT-141"
     },
     "faqs": [
       {
