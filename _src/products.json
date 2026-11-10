@@ -30,8 +30,8 @@
       "Compounded semaglutide is not FDA-approved and is not an FDA-approved generic equivalent of any brand-name medication.",
       "Your provider will determine whether this treatment is medically appropriate for you."
     ],
-    "photo": "couple-sema",
-    "photoAlt": "Smiling middle-aged couple outdoors in warm sunlight",
+    "photo": "wm-sema",
+    "photoAlt": "Smiling woman holding a coffee mug on a sunny backyard patio",
     "isi": {
       "boxed": "In studies in rodents, semaglutide caused thyroid C-cell tumors. It is not known whether semaglutide causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans. Do not use semaglutide if you or any of your family members have ever had MTC, or if you have Multiple Endocrine Neoplasia syndrome type 2 (MEN 2). Tell your healthcare provider right away if you develop a lump or swelling in your neck, hoarseness, trouble swallowing, or shortness of breath.",
       "doNotUse": [
@@ -53,7 +53,10 @@
       ],
       "common": "nausea, vomiting, diarrhea, constipation, abdominal pain, headache, fatigue, upset stomach, dizziness, bloating, belching, gas, and heartburn.",
       "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. Semaglutide may harm an unborn baby.",
-      "tellProvider": "Tell your provider about all medical conditions and medications, including any history of diabetic retinopathy, planned procedures requiring anesthesia or deep sedation, pregnancy, or breastfeeding."
+      "tellProvider": "Tell your provider about all medical conditions and medications, including any history of diabetic retinopathy, planned procedures requiring anesthesia or deep sedation, pregnancy, or breastfeeding.",
+      "boxedTitle": "Warning: Risk of Thyroid C-Cell Tumors",
+      "traySummary": "Boxed warning: risk of thyroid C-cell tumors.",
+      "closing": "Tell your provider about all medicines you take, including insulin or sulfonylureas."
     },
     "faqs": [
       {
@@ -127,6 +130,133 @@
       "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
       "Compounded products may have different concentrations. Always follow the exact instructions on your prescription label. Do not substitute syringe units for milligrams without confirming the conversion with your pharmacist."
     ],
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "group": "weight-management",
+    "form": "injection",
+    "status": "live"
+  },
+  {
+    "slug": "semaglutide-oral",
+    "status": "draft",
+    "group": "weight-management",
+    "form": "rdt",
+    "name": "Semaglutide",
+    "fullName": "Compounded Semaglutide",
+    "formName": "Oral Rapid Dissolving Tablets",
+    "category": "Needle-Free Medical Weight Management",
+    "heroIntro": "Explore compounded semaglutide in an oral rapid dissolving tablet as a potential needle-free treatment option, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A needle-free GLP-1 option that may support weight management when prescribed by a licensed provider.",
+    "vialLabel": [
+      "Semaglutide",
+      "Oral Tablets"
+    ],
+    "pricingKey": "semaglutide-oral",
+    "what": [
+      "Semaglutide is a glucagon-like peptide-1 (GLP-1) receptor agonist that acts on receptors involved in appetite regulation and blood glucose control.",
+      "Compounded semaglutide oral rapid dissolving tablets are a prescription medication prepared by a licensed compounding pharmacy for an individual patient, in a tablet designed to dissolve in the mouth rather than be injected.",
+      "Compounded semaglutide is not FDA-approved and is not an FDA-approved generic equivalent of any brand-name medication.",
+      "Your provider will determine whether this treatment, and this dosage form, is medically appropriate for you."
+    ],
+    "photo": "wm-sema-oral",
+    "photoAlt": "Two smiling women friends walking together on a sunny neighborhood street",
+    "isi": {
+      "boxed": "In studies in rodents, semaglutide caused thyroid C-cell tumors. It is not known whether semaglutide causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans. Do not use semaglutide if you or any of your family members have ever had MTC, or if you have Multiple Endocrine Neoplasia syndrome type 2 (MEN 2). Tell your healthcare provider right away if you develop a lump or swelling in your neck, hoarseness, trouble swallowing, or shortness of breath.",
+      "doNotUse": [
+        "You or a family member have ever had medullary thyroid carcinoma (MTC), or you have Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).",
+        "You have had a serious allergic reaction to semaglutide or any of the ingredients in your medication.",
+        "You are using another product that contains semaglutide or another GLP-1 receptor agonist."
+      ],
+      "serious": [
+        "Inflammation of the pancreas (pancreatitis). Stop using and call your provider right away if you have severe stomach pain that will not go away, with or without vomiting.",
+        "Gallbladder problems, including gallstones.",
+        "Low blood sugar (hypoglycemia), particularly when used with insulin or a sulfonylurea.",
+        "Kidney problems, including kidney failure, which can be caused by dehydration from nausea, vomiting, or diarrhea.",
+        "Severe gastrointestinal reactions.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash.",
+        "Changes in vision in people with type 2 diabetes.",
+        "Increased heart rate.",
+        "Depression or thoughts of suicide. Call your provider right away if you have new or worsening mood changes.",
+        "Food or liquid getting into the lungs during surgery or procedures that use anesthesia or deep sedation. Tell all of your providers that you use semaglutide before any procedure."
+      ],
+      "common": "nausea, vomiting, diarrhea, constipation, abdominal pain, headache, fatigue, upset stomach, dizziness, bloating, belching, gas, and heartburn.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. Semaglutide may harm an unborn baby.",
+      "tellProvider": "Tell your provider about all medical conditions and medications, including any history of diabetic retinopathy, planned procedures requiring anesthesia or deep sedation, pregnancy, or breastfeeding.",
+      "boxedTitle": "Warning: Risk of Thyroid C-Cell Tumors",
+      "traySummary": "Boxed warning: risk of thyroid C-cell tumors.",
+      "closing": "Tell your provider about all medicines you take, including insulin or sulfonylureas."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded oral semaglutide FDA-approved?",
+        "a": "No. Compounded semaglutide oral rapid dissolving tablets are not FDA-approved and have not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "How is the oral tablet different from the injection?",
+        "a": "Both contain semaglutide. The oral rapid dissolving tablet is taken by mouth instead of by injection. Medication taken by mouth may be absorbed differently than an injection, so your provider will choose the form and dose that fits your medical needs."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Can my dosage change?",
+        "a": "Your provider may adjust your dosage based on your medical circumstances and response to treatment. Never change your dose without provider instructions."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, medications, and weight management goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "administration": [
+      "Compounded semaglutide oral rapid dissolving tablets are placed in the mouth and allowed to dissolve, according to the instructions on your prescription label. They are commonly prescribed for daily use.",
+      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, timing, and whether to take the tablet with or without food.",
+      "Do not chew or swallow the tablet whole unless your instructions say to. Do not take more than one tablet at a time or change your schedule without talking to your provider."
+    ],
     "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider."
   },
   {
@@ -160,8 +290,8 @@
       "Compounded tirzepatide is not FDA-approved and is not an FDA-approved generic equivalent of a brand-name medication.",
       "Your provider will evaluate whether treatment is appropriate based on your medical history and individual needs."
     ],
-    "photo": "couple-tirz",
-    "photoAlt": "Smiling middle-aged couple standing together outdoors",
+    "photo": "wm-tirz",
+    "photoAlt": "Smiling middle-aged couple standing together in a backyard garden",
     "isi": {
       "boxed": "In studies in rodents, tirzepatide caused thyroid C-cell tumors. It is not known whether tirzepatide causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans. Do not use tirzepatide if you or any of your family members have ever had MTC, or if you have Multiple Endocrine Neoplasia syndrome type 2 (MEN 2). Tell your healthcare provider right away if you develop a lump or swelling in your neck, hoarseness, trouble swallowing, or shortness of breath.",
       "doNotUse": [
@@ -181,7 +311,10 @@
       ],
       "common": "nausea, diarrhea, vomiting, constipation, abdominal discomfort, indigestion, injection-site reactions, fatigue, allergic reactions, belching, hair loss, and heartburn.",
       "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. Tirzepatide may harm an unborn baby. Birth control pills taken by mouth may not work as well while using tirzepatide; your provider may recommend a non-oral method for 4 weeks after you start and for 4 weeks after each dose increase.",
-      "tellProvider": "Tell your provider if you are pregnant, planning pregnancy, breastfeeding, have a history of significant gastrointestinal disease, or have a planned procedure involving anesthesia or deep sedation. Tirzepatide can affect absorption of oral medications."
+      "tellProvider": "Tell your provider if you are pregnant, planning pregnancy, breastfeeding, have a history of significant gastrointestinal disease, or have a planned procedure involving anesthesia or deep sedation. Tirzepatide can affect absorption of oral medications.",
+      "boxedTitle": "Warning: Risk of Thyroid C-Cell Tumors",
+      "traySummary": "Boxed warning: risk of thyroid C-cell tumors.",
+      "closing": "Tell your provider about all medicines you take, including insulin or sulfonylureas."
     },
     "faqs": [
       {
@@ -255,6 +388,3048 @@
       "Your provider and dispensing pharmacy will provide instructions specific to your prescription.",
       "Because compounded products may differ in concentration, carefully verify the prescribed dose and injection volume before administration. Contact your pharmacist if you have questions about syringe markings or dosage instructions."
     ],
+    "ctaSub": "Complete your online medical assessment to explore treatment options with a licensed healthcare provider.",
+    "group": "weight-management",
+    "form": "injection",
+    "status": "live"
+  },
+  {
+    "slug": "tirzepatide-oral",
+    "status": "draft",
+    "group": "weight-management",
+    "form": "rdt",
+    "name": "Tirzepatide",
+    "fullName": "Compounded Tirzepatide",
+    "formName": "Oral Rapid Dissolving Tablets",
+    "category": "Needle-Free Individualized Weight Management",
+    "heroIntro": "Explore compounded tirzepatide in an oral rapid dissolving tablet as a potential needle-free treatment option with licensed healthcare providers through TAM Longevity.",
+    "cardBlurb": "A needle-free, dual-acting option that may support weight management when prescribed by a licensed provider.",
+    "vialLabel": [
+      "Tirzepatide",
+      "Oral Tablets"
+    ],
+    "pricingKey": "tirzepatide-oral",
+    "what": [
+      "Tirzepatide acts on two hormone receptor pathways involved in metabolic regulation: glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1).",
+      "Compounded tirzepatide oral rapid dissolving tablets are a prescription medication prepared by a licensed compounding pharmacy for an individual patient, in a tablet designed to dissolve in the mouth rather than be injected.",
+      "Compounded tirzepatide is not FDA-approved and is not an FDA-approved generic equivalent of a brand-name medication. No oral form of tirzepatide has been approved by the FDA.",
+      "Your provider will evaluate whether treatment, and this dosage form, is appropriate based on your medical history and individual needs."
+    ],
+    "photo": "wm-tirz-oral",
+    "photoAlt": "Smiling couple preparing a salad together in a sunlit kitchen",
+    "isi": {
+      "boxed": "In studies in rodents, tirzepatide caused thyroid C-cell tumors. It is not known whether tirzepatide causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans. Do not use tirzepatide if you or any of your family members have ever had MTC, or if you have Multiple Endocrine Neoplasia syndrome type 2 (MEN 2). Tell your healthcare provider right away if you develop a lump or swelling in your neck, hoarseness, trouble swallowing, or shortness of breath.",
+      "doNotUse": [
+        "You or a family member have ever had medullary thyroid carcinoma (MTC), or you have Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).",
+        "You have had a serious allergic reaction to tirzepatide or any of the ingredients in your medication.",
+        "You are using another product that contains tirzepatide or a GLP-1 receptor agonist."
+      ],
+      "serious": [
+        "Inflammation of the pancreas (pancreatitis). Stop using and call your provider right away if you have severe stomach pain that will not go away, with or without vomiting.",
+        "Gallbladder problems, including gallstones.",
+        "Low blood sugar (hypoglycemia), particularly when used with insulin or a sulfonylurea.",
+        "Kidney problems, including kidney failure, which can be caused by dehydration from nausea, vomiting, or diarrhea.",
+        "Severe gastrointestinal reactions.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash.",
+        "Depression or thoughts of suicide. Call your provider right away if you have new or worsening mood changes.",
+        "Food or liquid getting into the lungs during surgery or procedures that use anesthesia or deep sedation. Tell all of your providers that you use tirzepatide before any procedure."
+      ],
+      "common": "nausea, diarrhea, vomiting, constipation, abdominal discomfort, indigestion, injection-site reactions, fatigue, allergic reactions, belching, hair loss, and heartburn.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. Tirzepatide may harm an unborn baby. Birth control pills taken by mouth may not work as well while using tirzepatide; your provider may recommend a non-oral method for 4 weeks after you start and for 4 weeks after each dose increase.",
+      "tellProvider": "Tell your provider if you are pregnant, planning pregnancy, breastfeeding, have a history of significant gastrointestinal disease, or have a planned procedure involving anesthesia or deep sedation. Tirzepatide can affect absorption of oral medications.",
+      "boxedTitle": "Warning: Risk of Thyroid C-Cell Tumors",
+      "traySummary": "Boxed warning: risk of thyroid C-cell tumors.",
+      "closing": "Tell your provider about all medicines you take, including insulin or sulfonylureas."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded oral tirzepatide FDA-approved?",
+        "a": "No. Compounded tirzepatide oral rapid dissolving tablets are not FDA-approved and have not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "How is the oral tablet different from the injection?",
+        "a": "Both contain tirzepatide. The oral rapid dissolving tablet is taken by mouth instead of by injection. Medication taken by mouth may be absorbed differently than an injection, so your provider will choose the form and dose that fits your medical needs."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must evaluate your medical information and determine whether treatment is appropriate."
+      },
+      {
+        "q": "Can my dose be adjusted?",
+        "a": "Your provider may adjust your dose based on your individual medical needs and response to treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are dispensed by licensed U.S. pharmacies. The dispensing pharmacy may vary based on your state and medication availability."
+      }
+    ],
+    "eligibilityNote": "Prescription required. Treatment is available only when medically appropriate and legally permitted.",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your health information is evaluated by a licensed medical professional."
+      ],
+      [
+        "clipboardList",
+        "Individualized Treatment Plans",
+        "Treatment recommendations are based on your medical history, clinical needs, and provider assessment."
+      ],
+      [
+        "users",
+        "Ongoing Provider Support",
+        "Contact your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Licensed Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed and shipped by a licensed U.S. pharmacy where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Provide information about your medical history, current medications, and treatment goals."
+      ],
+      [
+        "Connect With a Provider",
+        "A licensed healthcare provider reviews your information and determines whether treatment may be appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses available options, potential risks, dosage instructions, and follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "administration": [
+      "Compounded tirzepatide oral rapid dissolving tablets are placed in the mouth and allowed to dissolve, according to the instructions on your prescription label. They are commonly prescribed for daily use.",
+      "Your provider and dispensing pharmacy will provide instructions specific to your prescription, including dose, timing, and whether to take the tablet with or without food.",
+      "Do not chew or swallow the tablet whole unless your instructions say to. Contact your pharmacist if you have questions about your dosage instructions."
+    ],
     "ctaSub": "Complete your online medical assessment to explore treatment options with a licensed healthcare provider."
+  },
+  {
+    "status": "draft",
+    "group": "sexual-health",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "sildenafil",
+    "form": "tablet",
+    "name": "Sildenafil",
+    "fullName": "Compounded Sildenafil",
+    "category": "Prescription Erectile Dysfunction Care",
+    "heroIntro": "Explore compounded sildenafil tablets as a potential treatment option for erectile dysfunction, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A PDE5 inhibitor tablet that may be prescribed for erectile dysfunction by a licensed provider.",
+    "vialLabel": [
+      "Sildenafil",
+      "Tablets"
+    ],
+    "pricingKey": "sildenafil-tablets",
+    "what": [
+      "Sildenafil belongs to a class of medications called phosphodiesterase type 5 (PDE5) inhibitors, which act on blood vessels and are used in the treatment of erectile dysfunction (ED).",
+      "Compounded sildenafil tablets are a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded sildenafil is not FDA-approved and is not an FDA-approved generic equivalent of any brand-name medication.",
+      "Your provider will determine whether this treatment is medically appropriate for you, and which strength and quantity to prescribe."
+    ],
+    "photo": "sh-sildenafil",
+    "photoAlt": "Smiling middle-aged couple relaxing together at home",
+    "isi": {
+      "traySummary": "Do not use with nitrates.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You have had an allergic reaction to sildenafil or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol."
+      ],
+      "common": "headache, flushing, upset stomach, abnormal vision such as a blue tinge or blurred vision, stuffy or runny nose, back pain, muscle pain, nausea, dizziness, and rash.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded sildenafil FDA-approved?",
+        "a": "No. Compounded sildenafil is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Can I take sildenafil with my other medications?",
+        "a": "Some medications are not safe with sildenafil, including nitrates for chest pain and riociguat. Others, such as alpha-blockers and certain HIV, antifungal, and antibiotic medications, may require a different dose. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "Why are there different pack sizes?",
+        "a": "Pack size is the number of tablets dispensed with each fill. Your provider determines the strength and quantity that are appropriate for you."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
+  },
+  {
+    "status": "draft",
+    "group": "sexual-health",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "tadalafil",
+    "form": "tablet",
+    "name": "Tadalafil",
+    "fullName": "Compounded Tadalafil",
+    "category": "Prescription Erectile Dysfunction Care",
+    "heroIntro": "Explore compounded tadalafil tablets as a potential treatment option for erectile dysfunction, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A longer-acting PDE5 inhibitor tablet that may be prescribed for erectile dysfunction by a licensed provider.",
+    "vialLabel": [
+      "Tadalafil",
+      "Tablets"
+    ],
+    "pricingKey": "tadalafil-tablets",
+    "what": [
+      "Tadalafil belongs to a class of medications called phosphodiesterase type 5 (PDE5) inhibitors, which act on blood vessels and are used in the treatment of erectile dysfunction (ED). Tadalafil stays in the body longer than some other PDE5 inhibitors.",
+      "Compounded tadalafil tablets are a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded tadalafil is not FDA-approved and is not an FDA-approved generic equivalent of any brand-name medication.",
+      "Your provider will determine whether this treatment is medically appropriate for you, and which strength and quantity to prescribe."
+    ],
+    "photo": "sh-tadalafil",
+    "photoAlt": "Smiling middle-aged couple sharing a laugh outdoors",
+    "isi": {
+      "traySummary": "Do not use with nitrates.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You have had an allergic reaction to tadalafil or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol."
+      ],
+      "common": "headache, indigestion, back pain, muscle aches, flushing, and stuffy or runny nose. Back pain and muscle aches may begin 12 to 24 hours after a dose.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded tadalafil FDA-approved?",
+        "a": "No. Compounded tadalafil is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is tadalafil taken daily or as needed?",
+        "a": "Tadalafil may be prescribed either as needed or as a lower daily dose, depending on your medical needs. Your provider will decide which approach is appropriate for you."
+      },
+      {
+        "q": "Can I take tadalafil with my other medications?",
+        "a": "Some medications are not safe with tadalafil, including nitrates for chest pain and riociguat. Others, such as alpha-blockers and certain HIV, antifungal, and antibiotic medications, may require a different dose. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
+  },
+  {
+    "status": "draft",
+    "group": "sexual-health",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "sexual-health-formulas",
+    "form": "tablet",
+    "name": "Combination Formulas",
+    "fullName": "Compounded Combination Formulas",
+    "formName": "for Sexual Health",
+    "plural": true,
+    "desc": "Explore compounded combination formulas for sexual health with a licensed healthcare provider. Prescription required. Not FDA-approved.",
+    "category": "Prescription Erectile Dysfunction Care",
+    "heroIntro": "Explore compounded combination formulas that pair two or more ingredients in a single tablet, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "Compounded tablets that combine a PDE5 inhibitor with other ingredients, prescribed by a licensed provider when appropriate.",
+    "vialLabel": [
+      "Combination",
+      "Formulas"
+    ],
+    "formulasIntro": "Each formula is a compounded tablet that combines two or more ingredients. Strengths shown are per tablet.",
+    "formulas": [
+      {
+        "name": "Compounded Sildenafil / Pycnogenol",
+        "ingredients": "Sildenafil 80 mg, Pycnogenol 50 mg",
+        "blurb": "Combines sildenafil, a PDE5 inhibitor, with Pycnogenol, a French maritime pine bark extract.",
+        "pricingKey": "sildenafil-pycnogenol"
+      },
+      {
+        "name": "Compounded Tadalafil / Pycnogenol",
+        "ingredients": "Tadalafil 20 mg, Pycnogenol 25 mg",
+        "blurb": "Combines tadalafil, a longer-acting PDE5 inhibitor, with Pycnogenol.",
+        "pricingKey": "tadalafil-pycnogenol"
+      },
+      {
+        "name": "Compounded Tadalafil / Sildenafil",
+        "ingredients": "Tadalafil 20 mg, Sildenafil 70 mg",
+        "blurb": "Combines two PDE5 inhibitors in one tablet.",
+        "pricingKey": "tadalafil-sildenafil"
+      },
+      {
+        "name": "Compounded Sildenafil / Bremelanotide / Pycnogenol",
+        "ingredients": "Sildenafil 80 mg, Bremelanotide 10 mg, Pycnogenol 50 mg",
+        "blurb": "Combines sildenafil with bremelanotide, a melanocortin receptor agonist, and Pycnogenol.",
+        "pricingKey": "sildenafil-bremelanotide-pycnogenol"
+      },
+      {
+        "name": "Compounded Tadalafil / Bremelanotide / Pycnogenol",
+        "ingredients": "Tadalafil 20 mg, Bremelanotide 5 mg, Pycnogenol 25 mg",
+        "blurb": "Combines tadalafil with bremelanotide, a melanocortin receptor agonist, and Pycnogenol.",
+        "pricingKey": "tadalafil-bremelanotide-pycnogenol"
+      },
+      {
+        "name": "Compounded Sildenafil / Tadalafil / Apomorphine Rapid Dissolving Tablets",
+        "ingredients": "Sildenafil 40 to 80 mg, Tadalafil 14 to 16 mg, Apomorphine 2 to 3 mg, in three strengths",
+        "blurb": "Combines two PDE5 inhibitors with apomorphine, a dopamine receptor agonist, in a rapid dissolving tablet that dissolves in the mouth.",
+        "pricingKey": "sildenafil-tadalafil-apomorphine-rdt"
+      },
+      {
+        "name": "Compounded Tadalafil / Sildenafil / Apomorphine Rapid Dissolving Tablets",
+        "ingredients": "Tadalafil 20 mg, Sildenafil 70 mg, Apomorphine 4 mg",
+        "blurb": "Combines two PDE5 inhibitors with apomorphine in a rapid dissolving tablet that dissolves in the mouth.",
+        "pricingKey": "tadalafil-sildenafil-apomorphine-rdt"
+      },
+      {
+        "name": "Compounded Sildenafil / Tadalafil / Vardenafil / Apomorphine Rapid Dissolving Tablets",
+        "ingredients": "Sildenafil 40 mg, Tadalafil 4 mg, Vardenafil 7.5 mg, Apomorphine 2 mg",
+        "blurb": "Combines three PDE5 inhibitors with apomorphine in a rapid dissolving tablet that dissolves in the mouth.",
+        "pricingKey": "sildenafil-tadalafil-vardenafil-apomorphine-rdt"
+      },
+      {
+        "name": "Compounded Tadalafil / Vardenafil / Vit D3 / Vit K2 Chewable Tablet",
+        "ingredients": "Tadalafil 5 mg, Vardenafil 5 mg, Vitamin D3 200 IU, Vitamin K2 1 mg",
+        "blurb": "A lower-strength chewable tablet that combines two PDE5 inhibitors with vitamins D3 and K2.",
+        "pricingKey": "tadalafil-vardenafil-d3-k2-chewable"
+      }
+    ],
+    "what": [
+      "Compounded combination formulas are prescription medications prepared by a licensed compounding pharmacy that combine two or more active ingredients in a single tablet for an individual patient.",
+      "Every formula contains at least one phosphodiesterase type 5 (PDE5) inhibitor: sildenafil, tadalafil, or vardenafil. PDE5 inhibitors act on blood vessels and are used in the treatment of erectile dysfunction (ED). Some formulas also contain apomorphine, a dopamine receptor agonist; bremelanotide, a melanocortin receptor agonist; Pycnogenol, a French maritime pine bark extract; or vitamins.",
+      "Compounded combination formulas are not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether a combination formula is medically appropriate for you, and which formula, strength, and quantity to prescribe."
+    ],
+    "photo": "sh-formulas",
+    "photoAlt": "Smiling couple in their fifties walking together outdoors",
+    "isi": {
+      "subject": "these combination formulas",
+      "traySummary": "Do not use with nitrates.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You take ondansetron or a similar anti-nausea medication (a 5-HT3 antagonist), if your formula contains apomorphine. Taking these together can cause a severe drop in blood pressure and fainting.",
+        "You have uncontrolled high blood pressure or known heart disease, if your formula contains bremelanotide.",
+        "You take warfarin or another blood thinner affected by vitamin K, if your formula contains vitamin K2, unless your provider approves it.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol.",
+        "Fainting, dizziness when standing, drowsiness, or falling asleep suddenly, with formulas that contain apomorphine. Do not drive or operate machinery until you know how the medication affects you.",
+        "A temporary rise in blood pressure and drop in heart rate after a dose, with formulas that contain bremelanotide.",
+        "Darkening of the skin or gums, which may not go away, with repeated use of formulas that contain bremelanotide."
+      ],
+      "common": "headache, flushing, upset stomach, nausea, stuffy or runny nose, back pain, muscle aches, dizziness, and abnormal vision. Formulas with apomorphine may also cause yawning and drowsiness.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments. Tell your provider if you take any blood thinner, vitamin supplement, or anti-nausea medication.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Are compounded combination formulas FDA-approved?",
+        "a": "No. Compounded combination formulas are not FDA-approved and have not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "How do I know which formula is right for me?",
+        "a": "You do not need to choose. Your provider reviews your health history and medications, then determines whether a combination formula is appropriate and which one to prescribe."
+      },
+      {
+        "q": "What is a rapid dissolving tablet?",
+        "a": "A rapid dissolving tablet is designed to dissolve in the mouth instead of being swallowed whole. Follow the instructions on your prescription label."
+      },
+      {
+        "q": "Can I take a formula with my other medications?",
+        "a": "Some medications are not safe with these formulas, including nitrates for chest pain, riociguat, and, for formulas with apomorphine, ondansetron and similar anti-nausea medications. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
+  },
+  {
+    "status": "draft",
+    "group": "sexual-health",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "pt-141",
+    "form": "injection",
+    "name": "PT-141",
+    "fullName": "Compounded PT-141",
+    "category": "Prescription Sexual Health Care",
+    "heroIntro": "Explore compounded PT-141 (bremelanotide) as a potential treatment option for low sexual desire, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A melanocortin receptor agonist injection that a licensed provider may prescribe for adults with low sexual desire.",
+    "vialLabel": [
+      "PT-141",
+      "Injection"
+    ],
+    "pricingKey": "pt-141",
+    "what": [
+      "PT-141, also known by its generic name bremelanotide, is a melanocortin receptor agonist. It acts on receptors in the brain rather than on blood vessels, and is used in the treatment of low sexual desire.",
+      "Compounded PT-141 is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded PT-141 is not FDA-approved and is not an FDA-approved generic equivalent of any brand-name medication.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "photo": "sh-pt141",
+    "photoAlt": "Smiling woman in her forties relaxing at home with her partner",
+    "isi": {
+      "traySummary": "Not for people with uncontrolled high blood pressure or heart disease.",
+      "doNotUse": [
+        "You have uncontrolled high blood pressure or known heart disease.",
+        "You have had an allergic reaction to PT-141 (bremelanotide) or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "A temporary rise in blood pressure and drop in heart rate after each dose. These usually return to normal within 12 hours.",
+        "Nausea, which can be severe, especially with the first doses.",
+        "Darkening of the skin on the face, gums, or breasts, which may not go away, especially with frequent use.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash."
+      ],
+      "common": "nausea, flushing, injection-site reactions, headache, and vomiting.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. Stop use and contact your provider if you become pregnant.",
+      "tellProvider": "Tell your provider about all medical conditions and medications, including blood pressure or heart problems. PT-141 can slow the absorption of some medications taken by mouth, including naltrexone."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded PT-141 FDA-approved?",
+        "a": "No. Compounded PT-141 is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "How is PT-141 different from tablets such as sildenafil?",
+        "a": "Sildenafil and tadalafil are PDE5 inhibitors that act on blood vessels. PT-141 works differently, acting on receptors in the brain involved in sexual desire. Your provider will determine which option, if any, is appropriate."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "How often can it be used?",
+        "a": "Your provider will tell you how and when to use PT-141 and how many doses you may use. Do not use more than prescribed."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
+  },
+  {
+    "slug": "hair-loss",
+    "status": "draft",
+    "group": "hair-loss",
+    "form": "tablet",
+    "name": "Hair Loss Formulas",
+    "fullName": "Compounded Hair Loss Formulas",
+    "formName": "",
+    "plural": true,
+    "desc": "Explore compounded oral hair loss formulas with a licensed healthcare provider. Prescription required. Not FDA-approved.",
+    "category": "Prescription Hair Loss Care",
+    "heroIntro": "Explore compounded oral hair loss formulas that combine several ingredients in a single rapid dissolving tablet, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "Compounded oral formulas with minoxidil, prescribed by a licensed provider when appropriate.",
+    "vialLabel": [
+      "Hair Loss",
+      "Formulas"
+    ],
+    "heroPriceNote": "Price per month, depending on the formula your provider prescribes.",
+    "formulasIntro": "Each formula is a compounded rapid dissolving tablet that combines several ingredients. Strengths shown are per tablet.",
+    "formulasNote": "Price per month. Your provider determines whether a formula is appropriate for you, and which one to prescribe.",
+    "formulas": [
+      {
+        "name": "Compounded Finasteride / Minoxidil / Biotin / Vit D3 / Vit K2",
+        "ingredients": "Finasteride 1 mg, Minoxidil 2.5 mg, Biotin 1 mg, Vitamin D3 2,000 IU, Vitamin K2 100 mcg",
+        "blurb": "Combines finasteride, which blocks the hormone DHT, with oral minoxidil, biotin, and vitamins D3 and K2.",
+        "pricingKey": "finasteride-minoxidil-biotin-d3-k2"
+      },
+      {
+        "name": "Compounded Dutasteride / Minoxidil / Biotin / Vit D3 / Vit K2",
+        "ingredients": "Dutasteride 0.5 mg, Minoxidil 2.5 mg, Biotin 1 mg, Vitamin D3 2,000 IU, Vitamin K2 100 mcg",
+        "blurb": "Combines dutasteride, which blocks the hormone DHT, with oral minoxidil, biotin, and vitamins D3 and K2.",
+        "pricingKey": "dutasteride-minoxidil-biotin-d3-k2"
+      },
+      {
+        "name": "Compounded Minoxidil / Biotin / Vit D3 / Vit K2",
+        "ingredients": "Minoxidil 2.5 mg, Biotin 1 mg, Vitamin D3 2,000 IU, Vitamin K2 100 mcg",
+        "blurb": "Combines oral minoxidil with biotin and vitamins D3 and K2, without a DHT blocker.",
+        "pricingKey": "minoxidil-biotin-d3-k2"
+      },
+      {
+        "name": "Compounded Minoxidil / GHK-Cu / Apigenin / Fisetin",
+        "ingredients": "Minoxidil 2.5 mg, GHK-Cu 5 mg, Apigenin 50 mg, Fisetin 50 mg",
+        "blurb": "Combines oral minoxidil with GHK-Cu, a copper peptide, and the plant compounds apigenin and fisetin, without a DHT blocker.",
+        "pricingKey": "minoxidil-ghk-cu-apigenin-fisetin"
+      }
+    ],
+    "what": [
+      "Compounded hair loss formulas are prescription medications prepared by a licensed compounding pharmacy that combine several ingredients in a single rapid dissolving tablet for an individual patient.",
+      "Every formula contains low-dose minoxidil, a medication that widens blood vessels, taken by mouth. Some formulas also contain finasteride or dutasteride, which block the conversion of testosterone to dihydrotestosterone (DHT), a hormone involved in hair loss. Others add biotin and vitamins D3 and K2, or GHK-Cu, apigenin, and fisetin.",
+      "Compounded hair loss formulas are not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether a formula is medically appropriate for you, and which one to prescribe."
+    ],
+    "photo": "hl-formulas",
+    "photoAlt": "Smiling middle-aged man relaxing outdoors",
+    "isi": {
+      "subject": "these hair loss formulas",
+      "traySummary": "Formulas with finasteride or dutasteride must not be used during pregnancy.",
+      "doNotUse": [
+        "You are pregnant or may become pregnant, if your formula contains finasteride or dutasteride. These ingredients can cause birth defects in a male baby. Anyone who is or may become pregnant should not handle broken or crushed tablets.",
+        "You have pheochromocytoma, a rare tumor of the adrenal gland. Every formula contains minoxidil.",
+        "You take warfarin or another blood thinner affected by vitamin K, if your formula contains vitamin K2, unless your provider approves it.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Low blood pressure, dizziness, lightheadedness, or fainting.",
+        "Fast or irregular heartbeat, chest pain, shortness of breath, swelling of the ankles, feet, or face, or sudden weight gain from fluid. Contact your provider right away.",
+        "Decreased sex drive, erection problems, or changes in ejaculation, with formulas that contain finasteride or dutasteride. In some people these effects have continued after stopping.",
+        "Depression, mood changes, or thoughts of self-harm. Contact your provider right away.",
+        "Breast tenderness, enlargement, lumps, or nipple discharge, with formulas that contain finasteride or dutasteride. Report these to your provider.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash."
+      ],
+      "common": "unwanted hair growth on the face or body, headache, and mild swelling. Formulas with finasteride or dutasteride may also cause sexual side effects.",
+      "pregnancy": "Formulas with finasteride or dutasteride must not be used by anyone who is pregnant or may become pregnant. Minoxidil is not recommended during pregnancy or breastfeeding. Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions and medications, including heart problems, blood pressure problems or blood pressure medications, and kidney or liver disease. Biotin can cause falsely high or low results on some lab tests, including heart and thyroid tests, so tell your provider and lab that you take it before any blood test. Finasteride and dutasteride lower PSA test results; tell your provider before any PSA test. Do not donate blood while taking finasteride or dutasteride, or for a period after you stop."
+    },
+    "faqs": [
+      {
+        "q": "Are compounded hair loss formulas FDA-approved?",
+        "a": "No. Compounded hair loss formulas are not FDA-approved and have not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "How do I know which formula is right for me?",
+        "a": "You do not need to choose. Your provider reviews your health history and medications, then determines whether a formula is appropriate and which one to prescribe."
+      },
+      {
+        "q": "Can women use these formulas?",
+        "a": "Formulas with finasteride or dutasteride must not be used by anyone who is pregnant or may become pregnant. Your provider will determine which formula, if any, is appropriate for you."
+      },
+      {
+        "q": "What is a rapid dissolving tablet?",
+        "a": "A rapid dissolving tablet is designed to dissolve in the mouth instead of being swallowed whole. Follow the instructions on your prescription label."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including which formula to prescribe, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and hair loss concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider."
+  },
+  {
+    "status": "draft",
+    "group": "wellness",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and wellness goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded NAD+",
+    "vialLabel": [
+      "NAD+",
+      "Injection"
+    ],
+    "photoAlt": "Smiling woman in her fifties stretching on her porch beside her partner",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "nad",
+    "name": "NAD+",
+    "pricingKey": "nad-injection",
+    "category": "Prescription Wellness Care",
+    "heroIntro": "Explore compounded NAD+ injection as a potential wellness treatment option, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A coenzyme found in every cell, available as a compounded injection when prescribed by a licensed provider.",
+    "what": [
+      "NAD+ (nicotinamide adenine dinucleotide) is a coenzyme found in every cell of the body. It takes part in the chemical reactions cells use to turn nutrients into energy.",
+      "Compounded NAD+ injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded NAD+ injection is not FDA-approved, and no NAD+ injection has been approved by the FDA.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "photo": "wl-nad",
+    "isi": {
+      "subject": "NAD+",
+      "doNotUse": [
+        "You have had an allergic reaction to NAD+ or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Chest tightness, shortness of breath, or a racing heartbeat. Stop and contact your provider right away."
+      ],
+      "common": "pain, redness, or swelling at the injection site, flushing, nausea, stomach cramping, headache, lightheadedness, and tiredness.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. The safety of NAD+ injection during pregnancy and breastfeeding has not been established.",
+      "tellProvider": "Information about the safety of this compounded injection is limited. Tell your provider about all medical conditions and all medications and supplements you take, including other products that contain niacin or nicotinamide."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded NAD+ FDA-approved?",
+        "a": "No. Compounded NAD+ is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "What is NAD+?",
+        "a": "NAD+ is a coenzyme your body makes and uses in many cellular processes, including turning nutrients into energy. Levels of NAD+ in the body have been observed to decline with age."
+      },
+      {
+        "q": "Can my dosage change?",
+        "a": "Your provider may adjust your dosage based on your medical circumstances and response to treatment. Never change your dose without provider instructions."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
+  },
+  {
+    "status": "draft",
+    "group": "wellness",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and wellness goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded Glutathione",
+    "vialLabel": [
+      "Glutathione",
+      "Injection"
+    ],
+    "photoAlt": "Smiling man in his forties walking through a sunny park",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "glutathione",
+    "name": "Glutathione",
+    "pricingKey": "glutathione",
+    "category": "Prescription Wellness Care",
+    "heroIntro": "Explore compounded glutathione injection as a potential wellness treatment option, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "An antioxidant the body makes naturally, available as a compounded injection when prescribed by a licensed provider.",
+    "what": [
+      "Glutathione is an antioxidant made naturally by the body from three amino acids: glutamate, cysteine, and glycine. It is involved in protecting cells from oxidative stress.",
+      "Compounded glutathione injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded glutathione injection is not FDA-approved, and no glutathione injection has been approved by the FDA.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "photo": "wl-glutathione",
+    "isi": {
+      "doNotUse": [
+        "You have had an allergic reaction to glutathione or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Wheezing or trouble breathing, especially in people with asthma. Stop and contact your provider right away."
+      ],
+      "common": "pain, redness, or swelling at the injection site, rash, stomach cramping, and bloating.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. The safety of glutathione injection during pregnancy and breastfeeding has not been established.",
+      "tellProvider": "Information about the safety of this compounded injection is limited. Tell your provider about all medical conditions, including asthma, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded glutathione FDA-approved?",
+        "a": "No. Compounded glutathione is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "What is glutathione?",
+        "a": "Glutathione is an antioxidant your body makes on its own. It plays a role in protecting cells and in the body's normal processing of certain substances."
+      },
+      {
+        "q": "Can my dosage change?",
+        "a": "Your provider may adjust your dosage based on your medical circumstances and response to treatment. Never change your dose without provider instructions."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
+  },
+  {
+    "status": "draft",
+    "group": "wellness",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and wellness goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded MIC B12",
+    "vialLabel": [
+      "MIC B12",
+      "Injection"
+    ],
+    "photoAlt": "Smiling couple in their fifties riding bicycles on a country road",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "mic-b12",
+    "name": "MIC B12",
+    "pricingKey": "mic-b12",
+    "category": "Prescription Wellness Care",
+    "heroIntro": "Explore compounded MIC B12 injection, which combines methionine, inositol, and choline with vitamin B12, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "Methionine, inositol, and choline combined with vitamin B12 in a compounded injection, prescribed by a licensed provider.",
+    "what": [
+      "MIC B12 combines three nutrients, methionine, inositol, and choline (MIC), with cyanocobalamin, a form of vitamin B12. Methionine is an amino acid, and inositol and choline are nutrients involved in how the body processes fats. Vitamin B12 is an essential vitamin involved in nerve function and red blood cell formation.",
+      "Compounded MIC B12 injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider. Each mL contains methionine 25 mg, inositol 50 mg, choline 100 mg, and cyanocobalamin 1 mg.",
+      "Compounded MIC B12 injection is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "photo": "wl-mic",
+    "isi": {
+      "subject": "MIC B12",
+      "doNotUse": [
+        "You have Leber's disease, an inherited eye condition. Cyanocobalamin can damage the optic nerve in people with this condition.",
+        "You have had an allergic reaction to vitamin B12, cobalt, or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Low potassium levels, which can occur when severe vitamin B12 deficiency is first treated. Symptoms include muscle weakness, cramps, or an irregular heartbeat."
+      ],
+      "common": "pain or redness at the injection site, mild diarrhea, itching, nausea, headache, and dizziness.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including kidney or liver disease, a blood disorder such as polycythemia vera, or any vitamin B12 deficiency, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded MIC B12 FDA-approved?",
+        "a": "No. Compounded MIC B12 is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "What does MIC stand for?",
+        "a": "MIC stands for methionine, inositol, and choline. These are combined with vitamin B12 in a single injection."
+      },
+      {
+        "q": "Is MIC B12 available in every state?",
+        "a": "No. Compounded MIC B12 injection is not available in California or Puerto Rico."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
+  },
+  {
+    "status": "draft",
+    "group": "wellness",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and wellness goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded Sermorelin",
+    "vialLabel": [
+      "Sermorelin",
+      "Injection"
+    ],
+    "photoAlt": "Smiling man in his fifties gardening with his partner",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "sermorelin",
+    "name": "Sermorelin",
+    "pricingKey": "sermorelin",
+    "category": "Prescription Wellness Care",
+    "heroIntro": "Explore compounded sermorelin injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A peptide that signals the pituitary gland to release growth hormone, prescribed by a licensed provider when appropriate.",
+    "what": [
+      "Sermorelin is a peptide that mimics part of growth hormone-releasing hormone (GHRH), a hormone made by the brain. It signals the pituitary gland to release the body's own growth hormone.",
+      "Compounded sermorelin injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded sermorelin is not FDA-approved and is not an FDA-approved generic equivalent of any brand-name medication.",
+      "Your provider will determine whether this treatment is medically appropriate for you, which may include lab testing."
+    ],
+    "photo": "wl-sermorelin",
+    "isi": {
+      "doNotUse": [
+        "You have had an allergic reaction to sermorelin or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Swelling, joint pain, or numbness or tingling in the hands. Contact your provider if these occur."
+      ],
+      "common": "pain, redness, or swelling at the injection site, flushing, headache, dizziness, and nausea.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including thyroid problems, diabetes, or any current or past cancer, and all medications you take, including thyroid, steroid, or hormone medications."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded sermorelin FDA-approved?",
+        "a": "No. Compounded sermorelin is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is sermorelin the same as growth hormone?",
+        "a": "No. Sermorelin is not growth hormone. It signals the pituitary gland to release the body's own growth hormone."
+      },
+      {
+        "q": "Will I need lab work?",
+        "a": "Your provider may recommend lab testing before or during treatment to decide whether sermorelin is appropriate and to monitor your response."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
+  },
+  {
+    "status": "draft",
+    "group": "wellness",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and wellness goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded Tesamorelin",
+    "vialLabel": [
+      "Tesamorelin",
+      "Injection"
+    ],
+    "photoAlt": "Smiling woman in her fifties hiking on a forest trail",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "tesamorelin",
+    "name": "Tesamorelin",
+    "pricingKey": "tesamorelin",
+    "category": "Prescription Wellness Care",
+    "heroIntro": "Explore compounded tesamorelin injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A growth hormone-releasing hormone analog injection, prescribed by a licensed provider when appropriate.",
+    "what": [
+      "Tesamorelin is a synthetic version of growth hormone-releasing hormone (GHRH), a hormone made by the brain. It signals the pituitary gland to release the body's own growth hormone.",
+      "Compounded tesamorelin injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded tesamorelin is not FDA-approved and is not an FDA-approved generic equivalent of any brand-name medication.",
+      "Your provider will determine whether this treatment is medically appropriate for you, which may include lab testing."
+    ],
+    "photo": "wl-tesamorelin",
+    "isi": {
+      "doNotUse": [
+        "You are pregnant or plan to become pregnant.",
+        "You have had surgery, radiation, injury, or a tumor affecting the pituitary gland or hypothalamus.",
+        "You have active cancer.",
+        "You have had an allergic reaction to tesamorelin, mannitol, or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Swelling, joint pain, or numbness or tingling in the hands, including carpal tunnel syndrome.",
+        "High blood sugar, or a higher risk of developing diabetes. Your provider may check your blood sugar during treatment.",
+        "Injection-site reactions such as redness, itching, pain, or swelling. Rotate injection sites as directed."
+      ],
+      "common": "joint pain, injection-site redness, itching, or pain, pain in the arms or legs, swelling, muscle pain, and nausea.",
+      "pregnancy": "Do not use tesamorelin if you are pregnant. Tell your provider if you plan to become pregnant or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including any current or past cancer, diabetes, pituitary problems, or kidney or liver problems, and all medications you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded tesamorelin FDA-approved?",
+        "a": "No. Compounded tesamorelin is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is tesamorelin the same as growth hormone?",
+        "a": "No. Tesamorelin is not growth hormone. It signals the pituitary gland to release the body's own growth hormone."
+      },
+      {
+        "q": "Will I need lab work?",
+        "a": "Your provider may recommend lab testing before or during treatment, including blood sugar monitoring, to decide whether tesamorelin is appropriate and to monitor your response."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded BPC-157",
+    "vialLabel": [
+      "BPC-157",
+      "Injection"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded BPC-157 injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "FDA removed BPC-157 from its Category 2 list on April 15, 2026, and its compounding advisory committee voted in July 2026 to recommend adding it to the 503A bulks list. As of late October 2026 there was no final rule, so it is not yet on the list. Confirm with Scott before publishing.",
+    "what": [
+      "BPC-157 (Body Protection Compound-157) is a synthetic peptide made of 15 amino acids. Its sequence is based on part of a protein found in human gastric juice.",
+      "Compounded BPC-157 injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded BPC-157 is not FDA-approved, and the FDA has not approved BPC-157 for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "BPC-157",
+      "doNotUse": [
+        "You have active cancer or a history of cancer, unless your provider approves treatment.",
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to BPC-157 or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use BPC-157 if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on BPC-157 is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including any current or past cancer, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded BPC-157 FDA-approved?",
+        "a": "No. Compounded BPC-157 is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is BPC-157?",
+        "a": "BPC-157 (Body Protection Compound-157) is a synthetic peptide made of 15 amino acids. Its sequence is based on part of a protein found in human gastric juice."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on BPC-157 is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "bpc-157",
+    "name": "BPC-157",
+    "pricingKey": "bpc-157",
+    "photo": "pp-bpc",
+    "photoAlt": "Smiling man in his forties standing on a park path after a walk",
+    "cardBlurb": "A synthetic 15-amino-acid peptide, available as a compounded injection when prescribed by a licensed provider."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded CJC-1295 / Ipamorelin",
+    "vialLabel": [
+      "CJC-1295",
+      "Ipamorelin"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded CJC-1295 / Ipamorelin injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "CJC-1295 came off FDA's Category 2 list in April 2026 only because its nomination was withdrawn, so no path to the 503A bulks list is pending. Ipamorelin's status could not be confirmed. High risk. Confirm with Scott before publishing.",
+    "what": [
+      "CJC-1295 / Ipamorelin combines two synthetic peptides in one injection. CJC-1295 is an analog of growth hormone-releasing hormone (GHRH), and ipamorelin acts on the ghrelin receptor. Both signal the pituitary gland to release the body's own growth hormone.",
+      "Compounded CJC-1295 / Ipamorelin injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded CJC-1295 / Ipamorelin is not FDA-approved, and the FDA has not approved CJC-1295 / Ipamorelin for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "CJC-1295 / Ipamorelin",
+      "doNotUse": [
+        "You have active cancer or a history of cancer, unless your provider approves treatment.",
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to CJC-1295 / Ipamorelin or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Fluid retention, swelling, joint pain, or numbness or tingling in the hands.",
+        "Higher blood sugar. Your provider may check your blood sugar during treatment.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use CJC-1295 / Ipamorelin if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on CJC-1295 / Ipamorelin is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including any current or past cancer, diabetes, or pituitary problems, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded CJC-1295 / Ipamorelin FDA-approved?",
+        "a": "No. Compounded CJC-1295 / Ipamorelin is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is CJC-1295 / Ipamorelin?",
+        "a": "CJC-1295 / Ipamorelin combines two synthetic peptides in one injection. CJC-1295 is an analog of growth hormone-releasing hormone (GHRH), and ipamorelin acts on the ghrelin receptor. Both signal the pituitary gland to release the body's own growth hormone."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on CJC-1295 / Ipamorelin is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "cjc-1295-ipamorelin",
+    "name": "CJC-1295 / Ipamorelin",
+    "pricingKey": "cjc-1295-ipamorelin",
+    "photo": "pp-cjc",
+    "photoAlt": "Smiling man in his fifties walking his dog in a park",
+    "cardBlurb": "Two peptides that signal the pituitary gland to release growth hormone, combined in one compounded injection."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded DSIP",
+    "vialLabel": [
+      "DSIP",
+      "Injection"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded DSIP injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "FDA removed DSIP (emideltide) from its Category 2 list on April 15, 2026, but its advisory committee voted against adding it to the 503A bulks list in July 2026. Highest risk in this category. Confirm with Scott before publishing.",
+    "what": [
+      "DSIP (delta sleep-inducing peptide, also called emideltide) is a peptide made of 9 amino acids. It was first isolated in the 1970s and has been studied in relation to sleep.",
+      "Compounded DSIP injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded DSIP is not FDA-approved, and the FDA has not approved DSIP for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "DSIP",
+      "doNotUse": [
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to DSIP or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Drowsiness. Do not drive or operate machinery until you know how this medication affects you.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use DSIP if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on DSIP is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including any sleep disorder, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded DSIP FDA-approved?",
+        "a": "No. Compounded DSIP is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is DSIP?",
+        "a": "DSIP (delta sleep-inducing peptide, also called emideltide) is a peptide made of 9 amino acids. It was first isolated in the 1970s and has been studied in relation to sleep."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on DSIP is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "dsip",
+    "name": "DSIP",
+    "pricingKey": "dsip",
+    "photo": "pp-dsip",
+    "photoAlt": "Smiling couple in their fifties reading together on a porch swing",
+    "cardBlurb": "Delta sleep-inducing peptide, a 9-amino-acid peptide available as a compounded injection when prescribed by a licensed provider."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "cream",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded GHK-Cu",
+    "vialLabel": [
+      "GHK-Cu",
+      "Cream"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded GHK-Cu cream as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "FDA removed GHK-Cu from its Category 2 list on April 15, 2026. Its advisory committee review is scheduled before the end of February 2027, and it is not on the 503A bulks list. Confirm with Scott before publishing.",
+    "what": [
+      "GHK-Cu is a copper complex of the tripeptide glycyl-L-histidyl-L-lysine, a small peptide found naturally in human plasma. In this form it is applied to the skin as a cream.",
+      "Compounded GHK-Cu cream is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded GHK-Cu is not FDA-approved, and the FDA has not approved GHK-Cu for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "GHK-Cu",
+      "doNotUse": [
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to GHK-Cu or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Severe skin irritation, blistering, or a spreading rash. Stop use and contact your provider.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away."
+      ],
+      "common": "redness, itching, dryness, or irritation where the cream is applied.",
+      "pregnancy": "Do not use GHK-Cu if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on GHK-Cu is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including any skin condition or Wilson's disease, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded GHK-Cu FDA-approved?",
+        "a": "No. Compounded GHK-Cu is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is GHK-Cu?",
+        "a": "GHK-Cu is a copper complex of the tripeptide glycyl-L-histidyl-L-lysine, a small peptide found naturally in human plasma. In this form it is applied to the skin as a cream."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on GHK-Cu is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "ghk-cu-cream",
+    "name": "GHK-Cu",
+    "pricingKey": "ghk-cu-cream",
+    "photo": "pp-ghk-cream",
+    "photoAlt": "Smiling woman in her forties sitting on a sunlit window seat at home",
+    "cardBlurb": "A copper peptide in a compounded topical cream, prescribed by a licensed provider when appropriate."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded GHK-Cu",
+    "vialLabel": [
+      "GHK-Cu",
+      "Injection"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded GHK-Cu injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "FDA removed GHK-Cu from its Category 2 list on April 15, 2026. Its advisory committee review is scheduled before the end of February 2027, and it is not on the 503A bulks list. Confirm with Scott before publishing.",
+    "what": [
+      "GHK-Cu is a copper complex of the tripeptide glycyl-L-histidyl-L-lysine, a small peptide found naturally in human plasma.",
+      "Compounded GHK-Cu injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded GHK-Cu is not FDA-approved, and the FDA has not approved GHK-Cu for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "GHK-Cu",
+      "doNotUse": [
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to GHK-Cu or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use GHK-Cu if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on GHK-Cu is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including Wilson's disease or any condition affecting copper levels, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded GHK-Cu FDA-approved?",
+        "a": "No. Compounded GHK-Cu is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is GHK-Cu?",
+        "a": "GHK-Cu is a copper complex of the tripeptide glycyl-L-histidyl-L-lysine, a small peptide found naturally in human plasma."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on GHK-Cu is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "ghk-cu-injection",
+    "name": "GHK-Cu",
+    "pricingKey": "ghk-cu-injection",
+    "photo": "pp-ghk-inj",
+    "photoAlt": "Smiling woman in her fifties having coffee with a friend outdoors",
+    "cardBlurb": "A naturally occurring copper peptide, available as a compounded injection when prescribed by a licensed provider."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded IGF-LR3",
+    "vialLabel": [
+      "IGF-LR3",
+      "Injection"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded IGF-LR3 injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "IGF-1 LR3 is not among the peptides FDA acted on in 2026, and its current compounding status could not be confirmed. Check with the pharmacy and Scott before publishing.",
+    "what": [
+      "IGF-LR3 (IGF-1 LR3) is a modified, longer-acting form of insulin-like growth factor 1 (IGF-1), a hormone the body makes that is involved in growth and metabolism.",
+      "Compounded IGF-LR3 injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded IGF-LR3 is not FDA-approved, and the FDA has not approved IGF-LR3 for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "IGF-LR3",
+      "doNotUse": [
+        "You have active cancer or a history of cancer, unless your provider approves treatment.",
+        "You have diabetes or a history of low blood sugar, unless your provider approves treatment.",
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to IGF-LR3 or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Low blood sugar (hypoglycemia). Symptoms include shakiness, sweating, confusion, fast heartbeat, or fainting. Eat or drink something with sugar and contact your provider.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use IGF-LR3 if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on IGF-LR3 is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including any current or past cancer, diabetes, or low blood sugar, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded IGF-LR3 FDA-approved?",
+        "a": "No. Compounded IGF-LR3 is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is IGF-LR3?",
+        "a": "IGF-LR3 (IGF-1 LR3) is a modified, longer-acting form of insulin-like growth factor 1 (IGF-1), a hormone the body makes that is involved in growth and metabolism."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on IGF-LR3 is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "igf-lr3",
+    "name": "IGF-LR3",
+    "pricingKey": "igf-1-lr3",
+    "photo": "pp-igf",
+    "photoAlt": "Smiling man in his forties cooking at home with his partner",
+    "cardBlurb": "A longer-acting form of insulin-like growth factor 1, available as a compounded injection when prescribed by a licensed provider."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded GHK-Cu / BPC-157 / KPV / TB-500",
+    "vialLabel": [
+      "GHK-Cu / BPC-157\nKPV / TB-500",
+      "Injection"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded GHK-Cu / BPC-157 / KPV / TB-500 injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "BPC-157, KPV, and TB-500 were removed from Category 2 in April 2026 and recommended by the advisory committee in July 2026, with no final rule yet. GHK-Cu is still awaiting committee review (due by February 2027). None is on the 503A bulks list. Remedora lists this as \"Klow\"; the site uses the ingredient name. Confirm with Scott before publishing.",
+    "what": [
+      "GHK-Cu / BPC-157 / KPV / TB-500 combines four peptides in one injection: GHK-Cu, a copper peptide found in human plasma; BPC-157, a synthetic 15-amino-acid peptide; KPV, a three-amino-acid fragment of a hormone called alpha-MSH; and TB-500, a synthetic peptide based on part of thymosin beta-4. Each mL contains GHK-Cu 3 mg, BPC-157 10 mg, KPV 3 mg, and TB-500 3 mg.",
+      "Compounded GHK-Cu / BPC-157 / KPV / TB-500 injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded GHK-Cu / BPC-157 / KPV / TB-500 is not FDA-approved, and the FDA has not approved GHK-Cu / BPC-157 / KPV / TB-500 for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "GHK-Cu / BPC-157 / KPV / TB-500",
+      "doNotUse": [
+        "You have active cancer or a history of cancer, unless your provider approves treatment.",
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to GHK-Cu / BPC-157 / KPV / TB-500 or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use GHK-Cu / BPC-157 / KPV / TB-500 if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on GHK-Cu / BPC-157 / KPV / TB-500 is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including any current or past cancer, or Wilson's disease, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded GHK-Cu / BPC-157 / KPV / TB-500 FDA-approved?",
+        "a": "No. Compounded GHK-Cu / BPC-157 / KPV / TB-500 is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is GHK-Cu / BPC-157 / KPV / TB-500?",
+        "a": "GHK-Cu / BPC-157 / KPV / TB-500 combines four peptides in one injection: GHK-Cu, a copper peptide found in human plasma; BPC-157, a synthetic 15-amino-acid peptide; KPV, a three-amino-acid fragment of a hormone called alpha-MSH; and TB-500, a synthetic peptide based on part of thymosin beta-4. Each mL contains GHK-Cu 3 mg, BPC-157 10 mg, KPV 3 mg, and TB-500 3 mg."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on GHK-Cu / BPC-157 / KPV / TB-500 is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "ghk-cu-bpc-157-kpv-tb-500",
+    "name": "GHK-Cu / BPC-157 / KPV / TB-500",
+    "pricingKey": "ghk-cu-bpc-157-kpv-tb-500",
+    "photo": "pp-blend4",
+    "photoAlt": "Smiling couple in their forties walking on a beach at sunset",
+    "cardBlurb": "Four peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded LL-37",
+    "vialLabel": [
+      "LL-37",
+      "Injection"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded LL-37 injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "FDA removed LL-37 from its Category 2 list on April 15, 2026. Its advisory committee review is scheduled before the end of February 2027, and it is not on the 503A bulks list. Confirm with Scott before publishing.",
+    "what": [
+      "LL-37 is a peptide of 37 amino acids that the body's immune system produces. It belongs to a family of peptides called cathelicidins.",
+      "Compounded LL-37 injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded LL-37 is not FDA-approved, and the FDA has not approved LL-37 for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "LL-37",
+      "doNotUse": [
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to LL-37 or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use LL-37 if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on LL-37 is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including any autoimmune or skin condition, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded LL-37 FDA-approved?",
+        "a": "No. Compounded LL-37 is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is LL-37?",
+        "a": "LL-37 is a peptide of 37 amino acids that the body's immune system produces. It belongs to a family of peptides called cathelicidins."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on LL-37 is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "ll-37",
+    "name": "LL-37",
+    "pricingKey": "ll-37",
+    "photo": "pp-ll37",
+    "photoAlt": "Smiling woman in her sixties tending potted plants on her patio",
+    "cardBlurb": "A 37-amino-acid peptide made by the immune system, available as a compounded injection when prescribed by a licensed provider."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded MOTS-c",
+    "vialLabel": [
+      "MOTS-c",
+      "Injection"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded MOTS-c injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "FDA removed MOTS-c from its Category 2 list on April 15, 2026, and its compounding advisory committee voted in July 2026 to recommend adding it to the 503A bulks list. As of late October 2026 there was no final rule, so it is not yet on the list. Confirm with Scott before publishing.",
+    "what": [
+      "MOTS-c is a peptide of 16 amino acids encoded in the DNA of mitochondria, the parts of cells that produce energy.",
+      "Compounded MOTS-c injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded MOTS-c is not FDA-approved, and the FDA has not approved MOTS-c for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "MOTS-c",
+      "doNotUse": [
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to MOTS-c or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Low blood sugar, especially if you also take diabetes medication. Symptoms include shakiness, sweating, or confusion.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use MOTS-c if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on MOTS-c is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including diabetes, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded MOTS-c FDA-approved?",
+        "a": "No. Compounded MOTS-c is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is MOTS-c?",
+        "a": "MOTS-c is a peptide of 16 amino acids encoded in the DNA of mitochondria, the parts of cells that produce energy."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on MOTS-c is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "mots-c",
+    "name": "MOTS-c",
+    "pricingKey": "mots-c",
+    "photo": "pp-motsc",
+    "photoAlt": "Smiling man in his fifties walking briskly on an autumn park path",
+    "cardBlurb": "A 16-amino-acid peptide encoded in mitochondrial DNA, available as a compounded injection when prescribed by a licensed provider."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded Pinealon / PE-22-28 / Selank",
+    "vialLabel": [
+      "Pinealon\nPE-22-28 / Selank",
+      "Injection"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded Pinealon / PE-22-28 / Selank injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "Pinealon, PE-22-28, and Selank is not among the peptides FDA acted on in 2026, and its current compounding status could not be confirmed. Check with the pharmacy and Scott before publishing. Remedora lists a 1-month prescription length for this product.",
+    "what": [
+      "Pinealon / PE-22-28 / Selank combines three synthetic peptides in one injection: Pinealon, a three-amino-acid peptide; PE-22-28, a peptide derived from a protein called spadin; and Selank, an analog of tuftsin, a peptide involved in immune function. Each mL contains 2 mg of each peptide.",
+      "Compounded Pinealon / PE-22-28 / Selank injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Pinealon / PE-22-28 / Selank is not FDA-approved, and the FDA has not approved Pinealon / PE-22-28 / Selank for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "Pinealon / PE-22-28 / Selank",
+      "doNotUse": [
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to Pinealon / PE-22-28 / Selank or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Drowsiness or changes in mood. Contact your provider if you notice new or worsening mood changes.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use Pinealon / PE-22-28 / Selank if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on Pinealon / PE-22-28 / Selank is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including any mental health condition, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded Pinealon / PE-22-28 / Selank FDA-approved?",
+        "a": "No. Compounded Pinealon / PE-22-28 / Selank is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is Pinealon / PE-22-28 / Selank?",
+        "a": "Pinealon / PE-22-28 / Selank combines three synthetic peptides in one injection: Pinealon, a three-amino-acid peptide; PE-22-28, a peptide derived from a protein called spadin; and Selank, an analog of tuftsin, a peptide involved in immune function. Each mL contains 2 mg of each peptide."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on Pinealon / PE-22-28 / Selank is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "pinealon-pe-22-28-selank",
+    "name": "Pinealon / PE-22-28 / Selank",
+    "pricingKey": "pinealon-pe-22-28-selank",
+    "photo": "pp-pinealon",
+    "photoAlt": "Smiling woman in her forties working at a desk by a sunny window",
+    "cardBlurb": "Three peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded Semax / Selank",
+    "vialLabel": [
+      "Semax /\nSelank",
+      "Injection"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded Semax / Selank injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "FDA removed Semax from its Category 2 list on April 15, 2026, and its compounding advisory committee voted in July 2026 to recommend adding it to the 503A bulks list. As of late October 2026 there was no final rule, so it is not yet on the list. Confirm with Scott before publishing. Selank's status could not be confirmed.",
+    "what": [
+      "Semax / Selank combines two synthetic peptides in one injection. Semax is derived from a fragment of adrenocorticotropic hormone (ACTH), and Selank is an analog of tuftsin, a peptide involved in immune function. Each mL contains 1 mg of each peptide.",
+      "Compounded Semax / Selank injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Semax / Selank is not FDA-approved, and the FDA has not approved Semax / Selank for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "Semax / Selank",
+      "doNotUse": [
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to Semax / Selank or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Drowsiness or changes in mood. Contact your provider if you notice new or worsening mood changes.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use Semax / Selank if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on Semax / Selank is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including any mental health condition, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded Semax / Selank FDA-approved?",
+        "a": "No. Compounded Semax / Selank is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is Semax / Selank?",
+        "a": "Semax / Selank combines two synthetic peptides in one injection. Semax is derived from a fragment of adrenocorticotropic hormone (ACTH), and Selank is an analog of tuftsin, a peptide involved in immune function. Each mL contains 1 mg of each peptide."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on Semax / Selank is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "semax-selank",
+    "name": "Semax / Selank",
+    "pricingKey": "semax-selank",
+    "photo": "pp-semax",
+    "photoAlt": "Smiling man in his forties with a mug of coffee in a sunlit living room",
+    "cardBlurb": "Two synthetic peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded Thymosin Alpha-1",
+    "vialLabel": [
+      "Thymosin\nAlpha-1",
+      "Injection"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded Thymosin Alpha-1 injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "Thymosin Alpha-1 is not among the peptides FDA acted on in 2026, and its current compounding status could not be confirmed. Check with the pharmacy and Scott before publishing.",
+    "what": [
+      "Thymosin Alpha-1 is a peptide of 28 amino acids first isolated from the thymus, a gland that plays a role in the immune system.",
+      "Compounded Thymosin Alpha-1 injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Thymosin Alpha-1 is not FDA-approved, and the FDA has not approved Thymosin Alpha-1 for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "Thymosin Alpha-1",
+      "doNotUse": [
+        "You take medication that suppresses your immune system, or have had an organ transplant, unless your provider approves treatment.",
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to Thymosin Alpha-1 or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use Thymosin Alpha-1 if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on Thymosin Alpha-1 is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including any autoimmune condition or organ transplant, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded Thymosin Alpha-1 FDA-approved?",
+        "a": "No. Compounded Thymosin Alpha-1 is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is Thymosin Alpha-1?",
+        "a": "Thymosin Alpha-1 is a peptide of 28 amino acids first isolated from the thymus, a gland that plays a role in the immune system."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on Thymosin Alpha-1 is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "thymosin-alpha-1",
+    "name": "Thymosin Alpha-1",
+    "pricingKey": "thymosin-alpha-1",
+    "photo": "pp-thymosin",
+    "photoAlt": "Smiling grandparents playing with their grandchild in the yard",
+    "cardBlurb": "A 28-amino-acid peptide first isolated from the thymus gland, available as a compounded injection when prescribed by a licensed provider."
+  },
+  {
+    "status": "draft",
+    "group": "peptides",
+    "form": "injection",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and health goals."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "fullName": "Compounded BPC-157 / TB-500",
+    "vialLabel": [
+      "BPC-157 /\nTB-500",
+      "Injection"
+    ],
+    "category": "Prescription Peptide Therapy",
+    "heroIntro": "Explore compounded BPC-157 / TB-500 injection as a potential treatment option, through an online evaluation with a licensed healthcare provider.",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "reviewNote": "FDA removed BPC-157 and TB-500 from its Category 2 list on April 15, 2026, and its compounding advisory committee voted in July 2026 to recommend adding it to the 503A bulks list. As of late October 2026 there was no final rule, so it is not yet on the list. Confirm with Scott before publishing. Remedora lists this as \"Wolverine\"; the site uses the ingredient name. Its price was cut off in the PDF, so the page has no price yet.",
+    "what": [
+      "BPC-157 / TB-500 combines two synthetic peptides in one injection: BPC-157, a 15-amino-acid peptide based on part of a protein found in human gastric juice, and TB-500, a peptide based on part of thymosin beta-4.",
+      "Compounded BPC-157 / TB-500 injection is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded BPC-157 / TB-500 is not FDA-approved, and the FDA has not approved BPC-157 / TB-500 for any use.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "BPC-157 / TB-500",
+      "doNotUse": [
+        "You have active cancer or a history of cancer, unless your provider approves treatment.",
+        "You are pregnant or breastfeeding.",
+        "You have had an allergic reaction to BPC-157 / TB-500 or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away.",
+        "Signs of infection at the injection site, such as increasing redness, warmth, swelling, pus, or fever. Contact your provider right away."
+      ],
+      "common": "redness, pain, swelling, or itching at the injection site, headache, nausea, flushing, dizziness, and tiredness.",
+      "pregnancy": "Do not use BPC-157 / TB-500 if you are pregnant or breastfeeding. Its safety during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on BPC-157 / TB-500 is limited, and its long-term safety is not known. Tell your provider about all medical conditions, including any current or past cancer, and all medications and supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded BPC-157 / TB-500 FDA-approved?",
+        "a": "No. Compounded BPC-157 / TB-500 is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is BPC-157 / TB-500?",
+        "a": "BPC-157 / TB-500 combines two synthetic peptides in one injection: BPC-157, a 15-amino-acid peptide based on part of a protein found in human gastric juice, and TB-500, a peptide based on part of thymosin beta-4."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is there research on this peptide?",
+        "a": "Human research on BPC-157 / TB-500 is limited, and its long-term safety is not known. Your provider can discuss what is and is not known before you decide on treatment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "slug": "bpc-157-tb-500",
+    "name": "BPC-157 / TB-500",
+    "pricingKey": "bpc-157-tb-500",
+    "photo": "pp-bpc-tb",
+    "photoAlt": "Smiling woman in her fifties walking on a trail with a friend",
+    "cardBlurb": "Two synthetic peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
+  },
+  {
+    "status": "draft",
+    "group": "antiparasitic",
+    "form": "capsule",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, symptoms, and recent travel."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "category": "Prescription Antiparasitic Care",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "ivermectin",
+    "name": "Ivermectin",
+    "fullName": "Compounded Ivermectin",
+    "pricingKey": "ivermectin",
+    "heroIntro": "Explore compounded ivermectin capsules as a potential treatment option for certain parasitic infections, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "An antiparasitic medication in a compounded capsule, prescribed by a licensed provider when appropriate.",
+    "vialLabel": [
+      "Ivermectin",
+      "Capsules"
+    ],
+    "what": [
+      "Ivermectin is an antiparasitic medication that acts on the nerve and muscle cells of certain parasites. It is used in the treatment of certain parasitic worm infections, such as strongyloidiasis of the intestine and onchocerciasis.",
+      "Compounded ivermectin capsules are a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider. Each capsule contains ivermectin 12 mg.",
+      "Compounded ivermectin is not FDA-approved and is not an FDA-approved generic equivalent of any brand-name medication.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "photo": "ap-ivermectin",
+    "photoAlt": "Smiling couple in their forties hiking with backpacks on a mountain trail",
+    "reviewNote": "Ivermectin draws heightened FDA and LegitScript scrutiny because of off-label promotion, for example for COVID-19. The page describes only what the drug is and its established uses, and makes no other claims. Confirm with Scott before publishing.",
+    "isi": {
+      "doNotUse": [
+        "You have had an allergic reaction to ivermectin or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Confusion, unusual sleepiness, trouble walking or loss of balance, seizures, or fainting. Get medical help right away. These effects are more likely if you take more than prescribed.",
+        "A serious brain reaction in people with a heavy Loa loa (African eye worm) infection. Tell your provider if you have lived in or traveled to Central or West Africa.",
+        "Itching, rash, fever, swollen lymph nodes, joint pain, or eye swelling soon after treatment, which can occur as parasites die, especially in people with onchocerciasis.",
+        "Low blood pressure, including dizziness when standing up.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away."
+      ],
+      "common": "dizziness, nausea, diarrhea, itching, rash, and tiredness.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including liver disease, and all medications you take, especially blood thinners such as warfarin and medications that cause drowsiness. Tell your provider about any travel to or time spent in Central or West Africa."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded ivermectin FDA-approved?",
+        "a": "No. Compounded ivermectin is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Is this the same as ivermectin sold for animals?",
+        "a": "No. Ivermectin products made for animals are different from medication prescribed for people and can be dangerous if taken by people. Only take medication prescribed for you."
+      },
+      {
+        "q": "Can I take ivermectin with my other medications?",
+        "a": "Some medications can interact with ivermectin, including blood thinners such as warfarin and medications that cause drowsiness. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
+  },
+  {
+    "status": "draft",
+    "group": "antiparasitic",
+    "form": "capsule",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, symptoms, and recent travel."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "category": "Prescription Antiparasitic Care",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "mebendazole",
+    "name": "Mebendazole",
+    "fullName": "Compounded Mebendazole",
+    "pricingKey": "mebendazole",
+    "heroIntro": "Explore compounded mebendazole capsules as a potential treatment option for certain intestinal worm infections, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "An antiparasitic medication for certain intestinal worm infections, in a compounded capsule.",
+    "vialLabel": [
+      "Mebendazole",
+      "Capsules"
+    ],
+    "what": [
+      "Mebendazole is an antiparasitic medication that keeps certain worms from absorbing the sugar they need to survive. It is used in the treatment of intestinal worm infections such as pinworm, roundworm, whipworm, and hookworm.",
+      "Compounded mebendazole capsules are a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider. Each capsule contains mebendazole 100 mg.",
+      "Compounded mebendazole is not FDA-approved and is not an FDA-approved generic equivalent of any brand-name medication.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "photo": "ap-mebendazole",
+    "photoAlt": "Smiling family of three having a picnic in a sunny park",
+    "reviewNote": "Mebendazole is FDA-approved as a chewable tablet for intestinal worm infections; this compounded capsule is not. Off-label promotion, for example in cancer, draws scrutiny, and the page makes no such claims. Confirm with Scott before publishing.",
+    "isi": {
+      "doNotUse": [
+        "You have had an allergic reaction to mebendazole or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Seizures. Get medical help right away.",
+        "Serious skin reactions, including blistering, peeling, or a spreading rash, especially when taken with metronidazole. Do not take with metronidazole unless your provider tells you to.",
+        "Low white blood cell counts, which can cause fever, sore throat, or frequent infections, especially with higher doses or longer use.",
+        "Liver problems, especially with longer use. Symptoms include yellowing of the skin or eyes, dark urine, or pain in the upper right stomach.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away."
+      ],
+      "common": "stomach pain, diarrhea, gas, nausea, vomiting, and rash.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. Mebendazole may harm an unborn baby, especially early in pregnancy.",
+      "tellProvider": "Tell your provider about all medical conditions, including liver disease or a blood disorder, and all medications you take, especially metronidazole."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded mebendazole FDA-approved?",
+        "a": "No. Compounded mebendazole is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Should my household be treated too?",
+        "a": "Some worm infections, such as pinworm, spread easily between people who live together. Your provider can advise whether others in your household should be evaluated."
+      },
+      {
+        "q": "Can I take mebendazole with my other medications?",
+        "a": "Mebendazole should not be taken with metronidazole unless your provider tells you to. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
+  },
+  {
+    "status": "draft",
+    "group": "antiparasitic",
+    "form": "capsule",
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions and any prescribed dosage are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, symptoms, and recent travel."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "category": "Prescription Antiparasitic Care",
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "slug": "ivermectin-mebendazole",
+    "name": "Ivermectin & Mebendazole",
+    "fullName": "Compounded Ivermectin & Mebendazole",
+    "pricingKey": "ivermectin-mebendazole",
+    "heroIntro": "Explore compounded ivermectin and mebendazole capsules, which combine two antiparasitic medications in one capsule, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "Two antiparasitic medications combined in one compounded capsule, prescribed by a licensed provider when appropriate.",
+    "vialLabel": [
+      "Ivermectin &\nMebendazole",
+      "Capsules"
+    ],
+    "what": [
+      "Ivermectin & Mebendazole combines two antiparasitic medications in one capsule. Ivermectin acts on the nerve and muscle cells of certain parasites, and mebendazole keeps certain worms from absorbing the sugar they need to survive.",
+      "Compounded ivermectin & mebendazole capsules are a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider. Each capsule contains ivermectin 25 mg and mebendazole 250 mg.",
+      "Compounded ivermectin & mebendazole is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "photo": "ap-combo",
+    "photoAlt": "Smiling woman in her fifties gardening with her partner",
+    "reviewNote": "This combination, at ivermectin 25 mg and mebendazole 250 mg per capsule, is commonly marketed in off-label \"protocols\" and is likely the highest-risk product in this group for LegitScript. The 25 mg ivermectin strength is also higher per capsule than typical single doses. Confirm with Scott before publishing.",
+    "isi": {
+      "subject": "ivermectin & mebendazole",
+      "doNotUse": [
+        "You have had an allergic reaction to ivermectin or any of the ingredients in your medication.",
+        "You have had an allergic reaction to mebendazole or any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Confusion, unusual sleepiness, trouble walking or loss of balance, seizures, or fainting. Get medical help right away. These effects are more likely if you take more than prescribed.",
+        "A serious brain reaction in people with a heavy Loa loa (African eye worm) infection. Tell your provider if you have lived in or traveled to Central or West Africa.",
+        "Itching, rash, fever, swollen lymph nodes, joint pain, or eye swelling soon after treatment, which can occur as parasites die, especially in people with onchocerciasis.",
+        "Low blood pressure, including dizziness when standing up.",
+        "Seizures. Get medical help right away.",
+        "Serious skin reactions, including blistering, peeling, or a spreading rash, especially when taken with metronidazole. Do not take with metronidazole unless your provider tells you to.",
+        "Low white blood cell counts, which can cause fever, sore throat, or frequent infections, especially with higher doses or longer use.",
+        "Liver problems, especially with longer use. Symptoms include yellowing of the skin or eyes, dark urine, or pain in the upper right stomach.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash. Get emergency help right away."
+      ],
+      "common": "dizziness, nausea, diarrhea, stomach pain, gas, vomiting, itching, rash, and tiredness.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. Mebendazole may harm an unborn baby, especially early in pregnancy.",
+      "tellProvider": "Tell your provider about all medical conditions, including liver disease or a blood disorder, and all medications you take, especially blood thinners such as warfarin, metronidazole, and medications that cause drowsiness. Tell your provider about any travel to or time spent in Central or West Africa."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded ivermectin & mebendazole FDA-approved?",
+        "a": "No. Compounded ivermectin & mebendazole is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Why combine two medications?",
+        "a": "Ivermectin and mebendazole act on parasites in different ways. Your provider will determine whether a combination is appropriate for you or whether a single medication is a better fit."
+      },
+      {
+        "q": "Is this the same as ivermectin sold for animals?",
+        "a": "No. Ivermectin products made for animals are different from medication prescribed for people and can be dangerous if taken by people. Only take medication prescribed for you."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ]
   }
 ]

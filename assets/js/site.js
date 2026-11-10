@@ -68,7 +68,7 @@
   // Sticky CTA (home, mobile): show after the hero, hide over the closing banner and footer
   var bar = document.getElementById('sticky-cta');
   if (bar && 'IntersectionObserver' in window) {
-    var hero = document.querySelector('.prod-cards');
+    var hero = document.querySelector('[data-sticky-after]') || document.querySelector('.prod-cards');
     var ends = [document.querySelector('.cta-band'), document.querySelector('.site-footer')];
     var pastHero = false, atEnd = new Set();
     function update() {

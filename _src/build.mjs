@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 // TAM Longevity static site builder. Zero dependencies.
-// Edit _src/site.json (links, CTA target, contact) and _src/products.json (products, pricing),
-// then run:  node _src/build.mjs
-// Output is plain HTML in the site root, ready for GitHub Pages.
+// Edit _src/site.json (links, CTA target, contact, categories), _src/products.json (products)
+// and _src/pricing.json (Remedora costs and the price multiplier), then run:
+//   node _src/build.mjs            live build into the site root, ready for GitHub Pages
+//   node _src/build.mjs --preview  review build into _preview/, including "status": "draft" products
+// Draft products are never written to the site root, so they cannot be pushed live by accident.
 
 import fs from 'fs';
 import path from 'path';
@@ -10,10 +12,32 @@ import { fileURLToPath } from 'url';
 
 const SRC = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(SRC, '..');
+const PREVIEW = process.argv.includes('--preview');
+const OUT = PREVIEW ? path.join(ROOT, '_preview') : ROOT;
 const site = JSON.parse(fs.readFileSync(path.join(SRC, 'site.json'), 'utf8'));
-const products = JSON.parse(fs.readFileSync(path.join(SRC, 'products.json'), 'utf8'));
+const allProducts = JSON.parse(fs.readFileSync(path.join(SRC, 'products.json'), 'utf8'));
+const pricing = JSON.parse(fs.readFileSync(path.join(SRC, 'pricing.json'), 'utf8'));
 const faqData = JSON.parse(fs.readFileSync(path.join(SRC, 'faq.json'), 'utf8'));
 const YEAR = new Date().getFullYear();
+
+const products = allProducts.filter((p) => PREVIEW || p.status !== 'draft');
+const categories = site.categories
+  .map((c) => ({ ...c, items: products.filter((p) => p.group === c.slug) }))
+  .filter((c) => c.items.length);
+const catOf = (p) => categories.find((c) => c.slug === p.group);
+
+// Dosage forms: which blank container photo to use and the default title suffix.
+const FORMS = {
+  injection: { img: 'vial', suffix: 'Injection' },
+  rdt: { img: 'bottle', suffix: 'Oral Rapid Dissolving Tablets' },
+  tablet: { img: 'bottle', suffix: 'Tablets' },
+  cream: { img: 'jar', suffix: 'Cream' },
+  capsule: { img: 'bottle', suffix: 'Capsules' }
+};
+const formName = (p) => p.formName ?? FORMS[p.form || 'injection'].suffix;
+const title = (p) => `${p.fullName} ${formName(p)}`.trim();
+// A category whose only product shares its slug (Hair Loss) has no hub page: its links go straight to the product.
+const isSingle = (c) => c.items.length === 1 && c.items[0].slug === c.slug;
 
 // ---------- icons (Lucide, MIT) ----------
 const ICONS = {
@@ -42,11 +66,37 @@ const plans = (p) => {
   const base = p.pricing.find((x) => x.months === 1)?.perMonth ?? p.pricing[0].perMonth;
   return p.pricing.map((x) => ({ ...x, save: (base - x.perMonth) * x.months }));
 };
-const lowest = (p) => Math.min(...p.pricing.map((x) => x.perMonth));
+// Strength-based pricing from pricing.json: cost x multiplier, rounded up, unless a row sets "price".
+// Rows with a null cost are skipped until the cost is filled in.
+const strengths = (p) => {
+  const e = pricing.products[p.pricingKey];
+  if (!e) throw new Error(`${p.slug || p.name}: no pricing.json entry "${p.pricingKey}"`);
+  const all = e.rows.map((x) => ({ ...x, price: x.price ?? (x.cost == null ? null : Math.ceil(x.cost * pricing.multiplier)) }));
+  return { ...e, all, rows: all.filter((x) => x.price != null) };
+};
+const fromPrice = (keys) => Math.min(...keys.flatMap((k) => strengths({ pricingKey: k }).rows.map((x) => x.price)));
+
+// Pack-size pricing: strengths down the side, pack sizes across the top.
+// Rows in pricing.json with no cost yet are left off: a pack size or strength with no prices disappears,
+// and a single missing price is left blank.
+function priceTable(s, caption) {
+  const packs = [...new Set(s.rows.map((x) => x.pack))].sort((a, b) => a - b);
+  const labels = [...new Set(s.rows.map((x) => x.label))];
+  const unit = s.packUnit || "tablets";
+  const cell = (l, k) => {
+    const x = s.rows.find((y) => y.label === l && y.pack === k);
+    return x ? `<td><strong>${money(x.price)}</strong></td>` : "<td class=\"na\">&nbsp;</td>";
+  };
+  return `<table class="price-table">
+        <caption class="sr-only">${caption}</caption>
+        <thead><tr><th scope="col">${labels.length > 1 ? "Strength" : "Pack"}</th>${packs.map((k) => `<th scope="col">${k} ${unit}</th>`).join("")}</tr></thead>
+        <tbody>${labels.map((l) => `<tr><th scope="row">${labels.length > 1 ? l : "Price"}</th>${packs.map((k) => cell(l, k)).join("")}</tr>`).join("")}</tbody>
+      </table>`;
+}
 const cta = (r, label = site.assessmentLabel, cls = '') =>
   `<a class="btn btn-gold ${cls}" href="${r}${site.assessmentUrl}">${label}${icon('arrow')}</a>`;
 const write = (rel, html) => {
-  const out = path.join(ROOT, rel);
+  const out = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, html);
   console.log('wrote', rel);
@@ -82,26 +132,25 @@ ${site.noindex ? '<meta name="robots" content="noindex, nofollow">\n' : ''}<link
 </head>`;
 }
 
-function header(r, localAnchors) {
+// Header: logo, page links and CTA, then a bar with one button per treatment category.
+// "active" is the category slug of the current page, highlighted in the bar.
+function header(r, localAnchors, active = '') {
   const link = (n) =>
     n.href.startsWith('#') ? (localAnchors ? n.href : `${r}${n.href}`) : `${r}${n.href}`;
-  const treatments = products
-    .map((p) => `<a href="${r}${p.slug}/">${p.fullName}</a>`)
+  const catBar = categories
+    .map((c) => `<a href="${r}${c.slug}/"${c.slug === active ? ' aria-current="page"' : ''}>${c.navLabel || c.name}</a>`)
     .join('');
   return `<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-row">
     <a class="logo" href="${r}" aria-label="TAM Longevity home"><img src="${r}assets/brand/tam-longevity-logo-gold.svg" alt="TAM Longevity" width="140" height="60"></a>
     <nav class="nav" id="site-nav" aria-label="Main">
-      <div class="nav-group">
-        <button class="nav-drop" aria-expanded="false" aria-controls="drop-treatments">Treatments${icon('chevron')}</button>
-        <div class="drop" id="drop-treatments">${treatments}<a href="${r}">All Weight Management</a></div>
-      </div>
       ${site.nav.map((n) => `<a href="${link(n)}">${n.label}</a>`).join('\n      ')}
     </nav>
     <a class="btn btn-gold btn-sm header-cta" href="${r}${site.assessmentUrl}">Get Started${icon('arrow')}</a>
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">${icon('menu', 'i-open')}${icon('close', 'i-close')}</button>
   </div>
+  <nav class="cat-bar" aria-label="Treatments"><div class="wrap cat-bar-row">${catBar}</div></nav>
 </header>`;
 }
 
@@ -142,12 +191,12 @@ function footer(r) {
   <div class="wrap footer-grid">
     <div class="footer-brand">
       <img src="${r}assets/brand/tam-longevity-logo-gold.svg" alt="TAM Longevity" width="150" height="64" loading="lazy">
-      <p>Personalized medical weight management with licensed healthcare providers.</p>
+      <p>Personalized online care with licensed healthcare providers.</p>
       ${contact ? `<ul class="footer-contact">${contact}</ul>` : ''}
     </div>
     <div>
       <h3>Treatments</h3>
-      <ul>${products.map((p) => `<li><a href="${r}${p.slug}/">${p.fullName}</a></li>`).join('')}</ul>
+      <ul>${categories.map((c) => `<li><a href="${r}${c.slug}/">${c.name}</a></li>`).join('')}</ul>
     </div>
     <div>
       <h3>Company</h3>
@@ -165,12 +214,12 @@ function footer(r) {
 </footer>`;
 }
 
-function page({ title, desc, depth, canonical, body, localAnchors = false, extra = '' }) {
+function page({ title, desc, depth, canonical, body, localAnchors = false, extra = '', draft = false, reviewNote = '', active = '' }) {
   const r = '../'.repeat(depth);
   return `${head({ title, desc, r, canonical })}
 <body>
-${header(r, localAnchors)}
-<main id="main">
+${header(r, localAnchors, active)}
+${draft ? `<div class="draft-ribbon" role="note"><strong>Draft for review.</strong> This page is not on the live site.${reviewNote ? `<span class="review-note"><strong>Review note:</strong> ${reviewNote}</span>` : ''}</div>\n` : ''}<main id="main">
 ${body}
 </main>
 ${footer(r)}
@@ -181,11 +230,17 @@ ${extra}
 }
 
 // ---------- reusable sections ----------
+// One blank-label photo per container type; the product name is live HTML on the label.
 function vial(p, sizes = '(max-width: 760px) 60vw, 360px') {
+  // "\n" in a label line breaks it; names longer than 11 characters shrink to fit the label.
   const [l1, l2] = p.vialLabel;
-  return `<figure class="vial" aria-label="${l1} ${l2} vial illustration">
-  <img src="../assets/img/vial-600.webp" srcset="../assets/img/vial-300.webp 300w, ../assets/img/vial-600.webp 600w, ../assets/img/vial-900.webp 900w" sizes="${sizes}" alt="" width="600" height="920" fetchpriority="high">
-  <span class="vial-label"><b>${l1}</b><span>${l2}</span><i>Rx Only</i></span>
+  const img = FORMS[p.form || 'injection'].img;
+  const longest = Math.max(...[l1, l2].flatMap((t) => t.split('\n')).map((t) => t.length));
+  const fit = longest > 13 ? ` style="--lfs: ${(84 / longest).toFixed(2)}cqw"` : '';
+  const br = (t) => t.split('\n').join('<br>');
+  return `<figure class="vial vial-${img}" aria-label="${l1.replace('\n', ' ')} ${l2} ${img} illustration">
+  <img src="../assets/img/${img}-600.webp" srcset="../assets/img/${img}-300.webp 300w, ../assets/img/${img}-600.webp 600w, ../assets/img/${img}-900.webp 900w" sizes="${sizes}" alt="" width="600" height="920" fetchpriority="high">
+  <span class="vial-label${longest > 11 ? ' long' : ''}"${fit}><b>${br(l1)}</b><span>${br(l2)}</span><i>Rx Only</i></span>
 </figure>`;
 }
 
@@ -229,9 +284,9 @@ function faqList(items) {
 
 function isiBody(p) {
   const i = p.isi;
-  return `<p class="isi-lede"><strong>${p.fullName} is not FDA-approved.</strong> The information below summarizes important risks associated with ${p.name.toLowerCase()}. It does not include all possible risks. Discuss your full medical history and all medications with your healthcare provider.</p>
-      <div class="boxed"><h3>Warning: Risk of Thyroid C-Cell Tumors</h3><p>${i.boxed}</p></div>
-      <h3>Do not use ${p.name.toLowerCase()} if:</h3>
+  return `<p class="isi-lede"><strong>${p.fullName} ${p.plural ? 'are' : 'is'} not FDA-approved.</strong> The information below summarizes important risks associated with ${i.subject || p.name.toLowerCase()}. It does not include all possible risks. Discuss your full medical history and all medications with your healthcare provider.</p>
+      ${i.boxed ? `<div class="boxed"><h3>${i.boxedTitle}</h3><p>${i.boxed}</p></div>` : ''}
+      <h3>Do not use ${i.subject || p.name.toLowerCase()} if:</h3>
       <ul>${i.doNotUse.map((x) => `<li>${x}</li>`).join('')}</ul>
       <h3>Possible serious side effects include:</h3>
       <ul>${i.serious.map((x) => `<li>${x}</li>`).join('')}</ul>
@@ -242,21 +297,78 @@ function isiBody(p) {
       ${i.tellProvider ? `<p>${i.tellProvider}</p>` : ''}
       <p>This is a summary, not a complete list of risks. Your prescribing provider and dispensing pharmacist should review the full safety information relevant to your treatment.</p>
       <p class="isi-report"><strong>To report a side effect,</strong> contact your care team or call TAM Longevity at <a href="tel:${site.contact.phone.replace(/[^0-9]/g, '')}">${site.contact.phone}</a>. For a medical emergency, call 911.</p>
-      <p>Tell your provider about all medicines you take, including insulin or sulfonylureas. You are encouraged to report negative side effects of prescription drugs to the FDA. Visit <a href="https://www.fda.gov/medwatch" rel="noopener">www.fda.gov/medwatch</a> or call 1-800-FDA-1088.</p>`;
+      <p>${i.closing ? i.closing + ' ' : ''}You are encouraged to report negative side effects of prescription drugs to the FDA. Visit <a href="https://www.fda.gov/medwatch" rel="noopener">www.fda.gov/medwatch</a> or call 1-800-FDA-1088.</p>`;
 }
 
 // ---------- product page ----------
-function productPage(p) {
-  const pl = plans(p);
-  const priceCells = pl
-    .map(
-      (x) => `<li class="plan">
+function priceBlock(p) {
+  if (p.pricing) {
+    const cells = plans(p)
+      .map(
+        (x) => `<li class="plan">
           <span class="plan-term">${x.months} Month${x.months > 1 ? 's' : ''}</span>
           <span class="plan-price"><strong>${money(x.perMonth)}</strong>/mo</span>
           <span class="plan-save">${x.save > 0 ? `(Save ${money(x.save)})` : '&nbsp;'}</span>
         </li>`
+      )
+      .join('\n        ');
+    return { list: `<ul class="pricing" aria-label="Pricing">\n        ${cells}\n      </ul>`, note: site.pricingNote, states: '' };
+  }
+  if (p.formulas) {
+    const from = fromPrice(p.formulas.map((f) => f.pricingKey));
+    return {
+      list: `<ul class="pricing pricing-strengths n1" aria-label="Pricing"><li class="plan"><span class="plan-term">${p.formulas.length} formulas</span><span class="plan-price">from <strong>${money(from)}</strong></span><span class="plan-save"><a href="#formulas">Compare formulas and pricing</a></span></li></ul>`,
+      note: `${p.heroPriceNote || 'Price depends on the formula and pack size your provider prescribes.'} ${site.pricingNote}.`,
+      states: ""
+    };
+  }
+  const s = strengths(p);
+  if (!s.rows.length) return { list: '', note: 'Pricing for this treatment is being finalized.', states: s.states || '' };
+  if (s.rows.some((x) => x.pack)) {
+    return { list: priceTable(s, `${title(p)} pricing by strength and pack size`), note: `Price per pack, by prescribed strength. Your provider determines the strength and quantity that are appropriate for you. ${site.pricingNote}.`, states: s.states || "" };
+  }
+  const cells = s.rows
+    .map(
+      (x) => `<li class="plan">
+          <span class="plan-term">${x.label}${x.pack ? ` &middot; ${x.pack} ct` : ''}</span>
+          <span class="plan-price"><strong>${money(x.price)}</strong></span>
+          <span class="plan-save">${s.unit}</span>
+        </li>`
     )
     .join('\n        ');
+  return {
+    list: `<ul class="pricing pricing-strengths n${Math.min(s.rows.length, 4)}" aria-label="Pricing by strength">\n        ${cells}\n      </ul>`,
+    note: `${s.rows.length > 1 ? site.pricingNoteStrength : 'Your provider determines whether this treatment and dosage are appropriate for you.'} ${site.pricingNote}.`,
+    states: s.states || ''
+  };
+}
+
+function formulaSection(p) {
+  return `<section class="section formulas" id="formulas">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Available Formulas</h2>
+      <p>${p.formulasIntro}</p>
+    </div>
+    <ul class="formula-list">
+      ${p.formulas.map((f) => {
+        const s = strengths(f);
+        return `<li class="formula reveal">
+        <h3>${f.name}</h3>
+        <p class="formula-ing">${f.ingredients}</p>
+        <p>${f.blurb}</p>
+        ${s.rows.some((x) => x.pack) ? priceTable(s, `${f.name} pricing`) : `<p class="formula-price">${s.rows.map((x) => `<strong>${money(x.price)}</strong> ${s.unit}`).join(' &middot; ')}</p>`}
+        ${s.states ? `<p class="formula-states">${s.states}.</p>` : ""}
+      </li>`;
+      }).join("\n      ")}
+    </ul>
+    <p class="formula-note">${p.formulasNote || 'Price per pack. Your provider determines whether a formula is appropriate for you, and which strength and quantity to prescribe.'}</p>
+  </div>
+</section>`;
+}
+
+function productPage(p) {
+  const price = priceBlock(p);
   const included = p.included;
   const body = `
 <section class="product-hero">
@@ -264,29 +376,28 @@ function productPage(p) {
     <div class="hero-media reveal">${vial(p)}</div>
     <div class="hero-copy">
       <p class="eyebrow">TAM Longevity</p>
-      <h1>${p.fullName} Injection</h1>
+      <h1>${title(p)}</h1>
       <p class="hero-sub">${p.category}</p>
       <p class="hero-intro">${p.heroIntro}</p>
-      <ul class="pricing" aria-label="Pricing">
-        ${priceCells}
-      </ul>
-      <div class="hero-cta">${cta('../')}<p class="price-note">${site.pricingNote}</p></div>
-      <p class="elig-note">${p.eligibilityNote}</p>
+      ${price.list}
+      <div class="hero-cta">${cta('../')}<p class="price-note">${price.note}</p></div>
+      <p class="elig-note">${p.eligibilityNote}${price.states ? ` ${price.states}.` : ''}</p>
     </div>
   </div>
   <div class="wrap">
-    <div class="notice reveal">${icon('info')}<p><strong>${p.fullName} is not FDA-approved.</strong> The FDA has not reviewed this compounded medication for safety, effectiveness, or quality before marketing. A prescription is required, and treatment is available only when medically appropriate.</p></div>
+    <div class="notice reveal">${icon('info')}<p><strong>${p.fullName} ${p.plural ? 'are' : 'is'} not FDA-approved.</strong> The FDA has not reviewed this compounded medication for safety, effectiveness, or quality before marketing. A prescription is required, and treatment is available only when medically appropriate.</p></div>
     <p class="img-note">Product image is an illustration and does not represent the actual packaging from the dispensing pharmacy.</p>
   </div>
 </section>
 
 <section class="section what">
   <div class="wrap what-grid reveal">
-    <h2>What Is ${p.fullName}?</h2>
+    <h2>What ${p.plural ? 'Are' : 'Is'} ${p.fullName}?</h2>
     <div class="what-copy">${p.what.map((t) => `<p>${t}</p>`).join('')}</div>
   </div>
 </section>
 
+${p.formulas ? formulaSection(p) : ""}
 <section class="section included">
   <div class="wrap">
     <h2 class="center reveal">What&rsquo;s Included With TAM Longevity</h2>
@@ -298,12 +409,12 @@ function productPage(p) {
 
 ${howItWorks(p.steps)}
 
-<section class="section admin">
+${p.administration ? `<section class="section admin">
   <div class="wrap what-grid reveal">
-    <h2>How Is ${p.fullName} Administered?</h2>
+    <h2>How ${p.plural ? 'Are' : 'Is'} ${p.fullName} Administered?</h2>
     <div class="what-copy">${p.administration.map((t) => `<p>${t}</p>`).join('')}</div>
   </div>
-</section>
+</section>` : ''}
 
 <section class="section why">
   <div class="wrap">
@@ -347,81 +458,58 @@ ${howItWorks(p.steps)}
 ${ctaBand('../', 'Your Care Starts Here.', p.ctaSub, site.assessmentLabel, 'Prescription eligibility and medication availability are subject to medical evaluation and applicable law.')}
 `;
   const tray = `<aside class="isi-tray" id="isi-tray" aria-label="Important Safety Information summary">
-  <button class="isi-tray-toggle" aria-expanded="false" aria-controls="isi-tray-body"><span><strong>Important Safety Information</strong><em>${p.fullName} is not FDA-approved. Boxed warning: risk of thyroid C-cell tumors.</em></span>${icon('chevron')}</button>
+  <button class="isi-tray-toggle" aria-expanded="false" aria-controls="isi-tray-body"><span><strong>Important Safety Information</strong><em>${p.fullName} ${p.plural ? 'are' : 'is'} not FDA-approved.${p.isi.traySummary ? ' ' + p.isi.traySummary : ''}</em></span>${icon('chevron')}</button>
   <div class="isi-tray-body" id="isi-tray-body" hidden>${isiBody(p)}</div>
 </aside>`;
   write(`${p.slug}/index.html`, page({
-    title: `${p.fullName} Injection | TAM Longevity`,
-    desc: `Explore ${p.fullName.toLowerCase()} for medical weight management with a licensed healthcare provider. Prescription required. Not FDA-approved.`,
+    title: `${title(p)} | TAM Longevity`,
+    desc: p.desc || `Explore ${title(p).toLowerCase()} for ${catOf(p).descPhrase} with a licensed healthcare provider. Prescription required. Not FDA-approved.`,
     depth: 1,
     canonical: `${p.slug}/`,
     body,
     localAnchors: true,
-    extra: tray
+    extra: tray,
+    draft: p.status === 'draft',
+    reviewNote: p.reviewNote || '',
+    active: p.group
   }));
 }
 
-// ---------- home (hub) ----------
-function homePage() {
-  const cards = products
-    .map(
-      (p) => `<li class="prod-card reveal">
-        <a class="prod-media" href="${p.slug}/" tabindex="-1" aria-hidden="true">${vial(p, '160px').replaceAll('../assets', 'assets').replace(' fetchpriority="high"', '')}</a>
-        <div class="prod-copy">
-          <h2><a href="${p.slug}/">${p.fullName}</a></h2>
-          <p>${p.cardBlurb}</p>
-          <a class="btn btn-gold btn-sm" href="${p.slug}/">Learn More${icon('arrow')}</a>
-        </div>
-      </li>`
-    )
-    .join('\n      ');
-  const names = products.map((p) => p.name.toLowerCase());
-  const nameList = names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names.at(-1) : names[0];
-  const compNames = products.map((p) => p.fullName.toLowerCase());
-  const compList = compNames.length > 1 ? compNames.slice(0, -1).join(', ') + ' and ' + compNames.at(-1) : compNames[0];
-  const pl = plans(products[0]);
-  const priceSentence = pl
-    .slice()
-    .reverse()
-    .map((x) => `${money(x.perMonth)} per month with a ${x.months}-month plan`)
-    .join(', ');
-  const faqs = [
-    { q: `Are ${compList} FDA-approved?`, a: `No. ${compList.charAt(0).toUpperCase() + compList.slice(1)} are not FDA-approved, and the FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. Compounded medications are prepared by a licensed pharmacy for an individual patient based on a valid prescription.` },
-    { q: `Who can take ${compNames.join(' or ')}?`, a: 'Only a licensed healthcare provider can determine whether treatment is appropriate for you, after reviewing your medical history, current medications, and health goals. These medications are not right for everyone, including people with a personal or family history of medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).' },
-    { q: 'How is the medication prescribed?', a: 'You complete a secure online health assessment. A licensed healthcare provider reviews your information and, if treatment is appropriate, issues a prescription written for you.' },
-    { q: 'Where is my medication shipped from?', a: 'If prescribed, your medication is dispensed by a licensed U.S. pharmacy partner, including Rush Pharmacy and Epiq Scripts, and shipped to your address where permitted by law. Typical pharmacy processing is 24 to 48 hours after prescription approval; carrier delivery times vary.' },
-    { q: 'How much does it cost?', a: `Illustrative pricing is ${priceSentence}. Final pricing is confirmed with you before you are charged. No insurance is required.` },
-    { q: 'What kind of support will I receive during treatment?', a: 'Your care team is available for treatment-related questions and follow-up care throughout your program, and your provider can adjust your plan as needed.' }
-  ];
-  const body = `
-<section class="hub-hero">
-  <div class="wrap center">
-    <p class="eyebrow">TAM Longevity</p>
-    <h1>Medical Weight Management.<span>Personalized For You.</span></h1>
-    <p class="hero-intro">Compounded GLP-1 treatment options with licensed healthcare providers, personalized care, and ongoing support.</p>
-  </div>
-  <div class="wrap">
-    <ul class="prod-cards">
-      ${cards}
-    </ul>
-    <div class="notice reveal">${icon('info')}<p><strong>Important Medication Information:</strong> ${compList.charAt(0).toUpperCase() + compList.slice(1)} are not FDA-approved medications. The FDA has not reviewed these products for safety, effectiveness, or quality before marketing. A prescription is required, and treatment is available only when medically appropriate.</p></div>
-  </div>
-</section>
+// ---------- shared hub pieces ----------
+const listOf = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(', ') + ' and ' + xs.at(-1) : xs[0]);
+const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 
-${howItWorks([
+function card(href, figure, h, blurb, cta = 'Learn More') {
+  return `<li class="prod-card reveal">
+        <a class="prod-media" href="${href}" tabindex="-1" aria-hidden="true">${figure}</a>
+        <div class="prod-copy">
+          <h2><a href="${href}">${h}</a></h2>
+          <p>${blurb}</p>
+          <a class="btn btn-gold btn-sm" href="${href}">${cta}${icon('arrow')}</a>
+        </div>
+      </li>`;
+}
+// vial() writes ../assets paths for depth-1 pages; rewrite them for the page depth.
+const fig = (p, r) => vial(p, '160px').replaceAll('../assets', `${r}assets`).replace(' fetchpriority="high"', '');
+
+const STEPS = [
   ['Complete Your Health Assessment', 'Provide information about your medical history, current medications, and health concerns.'],
   ['Connect With a Provider', 'A licensed healthcare provider reviews your information and determines whether treatment is appropriate.'],
   ['Receive Your Treatment Plan', 'Your provider discusses available options, potential risks, and recommended follow-up care.'],
   ['Receive Your Medication', 'If prescribed, medication is dispensed by a licensed pharmacy and shipped where permitted by law.']
-], 'How It Works')}
+];
+const SHIP_FAQ = { q: 'Where is my medication shipped from?', a: 'If prescribed, your medication is dispensed by a licensed U.S. pharmacy partner, including Rush Pharmacy and Epiq Scripts, and shipped to your address where permitted by law. Typical pharmacy processing is 24 to 48 hours after prescription approval; carrier delivery times vary.' };
+const RX_FAQ = { q: 'How is the medication prescribed?', a: 'You complete a secure online health assessment. A licensed healthcare provider reviews your information and, if treatment is appropriate, issues a prescription written for you.' };
+const SUPPORT_FAQ = { q: 'What kind of support will I receive during treatment?', a: 'Your care team is available for treatment-related questions and follow-up care throughout your program, and your provider can adjust your plan as needed.' };
 
-<section class="section why hub-why">
+function whyBlock(r, heading, photo = 'couple-hub', alt = 'Smiling active middle-aged couple outdoors') {
+  return `<section class="section why hub-why">
   <div class="wrap">
     <div class="why-card reveal">
-      <picture class="why-img"><img src="assets/img/couple-hub-1024.webp" srcset="assets/img/couple-hub-640.webp 640w, assets/img/couple-hub-1024.webp 1024w, assets/img/couple-hub-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 40vw" alt="Smiling active middle-aged couple outdoors" width="1024" height="576" loading="lazy"></picture>
+      <picture class="why-img"><img src="${r}assets/img/${photo}-1024.webp" srcset="${r}assets/img/${photo}-640.webp 640w, ${r}assets/img/${photo}-1024.webp 1024w, ${r}assets/img/${photo}-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 40vw" alt="${alt}" width="1024" height="576" loading="lazy"></picture>
       <div class="why-copy">
         <p class="eyebrow">Why TAM Longevity</p>
-        <h2>A Trusted Partner in Your Weight Management Journey.</h2>
+        <h2>${heading}</h2>
       </div>
       <ul class="checks checks-detail">
         <li>${icon('check')}<span><strong>Licensed U.S. Providers</strong>Care from experienced, licensed healthcare professionals.</span></li>
@@ -432,11 +520,13 @@ ${howItWorks([
       </ul>
     </div>
   </div>
-</section>
+</section>`;
+}
 
-<section class="section faq-sec" id="faq">
+function faqBlock(r, faqs) {
+  return `<section class="section faq-sec" id="faq">
   <div class="wrap faq-grid">
-    <picture class="faq-img reveal"><img src="assets/img/faq-woman-400.webp" srcset="assets/img/faq-woman-400.webp 400w, assets/img/faq-woman-800.webp 800w" sizes="(max-width: 860px) 0px, 280px" alt="Smiling woman with silver curly hair" width="400" height="400" loading="lazy"></picture>
+    <picture class="faq-img reveal"><img src="${r}assets/img/faq-woman-400.webp" srcset="${r}assets/img/faq-woman-400.webp 400w, ${r}assets/img/faq-woman-800.webp 800w" sizes="(max-width: 860px) 0px, 280px" alt="Smiling woman with silver curly hair" width="400" height="400" loading="lazy"></picture>
     <div>
       <div class="section-head reveal">
         <p class="eyebrow">FAQ</p>
@@ -444,22 +534,173 @@ ${howItWorks([
         <p>Get answers to common questions about our treatments, process, and care.</p>
       </div>
       ${faqList(faqs)}
-      <p class="faq-more"><a href="faq/">See all frequently asked questions${icon('arrow')}</a></p>
+      <p class="faq-more"><a href="${r}faq/">See all frequently asked questions${icon('arrow')}</a></p>
     </div>
   </div>
+</section>`;
+}
+
+// ---------- home (every treatment, grouped by category) ----------
+// Starting price for a product tile: plan pricing, strength/pack pricing, or the cheapest formula.
+function priceFrom(p) {
+  if (p.pricing) return { amt: Math.min(...p.pricing.map((x) => x.perMonth)), unit: 'per month', many: p.pricing.length > 1 };
+  const keys = p.formulas ? p.formulas.map((f) => f.pricingKey) : [p.pricingKey];
+  const rows = keys.flatMap((k) => strengths({ pricingKey: k }).rows);
+  if (!rows.length) return null;
+  const amt = Math.min(...rows.map((x) => x.price));
+  const unit = strengths({ pricingKey: keys[0] }).unit;
+  return { amt, unit: unit === 'per pack' ? 'per pack' : unit, many: new Set(rows.map((x) => x.price)).size > 1 };
+}
+
+function tile(p) {
+  const pf = priceFrom(p);
+  const price = pf ? `<p class="tile-price">${p.formulas ? `${p.formulas.length} formulas &middot; ` : ''}${pf.many ? 'From ' : ''}<strong>${money(pf.amt)}</strong> ${pf.unit}</p>` : '<p class="tile-price tile-price-tbd">Pricing coming soon</p>';
+  return `<li class="tile reveal">
+          <a class="tile-media" href="${p.slug}/" tabindex="-1" aria-hidden="true">${fig(p, '')}</a>
+          <div class="tile-copy">
+            <h4><a href="${p.slug}/">${title(p)}</a></h4>
+            <p class="tile-blurb">${p.cardBlurb}</p>
+            ${price}
+          </div>
+        </li>`;
+}
+
+function homePage() {
+  const count = products.length;
+  const jump = categories
+    .map((c) => `<a href="#cat-${c.slug}">${c.name}<span>${isSingle(c) ? (c.items[0].formulas || []).length || 1 : c.items.length}</span></a>`)
+    .join('');
+  const sections = categories
+    .map((c) => {
+      const n = isSingle(c) ? (c.items[0].formulas || []).length : c.items.length;
+      const more = isSingle(c) ? `<a class="cat-more" href="${c.slug}/">Compare ${n} formulas${icon('arrow')}</a>` : `<a class="cat-more" href="${c.slug}/">View ${c.name}${icon('arrow')}</a>`;
+      return `<section class="cat-sec" id="cat-${c.slug}" aria-labelledby="cat-${c.slug}-h">
+      <div class="cat-head reveal">
+        <div>
+          <p class="eyebrow">${n} ${isSingle(c) ? 'formulas' : n === 1 ? 'treatment' : 'treatments'}</p>
+          <h3 id="cat-${c.slug}-h">${c.name}</h3>
+          <p>${c.blurb}</p>
+        </div>
+        ${more}
+      </div>
+      <ul class="tiles">
+        ${c.items.map(tile).join('\n        ')}
+      </ul>
+    </section>`;
+    })
+    .join('\n    ');
+  const names = categories.map((c) => c.name.toLowerCase());
+  const faqs = [
+    { q: 'What treatments does TAM Longevity offer?', a: `TAM Longevity offers online evaluations for prescription treatment options in ${listOf(names)}. Every treatment requires a prescription from a licensed healthcare provider, who determines whether it is appropriate for you.` },
+    { q: 'Are compounded medications FDA-approved?', a: 'No. Compounded medications are not FDA-approved, and the FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. Compounded medications are prepared by a licensed pharmacy for an individual patient based on a valid prescription.' },
+    RX_FAQ,
+    SHIP_FAQ,
+    { q: 'Which states do you serve?', a: 'TAM Longevity serves patients in all 50 U.S. states through its network of licensed healthcare providers and pharmacy partners. Some treatments are not available in every state; any state limits are shown on the treatment page.' },
+    { q: 'How much does it cost?', a: 'Starting prices are shown above and on each treatment page. Final pricing is confirmed with you before you are charged. No insurance is required.' },
+    SUPPORT_FAQ
+  ];
+  const body = `
+<section class="home-hero" data-sticky-after>
+  <div class="wrap home-hero-grid">
+    <div class="home-hero-copy">
+      <p class="eyebrow">TAM Longevity</p>
+      <h1>Personalized Care.<span>Licensed Providers.</span></h1>
+      <p class="hero-intro">Explore ${names.length > 1 ? `${count} prescription treatment options across ${names.length} areas of care` : `prescription treatment options for ${names[0]}`}, with licensed healthcare providers, personalized care, and ongoing support, all online.</p>
+      <div class="home-hero-cta">${cta('', 'Get Started')}<a class="btn btn-ghost" href="#treatments">Browse Treatments</a></div>
+      <ul class="hero-points">
+        <li>${icon('check')}Licensed U.S. providers</li>
+        <li>${icon('check')}No insurance required</li>
+        <li>${icon('check')}Shipped from licensed U.S. pharmacies</li>
+      </ul>
+    </div>
+    <picture class="home-hero-img reveal"><img src="assets/img/home-hero-1024.webp" srcset="assets/img/home-hero-640.webp 640w, assets/img/home-hero-1024.webp 1024w, assets/img/home-hero-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" alt="${site.homeHeroAlt}" width="1024" height="768" fetchpriority="high"></picture>
+  </div>
 </section>
+
+<section class="section treatments" id="treatments">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Our Treatments</p>
+      <h2>Find the Care That Fits You.</h2>
+      <p>Every treatment starts with an online health assessment and a licensed provider&rsquo;s review.</p>
+    </div>
+    <nav class="cat-jump" aria-label="Treatment categories">${jump}</nav>
+    <div class="notice reveal">${icon('info')}<p><strong>Important Medication Information:</strong> Compounded medications are not FDA-approved. The FDA has not reviewed these products for safety, effectiveness, or quality before marketing. A prescription is required, and treatment is available only when medically appropriate. Prices shown are starting prices; your provider determines the treatment, strength, and quantity that are appropriate for you.</p></div>
+    ${sections}
+  </div>
+</section>
+
+${howItWorks(STEPS, 'How It Works')}
+
+${whyBlock('', 'A Trusted Partner in Your Health Journey.')}
+
+${faqBlock('', faqs)}
 
 ${ctaBand('', 'Start Your Journey Today.', 'Complete a medical assessment to explore your treatment options with a licensed healthcare provider.', 'Get Started')}
 `;
   const bar = `<div class="sticky-cta" id="sticky-cta" aria-hidden="true">${cta('', site.assessmentLabel, 'btn-block')}</div>`;
   write('index.html', page({
-    title: 'TAM Longevity | Personalized Medical Weight Management',
-    desc: 'Compounded GLP-1 treatment options with licensed healthcare providers, personalized care, and ongoing support. Prescription required.',
+    title: 'TAM Longevity | Personalized Care With Licensed Providers',
+    desc: `Prescription treatment options in ${listOf(names)}, with licensed healthcare providers, personalized care, and ongoing support. Prescription required.`,
     depth: 0,
     canonical: '',
     body,
     localAnchors: true,
     extra: bar
+  }));
+}
+
+// ---------- category hub ----------
+function categoryPage(c) {
+  const r = '../';
+  const cards = c.items.map((p) => card(`${r}${p.slug}/`, fig(p, r), title(p), p.cardBlurb)).join('\n      ');
+  const compList = c.compList || listOf([...new Set(c.items.map((p) => p.fullName.toLowerCase()))]);
+  const faqs = [
+    { q: `Are ${compList} FDA-approved?`, a: `No. ${cap(compList)} are not FDA-approved, and the FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. Compounded medications are prepared by a licensed pharmacy for an individual patient based on a valid prescription.` },
+    ...(c.faqs || []),
+    RX_FAQ,
+    SHIP_FAQ,
+    SUPPORT_FAQ
+  ];
+  const planned = c.items.find((p) => p.pricing);
+  if (planned) {
+    const sentence = plans(planned).slice().reverse().map((x) => `${money(x.perMonth)} per month with a ${x.months}-month plan`).join(', ');
+    faqs.splice(faqs.length - 1, 0, { q: 'How much does it cost?', a: `Illustrative pricing for ${planned.fullName.toLowerCase()} injection is ${sentence}. Pricing for other options is shown on each treatment page. Final pricing is confirmed with you before you are charged. No insurance is required.` });
+  }
+  const body = `
+<section class="hub-hero">
+  <div class="wrap center">
+    <p class="eyebrow">TAM Longevity</p>
+    <h1>${c.heroTitle}<span>${c.heroSpan}</span></h1>
+    <p class="hero-intro">${c.intro}</p>
+  </div>
+  <div class="wrap">
+    <ul class="prod-cards">
+      ${cards}
+    </ul>
+    <div class="notice reveal">${icon('info')}<p><strong>Important Medication Information:</strong> ${cap(compList)} are not FDA-approved medications. The FDA has not reviewed these products for safety, effectiveness, or quality before marketing. A prescription is required, and treatment is available only when medically appropriate.</p></div>
+  </div>
+</section>
+
+${howItWorks(STEPS, 'How It Works')}
+
+${whyBlock(r, `A Trusted Partner in Your ${c.name} Journey.`, c.photo, c.photoAlt)}
+
+${faqBlock(r, faqs)}
+
+${ctaBand(r, 'Start Your Journey Today.', 'Complete a medical assessment to explore your treatment options with a licensed healthcare provider.', 'Get Started')}
+`;
+  const bar = `<div class="sticky-cta" id="sticky-cta" aria-hidden="true">${cta(r, site.assessmentLabel, 'btn-block')}</div>`;
+  write(`${c.slug}/index.html`, page({
+    title: `${c.name} | TAM Longevity`,
+    desc: `${c.intro} Prescription required.`,
+    depth: 1,
+    canonical: `${c.slug}/`,
+    body,
+    localAnchors: true,
+    extra: bar,
+    draft: c.items.every((p) => p.status === 'draft'),
+    active: c.slug
   }));
 }
 
@@ -484,12 +725,20 @@ ${ctaBand('../', 'Your Care Starts Here.', 'Explore treatment options with a lic
 
 const soon = (what) => `<div class="placeholder"><p>${what}</p></div>`;
 
+if (PREVIEW) {
+  // The review build is self-contained: copy the static files next to the generated pages.
+  // Empty the folder rather than deleting it, so a local server running inside it keeps working.
+  fs.mkdirSync(OUT, { recursive: true });
+  for (const f of fs.readdirSync(OUT)) fs.rmSync(path.join(OUT, f), { recursive: true, force: true });
+  for (const f of ["assets", "site.webmanifest"]) fs.cpSync(path.join(ROOT, f), path.join(OUT, f), { recursive: true });
+}
 homePage();
+categories.filter((c) => !isSingle(c)).forEach(categoryPage);
 products.forEach(productPage);
 simplePage('get-started', 'Online Assessment', 'Get Started',
   `<p class="lead">Our secure online health assessment is being finalized and will open here soon.</p>
     <p>When it opens, you will answer questions about your medical history, current medications, and health goals. A licensed healthcare provider will review your information and determine whether treatment is appropriate.</p>
-    <div class="chooser">${products.map((p) => `<a class="chooser-item" href="../${p.slug}/"><span>${p.fullName}</span>${icon('arrow')}</a>`).join('')}</div>`,
+    <div class="chooser">${products.map((p) => `<a class="chooser-item" href="../${p.slug}/"><span>${title(p)}</span>${icon('arrow')}</a>`).join('')}</div>`,
   'Start your TAM Longevity online health assessment.');
 simplePage('about', 'About TAM Longevity', 'About',
   `<p class="lead">TAM Longevity is an online healthcare platform that connects patients with licensed medical providers for personalized medical evaluations, treatment options, and ongoing care.</p>
@@ -552,7 +801,7 @@ write('404.html', page({
 }));
 
 // sitemap
-const urls = ['', ...products.map((p) => p.slug + '/'), 'get-started/', 'about/', 'faq/', ...site.legal.map((l) => l.slug + '/')];
+const urls = ['', ...categories.filter((c) => !isSingle(c)).map((c) => c.slug + '/'), ...products.map((p) => p.slug + '/'), 'get-started/', 'about/', 'faq/', ...site.legal.map((l) => l.slug + '/')];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${site.baseUrl}/${u}</loc></url>`).join('\n')}

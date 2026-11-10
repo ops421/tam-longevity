@@ -1,0 +1,691 @@
+{
+  "_readme": "Remedora cost per fill, copied from app.remedora.com/medications on 2026-11-10. Patient price = cost x multiplier, rounded up to the whole dollar. Change the multiplier to reprice every product that uses this file, or set \"price\" on a single row to override it. A null cost means the row was cut off in the PDF export and still needs filling in; it is left off the site until it has a cost. Products with a \"pricing\" list in products.json (the live Semaglutide and Tirzepatide injection pages) do not use this file.",
+  "multiplier": 2,
+  "products": {
+    "semaglutide-oral": {
+      "unit": "per month",
+      "rows": [
+        {
+          "label": "4 mg",
+          "cost": 76
+        },
+        {
+          "label": "6 mg",
+          "cost": 88
+        },
+        {
+          "label": "12 mg",
+          "cost": 102
+        },
+        {
+          "label": "24 mg",
+          "cost": 169
+        }
+      ]
+    },
+    "tirzepatide-oral": {
+      "unit": "per month",
+      "rows": [
+        {
+          "label": "4 mg",
+          "cost": 96
+        },
+        {
+          "label": "6 mg",
+          "cost": 121
+        },
+        {
+          "label": "10 mg",
+          "cost": 135
+        },
+        {
+          "label": "20 mg",
+          "cost": 160
+        }
+      ]
+    },
+    "semaglutide-injection-remedora": {
+      "unit": "per month",
+      "_note": "Reference only. The live semaglutide page keeps its own 1/3/6 month pricing.",
+      "rows": [
+        {
+          "label": "Semaglutide/B12 1mg/0.5mg/1mL",
+          "cost": 65
+        },
+        {
+          "label": "Semaglutide/B12 2mg/0.5mg/1mL",
+          "cost": 70
+        },
+        {
+          "label": "Semaglutide/B12 4mg/0.5mg/1mL",
+          "cost": 74
+        },
+        {
+          "label": "Semaglutide/B12 6mg/0.5mg/1mL",
+          "cost": 86
+        },
+        {
+          "label": "Semaglutide/B12 10mg/0.5mg/1mL",
+          "cost": 94
+        }
+      ]
+    },
+    "tirzepatide-injection-remedora": {
+      "unit": "per month",
+      "_note": "Reference only. The live tirzepatide page keeps its own 1/3/6 month pricing.",
+      "rows": [
+        {
+          "label": "Tirzepatide/B12 10mg/1mg/2mL",
+          "cost": 99
+        },
+        {
+          "label": "Tirzepatide/B12 20mg/1mg/2mL",
+          "cost": 130
+        },
+        {
+          "label": "Tirzepatide/B12 30mg/1mg/2mL",
+          "cost": 145
+        },
+        {
+          "label": "Tirzepatide/B12 40mg/1mg/2mL",
+          "cost": 160
+        },
+        {
+          "label": "Tirzepatide/B12 50mg/1mg/2mL",
+          "cost": 185
+        },
+        {
+          "label": "Tirzepatide/B12 60mg/1mg/2mL",
+          "cost": 200
+        }
+      ]
+    },
+    "semaglutide-microdose": {
+      "unit": "per month",
+      "rows": [
+        {
+          "label": "Semaglutide/B12 1mg/0.5mg/1mL",
+          "cost": 65
+        }
+      ]
+    },
+    "tirzepatide-microdose": {
+      "unit": "per month",
+      "rows": [
+        {
+          "label": "Tirzepatide/B12 10mg/1mg/2mL",
+          "cost": 99
+        }
+      ]
+    },
+    "sildenafil-tablets": {
+      "unit": "per pack",
+      "states": "Not available in California",
+      "rows": [
+        {
+          "label": "20 mg",
+          "pack": 6,
+          "cost": 20
+        },
+        {
+          "label": "25 mg",
+          "pack": 6,
+          "cost": 21
+        },
+        {
+          "label": "50 mg",
+          "pack": 6,
+          "cost": 22
+        },
+        {
+          "label": "100 mg",
+          "pack": 6,
+          "cost": 23
+        },
+        {
+          "label": "20 mg",
+          "pack": 12,
+          "cost": 25
+        },
+        {
+          "label": "25 mg",
+          "pack": 12,
+          "cost": 26
+        },
+        {
+          "label": "50 mg",
+          "pack": 12,
+          "cost": 27
+        },
+        {
+          "label": "100 mg",
+          "pack": 12,
+          "cost": 28
+        },
+        {
+          "label": "20 mg",
+          "pack": 18,
+          "cost": 31
+        },
+        {
+          "label": "25 mg",
+          "pack": 18,
+          "cost": 32
+        },
+        {
+          "label": "50 mg",
+          "pack": 18,
+          "cost": 33
+        },
+        {
+          "label": "100 mg",
+          "pack": 18,
+          "cost": null
+        }
+      ]
+    },
+    "tadalafil-tablets": {
+      "unit": "per pack",
+      "states": "Not available in California",
+      "rows": [
+        {
+          "label": "5 mg",
+          "pack": 6,
+          "cost": 20
+        },
+        {
+          "label": "10 mg",
+          "pack": 6,
+          "cost": 22
+        },
+        {
+          "label": "5 mg",
+          "pack": 12,
+          "cost": 25
+        },
+        {
+          "label": "10 mg",
+          "pack": 12,
+          "cost": 27
+        },
+        {
+          "label": "5 mg",
+          "pack": 18,
+          "cost": 31
+        },
+        {
+          "label": "10 mg",
+          "pack": 18,
+          "cost": 33
+        },
+        {
+          "label": "5 mg",
+          "pack": 30,
+          "cost": null
+        },
+        {
+          "label": "10 mg",
+          "pack": 30,
+          "cost": null
+        }
+      ]
+    },
+    "sildenafil-bremelanotide-pycnogenol": {
+      "unit": "per pack",
+      "rows": [
+        {
+          "label": "80mg/10mg/50mg Tab",
+          "pack": 6,
+          "cost": null
+        },
+        {
+          "label": "80mg/10mg/50mg Tab",
+          "pack": 12,
+          "cost": 96
+        },
+        {
+          "label": "80mg/10mg/50mg Tab",
+          "pack": 18,
+          "cost": 134
+        }
+      ]
+    },
+    "sildenafil-pycnogenol": {
+      "unit": "per pack",
+      "rows": [
+        {
+          "label": "80mg/50mg Tab",
+          "pack": 6,
+          "cost": 26
+        },
+        {
+          "label": "80mg/50mg Tab",
+          "pack": 12,
+          "cost": 32
+        },
+        {
+          "label": "80mg/50mg Tab",
+          "pack": 18,
+          "cost": null
+        }
+      ]
+    },
+    "sildenafil-tadalafil-apomorphine-rdt": {
+      "unit": "per pack",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "40mg/14mg/2mg",
+          "pack": 6,
+          "cost": 41
+        },
+        {
+          "label": "65mg/14mg/2mg",
+          "pack": 6,
+          "cost": 46
+        },
+        {
+          "label": "80mg/16mg/3mg",
+          "pack": 6,
+          "cost": 49
+        },
+        {
+          "label": "40mg/14mg/2mg",
+          "pack": 10,
+          "cost": 47
+        },
+        {
+          "label": "65mg/14mg/2mg",
+          "pack": 10,
+          "cost": 53
+        },
+        {
+          "label": "80mg/16mg/3mg",
+          "pack": 10,
+          "cost": 56
+        },
+        {
+          "label": "40mg/14mg/2mg",
+          "pack": 20,
+          "cost": 54
+        },
+        {
+          "label": "65mg/14mg/2mg",
+          "pack": 20,
+          "cost": 62
+        },
+        {
+          "label": "80mg/16mg/3mg",
+          "pack": 20,
+          "cost": 65
+        }
+      ]
+    },
+    "sildenafil-tadalafil-vardenafil-apomorphine-rdt": {
+      "unit": "per pack",
+      "rows": [
+        {
+          "label": "40mg/4mg/7.5mg/2mg",
+          "pack": 6,
+          "cost": 47
+        },
+        {
+          "label": "40mg/4mg/7.5mg/2mg",
+          "pack": 12,
+          "cost": 74
+        },
+        {
+          "label": "40mg/4mg/7.5mg/2mg",
+          "pack": 18,
+          "cost": 101
+        }
+      ]
+    },
+    "tadalafil-bremelanotide-pycnogenol": {
+      "unit": "per pack",
+      "rows": [
+        {
+          "label": "20mg/5mg/25mg Tab",
+          "pack": 6,
+          "cost": 41
+        },
+        {
+          "label": "20mg/5mg/25mg Tab",
+          "pack": 12,
+          "cost": 62
+        },
+        {
+          "label": "20mg/5mg/25mg Tab",
+          "pack": 18,
+          "cost": 83
+        }
+      ]
+    },
+    "tadalafil-pycnogenol": {
+      "unit": "per pack",
+      "rows": [
+        {
+          "label": "20mg/25mg Tab",
+          "pack": 6,
+          "cost": 27
+        },
+        {
+          "label": "20mg/25mg Tab",
+          "pack": 12,
+          "cost": 34
+        },
+        {
+          "label": "20mg/25mg Tab",
+          "pack": 18,
+          "cost": 41
+        }
+      ]
+    },
+    "tadalafil-sildenafil": {
+      "unit": "per pack",
+      "rows": [
+        {
+          "label": "20mg/70mg Tab",
+          "pack": 6,
+          "cost": 39
+        },
+        {
+          "label": "20mg/70mg Tab",
+          "pack": 12,
+          "cost": 58
+        },
+        {
+          "label": "20mg/70mg Tab",
+          "pack": 18,
+          "cost": 78
+        }
+      ]
+    },
+    "tadalafil-sildenafil-apomorphine-rdt": {
+      "unit": "per pack",
+      "rows": [
+        {
+          "label": "20mg/70mg/4mg",
+          "pack": 6,
+          "cost": 46
+        },
+        {
+          "label": "20mg/70mg/4mg",
+          "pack": 12,
+          "cost": 72
+        },
+        {
+          "label": "20mg/70mg/4mg",
+          "pack": 18,
+          "cost": 98
+        }
+      ]
+    },
+    "tadalafil-vardenafil-d3-k2-chewable": {
+      "unit": "per pack",
+      "rows": [
+        {
+          "label": "5mg/5mg/200IU/1mg Chewable Tablet",
+          "pack": 30,
+          "cost": 35
+        }
+      ]
+    },
+    "pt-141": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "2 mg/mL",
+          "cost": 95
+        }
+      ]
+    },
+    "dutasteride-minoxidil-biotin-d3-k2": {
+      "unit": "per month",
+      "rows": [
+        {
+          "label": "0.5mg/2.5mg/1mg/2000IU/100mcg",
+          "cost": 45
+        }
+      ]
+    },
+    "finasteride-minoxidil-biotin-d3-k2": {
+      "unit": "per month",
+      "rows": [
+        {
+          "label": "1mg/2.5mg/1mg/2000IU/100mcg",
+          "cost": 45
+        }
+      ]
+    },
+    "minoxidil-biotin-d3-k2": {
+      "unit": "per month",
+      "rows": [
+        {
+          "label": "2.5mg/1mg/2000IU/100mcg",
+          "cost": 45
+        }
+      ]
+    },
+    "minoxidil-ghk-cu-apigenin-fisetin": {
+      "unit": "per month",
+      "rows": [
+        {
+          "label": "2.5mg/5mg/50mg/50mg",
+          "cost": 45
+        }
+      ]
+    },
+    "nad-injection": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "1000 mg/10 mL",
+          "cost": 85
+        }
+      ]
+    },
+    "glutathione": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "200 mg/mL",
+          "cost": 75
+        }
+      ]
+    },
+    "mic-b12": {
+      "unit": "per bottle",
+      "states": "Not available in California or Puerto Rico",
+      "rows": [
+        {
+          "label": "25mg/50mg/100mg/1mg per mL, 10 mL",
+          "cost": 75
+        }
+      ]
+    },
+    "sermorelin": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "3 mg/mL",
+          "cost": 80
+        }
+      ]
+    },
+    "tesamorelin": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "15 mg/5 mL",
+          "cost": 85
+        }
+      ]
+    },
+    "bpc-157": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "3 mg/mL",
+          "cost": 85
+        }
+      ]
+    },
+    "cjc-1295-ipamorelin": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "1.2mg/2mg per mL",
+          "cost": 100
+        }
+      ]
+    },
+    "dsip": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "1 mg/mL",
+          "cost": 85
+        }
+      ]
+    },
+    "ghk-cu-cream": {
+      "unit": "per jar",
+      "states": "Not available in California or Puerto Rico",
+      "rows": [
+        {
+          "label": "1.5% cream",
+          "cost": 80
+        }
+      ]
+    },
+    "ghk-cu-injection": {
+      "unit": "per bottle",
+      "states": "Not available in California or Puerto Rico",
+      "rows": [
+        {
+          "label": "10 mg/mL",
+          "cost": 85
+        }
+      ]
+    },
+    "igf-1-lr3": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "200 mcg/mL",
+          "cost": 85
+        }
+      ]
+    },
+    "ghk-cu-bpc-157-kpv-tb-500": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "3mg/10mg/3mg/3mg per mL",
+          "cost": 100
+        }
+      ]
+    },
+    "ll-37": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "2 mg/mL",
+          "cost": 100
+        }
+      ]
+    },
+    "mots-c": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "2 mg/mL",
+          "cost": 85
+        }
+      ]
+    },
+    "pinealon-pe-22-28-selank": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "2mg/2mg/2mg per mL",
+          "cost": 100
+        }
+      ]
+    },
+    "semax-selank": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "1mg/1mg per mL",
+          "cost": 100
+        }
+      ]
+    },
+    "thymosin-alpha-1": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "1 mg/mL",
+          "cost": 85
+        }
+      ]
+    },
+    "bpc-157-tb-500": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "Strength not captured",
+          "cost": null
+        }
+      ]
+    },
+    "ivermectin": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "12 mg capsules",
+          "cost": 30
+        }
+      ]
+    },
+    "mebendazole": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "100 mg capsules",
+          "cost": 45
+        }
+      ]
+    },
+    "ivermectin-mebendazole": {
+      "unit": "per bottle",
+      "states": "Not available in Puerto Rico",
+      "rows": [
+        {
+          "label": "25 mg / 250 mg capsules",
+          "cost": 110
+        }
+      ]
+    }
+  }
+}
