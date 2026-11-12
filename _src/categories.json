@@ -103,7 +103,12 @@
         "a": "Only a licensed healthcare provider can determine whether treatment is appropriate for you, after reviewing your medical history, current medications, and health goals. Peptide therapy is not right for everyone and is not recommended during pregnancy or breastfeeding. Human research on many peptides is limited."
       }
     ],
-    "navLabel": "Peptides"
+    "navLabel": "Peptides",
+    "tagline": [
+      "Prescribed by licensed providers",
+      "American-owned, U.S.-based pharmacies",
+      "Not research chemicals"
+    ]
   },
   {
     "slug": "antiparasitic",

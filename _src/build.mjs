@@ -556,6 +556,9 @@ function faqBlock(r, faqs) {
 </section>`;
 }
 
+// A category's "tagline" (a short list) shows as a row of check badges on its page and homepage section.
+const tagRow = (c, cls = '') => (c.tagline ? `<ul class="cat-tags ${cls}">${c.tagline.map((t) => `<li>${icon('check')}${t}</li>`).join('')}</ul>` : '');
+
 // ---------- home (every treatment, grouped by category) ----------
 // Starting price for a product tile: plan pricing, strength/pack pricing, or the cheapest formula.
 function priceFrom(p) {
@@ -596,6 +599,7 @@ function homePage() {
           <p class="eyebrow">${n} ${isSingle(c) ? 'formulas' : n === 1 ? 'treatment' : 'treatments'}</p>
           <h3 id="cat-${c.slug}-h">${c.name}</h3>
           <p>${c.blurb}</p>
+          ${tagRow(c)}
         </div>
         ${more}
       </div>
@@ -626,7 +630,7 @@ function homePage() {
       <ul class="hero-points">
         <li>${icon('check')}Licensed U.S. providers</li>
         <li>${icon('check')}No insurance required</li>
-        <li>${icon('check')}Shipped from licensed U.S. pharmacies</li>
+        <li>${icon('check')}American-owned, U.S.-based pharmacies</li>
       </ul>
     </div>
     <picture class="home-hero-img reveal"><img src="assets/img/home-hero-1024.webp" srcset="assets/img/home-hero-640.webp 640w, assets/img/home-hero-1024.webp 1024w, assets/img/home-hero-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" alt="${alt('home-hero', site.homeHeroAlt)}" width="1024" height="768" fetchpriority="high"></picture>
@@ -689,6 +693,7 @@ function categoryPage(c) {
     <p class="eyebrow">{brand}</p>
     <h1>${c.heroTitle}<span>${c.heroSpan}</span></h1>
     <p class="hero-intro">${c.intro}</p>
+    ${tagRow(c, 'cat-tags-hero')}
   </div>
   <div class="wrap">
     <ul class="prod-cards">
