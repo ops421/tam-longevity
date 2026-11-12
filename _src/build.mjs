@@ -32,6 +32,8 @@ const statusOf = (p) => (site.liveProducts ? (site.liveProducts.includes(p.slug)
 allProducts.forEach((p) => { p.status = statusOf(p); });
 // A site can describe its own photos ("photoAlts": { "<photo>": "alt text" }).
 const alt = (photo, fallback) => site.photoAlts?.[photo] ?? fallback;
+// Intake forms belong to one company: a site with "intakeUrls" ({ slug: url }) uses only its own, never products.json's.
+const intake = (p) => (site.intakeUrls ? site.intakeUrls[p.slug] || '' : p.assessmentUrl || '');
 const products = allProducts.filter((p) => PREVIEW || p.status !== 'draft');
 const categories = sharedCategories
   .map((c) => ({ ...c, items: products.filter((p) => p.group === c.slug) }))
@@ -394,7 +396,7 @@ function productPage(p) {
       <p class="hero-sub">${p.category}</p>
       <p class="hero-intro">${p.heroIntro}</p>
       ${price.list}
-      <div class="hero-cta">${cta('../', site.assessmentLabel, '', p.assessmentUrl)}<p class="price-note">${price.note}</p></div>
+      <div class="hero-cta">${cta('../', site.assessmentLabel, '', intake(p))}<p class="price-note">${price.note}</p></div>
       <p class="elig-note">${p.eligibilityNote}${price.states ? ` ${price.states}.` : ''}</p>
     </div>
   </div>
@@ -469,7 +471,7 @@ ${p.administration ? `<section class="section admin">
   </div>
 </section>
 
-${ctaBand('../', 'Your Care Starts Here.', p.ctaSub, site.assessmentLabel, 'Prescription eligibility and medication availability are subject to medical evaluation and applicable law.', p.assessmentUrl)}
+${ctaBand('../', 'Your Care Starts Here.', p.ctaSub, site.assessmentLabel, 'Prescription eligibility and medication availability are subject to medical evaluation and applicable law.', intake(p))}
 `;
   const tray = `<aside class="isi-tray" id="isi-tray" aria-label="Important Safety Information summary">
   <button class="isi-tray-toggle" aria-expanded="false" aria-controls="isi-tray-body"><span><strong>Important Safety Information</strong><em>${p.fullName} ${p.plural ? 'are' : 'is'} not FDA-approved.${p.isi.traySummary ? ' ' + p.isi.traySummary : ''}</em></span>${icon('chevron')}</button>
