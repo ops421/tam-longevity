@@ -754,9 +754,11 @@ homePage();
 categories.filter((c) => !isSingle(c)).forEach(categoryPage);
 products.forEach(productPage);
 simplePage('get-started', 'Online Assessment', 'Get Started',
-  `<p class="lead">Our secure online health assessment is being finalized and will open here soon.</p>
-    <p>When it opens, you will answer questions about your medical history, current medications, and health goals. A licensed healthcare provider will review your information and determine whether treatment is appropriate.</p>
-    <div class="chooser">${products.map((p) => `<a class="chooser-item" href="../${p.slug}/"><span>${title(p)}</span>${icon('arrow')}</a>`).join('')}</div>`,
+  // Each treatment opens this site's intake form for it when there is one, otherwise its product page.
+  `<p class="lead">Choose a treatment below to start your secure online health assessment.</p>
+    <p>You will answer questions about your medical history, current medications, and health goals. A licensed healthcare provider will review your information and determine whether treatment is appropriate.</p>
+    <div class="chooser">${products.map((p) => `<a class="chooser-item" href="${intake(p) || `../${p.slug}/`}"><span>${title(p)}</span>${icon('arrow')}</a>`).join('')}</div>
+    <p class="chooser-more">Want to learn more first? ${products.length <= 3 ? `Read about ${products.map((p) => `<a href="../${p.slug}/">${p.fullName.toLowerCase()}</a>`).join(' and ')}.` : `<a href="../#treatments">Browse all treatments</a>.`}</p>`,
   'Start your {brand} online health assessment.');
 simplePage('about', 'About {brand}', 'About',
   `<p class="lead">{brand} is an online healthcare platform that connects patients with licensed medical providers for personalized medical evaluations, treatment options, and ongoing care.</p>

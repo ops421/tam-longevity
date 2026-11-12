@@ -481,3 +481,4 @@ html { scroll-padding-top: calc(var(--header-h) + var(--catbar-h) + 12px); }
   .cat-bar-row { justify-content: center; gap: 10px; }
   .cat-bar a { min-height: 36px; padding: 0 18px; font-size: .9rem; }
 }
+.chooser-more { margin-top: 18px; font-size: .95rem; }
