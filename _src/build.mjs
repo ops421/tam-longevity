@@ -762,7 +762,7 @@ simplePage('get-started', 'Online Assessment', 'Get Started',
   // Each treatment opens this site's intake form for it when there is one, otherwise its product page.
   `<p class="lead">Choose a treatment below to start your secure online health assessment.</p>
     <p>You will answer questions about your medical history, current medications, and health goals. A licensed healthcare provider will review your information and determine whether treatment is appropriate.</p>
-    <div class="chooser">${products.map((p) => `<a class="chooser-item" href="${intake(p) || `../${p.slug}/`}"><span>${p.chooserLabel || title(p)}</span>${icon('arrow')}</a>`).join('')}</div>
+    <div class="chooser">${products.map((p) => `<a class="chooser-item" href="${(site.intakeUrls ? '' : p.chooserUrl) || intake(p) || `../${p.slug}/`}"><span>${p.chooserLabel || title(p)}</span>${icon('arrow')}</a>`).join('')}</div>
     <p class="chooser-more">Want to learn more first? ${products.length <= 3 ? `Read about ${products.map((p) => `<a href="../${p.slug}/">${p.fullName.toLowerCase()}</a>`).join(' and ')}.` : `<a href="../#treatments">Browse all treatments</a>.`}</p>`,
   'Start your {brand} online health assessment.');
 simplePage('about', 'About {brand}', 'About',

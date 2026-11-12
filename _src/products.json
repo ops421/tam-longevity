@@ -395,7 +395,8 @@
     "form": "injection",
     "status": "live",
     "assessmentUrl": "https://app.tamlongevity.com/f/glp-1-intake-form",
-    "chooserLabel": "Start Tirzepatide Online Assessment"
+    "chooserLabel": "Start Tirzepatide Online Assessment",
+    "chooserUrl": "https://app.tamlongevity.com/f/tesamorelin-intake-form"
   },
   {
     "slug": "tirzepatide-oral",
