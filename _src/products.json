@@ -134,7 +134,8 @@
     "group": "weight-management",
     "form": "injection",
     "status": "live",
-    "assessmentUrl": "https://app.tamlongevity.com/f/glp-1-intake-form"
+    "assessmentUrl": "https://app.tamlongevity.com/f/glp-1-intake-form",
+    "chooserLabel": "Start Semaglutide Online Assessment"
   },
   {
     "slug": "semaglutide-oral",
@@ -393,7 +394,8 @@
     "group": "weight-management",
     "form": "injection",
     "status": "live",
-    "assessmentUrl": "https://app.tamlongevity.com/f/glp-1-intake-form"
+    "assessmentUrl": "https://app.tamlongevity.com/f/glp-1-intake-form",
+    "chooserLabel": "Start Tirzepatide Online Assessment"
   },
   {
     "slug": "tirzepatide-oral",
