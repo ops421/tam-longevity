@@ -105,8 +105,9 @@ function priceTable(s, caption) {
         <tbody>${labels.map((l) => `<tr><th scope="row">${labels.length > 1 ? l : "Price"}</th>${packs.map((k) => cell(l, k)).join("")}</tr>`).join("")}</tbody>
       </table>`;
 }
-const cta = (r, label = site.assessmentLabel, cls = '') =>
-  `<a class="btn btn-gold ${cls}" href="${r}${site.assessmentUrl}">${label}${icon('arrow')}</a>`;
+// url: a product's own intake form (absolute https link); defaults to the site's assessment page.
+const cta = (r, label = site.assessmentLabel, cls = '', url = '') =>
+  `<a class="btn btn-gold ${cls}" href="${url || r + site.assessmentUrl}">${label}${icon('arrow')}</a>`;
 const write = (rel, html) => {
   html = html.split('{brand}').join(site.siteName);
   const out = path.join(OUT, rel);
@@ -182,13 +183,13 @@ function waves() {
 </svg>`;
 }
 
-function ctaBand(r, title, sub, label, fine = '') {
+function ctaBand(r, title, sub, label, fine = '', url = '') {
   return `<section class="cta-band">
   ${waves()}
   <div class="wrap cta-inner reveal">
     <h2>${title}</h2>
     <p>${sub}</p>
-    ${cta(r, label)}
+    ${cta(r, label, '', url)}
     ${fine ? `<p class="cta-fine">${fine}</p>` : ''}
   </div>
 </section>`;
@@ -393,7 +394,7 @@ function productPage(p) {
       <p class="hero-sub">${p.category}</p>
       <p class="hero-intro">${p.heroIntro}</p>
       ${price.list}
-      <div class="hero-cta">${cta('../')}<p class="price-note">${price.note}</p></div>
+      <div class="hero-cta">${cta('../', site.assessmentLabel, '', p.assessmentUrl)}<p class="price-note">${price.note}</p></div>
       <p class="elig-note">${p.eligibilityNote}${price.states ? ` ${price.states}.` : ''}</p>
     </div>
   </div>
@@ -468,7 +469,7 @@ ${p.administration ? `<section class="section admin">
   </div>
 </section>
 
-${ctaBand('../', 'Your Care Starts Here.', p.ctaSub, site.assessmentLabel, 'Prescription eligibility and medication availability are subject to medical evaluation and applicable law.')}
+${ctaBand('../', 'Your Care Starts Here.', p.ctaSub, site.assessmentLabel, 'Prescription eligibility and medication availability are subject to medical evaluation and applicable law.', p.assessmentUrl)}
 `;
   const tray = `<aside class="isi-tray" id="isi-tray" aria-label="Important Safety Information summary">
   <button class="isi-tray-toggle" aria-expanded="false" aria-controls="isi-tray-body"><span><strong>Important Safety Information</strong><em>${p.fullName} ${p.plural ? 'are' : 'is'} not FDA-approved.${p.isi.traySummary ? ' ' + p.isi.traySummary : ''}</em></span>${icon('chevron')}</button>

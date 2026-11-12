@@ -133,7 +133,8 @@
     "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
     "group": "weight-management",
     "form": "injection",
-    "status": "live"
+    "status": "live",
+    "assessmentUrl": "https://app.tamlongevity.com/f/glp-1-intake-form"
   },
   {
     "slug": "semaglutide-oral",
