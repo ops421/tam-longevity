@@ -53,11 +53,12 @@ const FORMS = {
   tablet: { img: 'bottle', suffix: 'Tablets' },
   cream: { img: 'jar', suffix: 'Cream' },
   capsule: { img: 'bottle', suffix: 'Capsules' },
-  // Forms without their own container photo yet borrow the closest one.
-  nasal: { img: 'nasal', suffix: 'Nasal Spray' }, // nasal-*.webp exists in CPI's assets only
-  troche: { img: 'bottle', suffix: 'Troches' },
-  patch: { img: 'jar', suffix: 'Patches' },
-  pen: { img: 'vial', suffix: 'Pens' },
+  // The nasal, troche, patch and pen photos exist in CPI's assets only.
+  nasal: { img: 'nasal', suffix: 'Nasal Spray' },
+  troche: { img: 'troche', suffix: 'Troches' },
+  patch: { img: 'patch', suffix: 'Patches' },
+  pen: { img: 'pen', suffix: 'Pens' },
+  // Topical pages (several forms on one page) use the jar.
   topical: { img: 'jar', suffix: '' }
 };
 const formName = (p) => p.formName ?? FORMS[p.form || 'injection'].suffix;
