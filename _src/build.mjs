@@ -54,7 +54,7 @@ const FORMS = {
   cream: { img: 'jar', suffix: 'Cream' },
   capsule: { img: 'bottle', suffix: 'Capsules' },
   // Forms without their own container photo yet borrow the closest one.
-  nasal: { img: 'bottle', suffix: 'Nasal Spray' },
+  nasal: { img: 'nasal', suffix: 'Nasal Spray' }, // nasal-*.webp exists in CPI's assets only
   troche: { img: 'bottle', suffix: 'Troches' },
   patch: { img: 'jar', suffix: 'Patches' },
   pen: { img: 'vial', suffix: 'Pens' },
