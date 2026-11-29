@@ -21,10 +21,16 @@ const OTHER_SITE = SITE_DIR !== ROOT;
 const OUT = PREVIEW ? path.join(SITE_DIR, '_preview') : SITE_DIR;
 const site = JSON.parse(fs.readFileSync(OTHER_SITE ? path.join(SITE_DIR, 'site.json') : path.join(SRC, 'site.json'), 'utf8'));
 const LEGAL_DIR = OTHER_SITE ? path.join(SITE_DIR, 'legal') : path.join(SRC, 'legal');
-const sharedCategories = JSON.parse(fs.readFileSync(path.join(SRC, 'categories.json'), 'utf8'));
-const allProducts = JSON.parse(fs.readFileSync(path.join(SRC, 'products.json'), 'utf8'));
-const pricing = JSON.parse(fs.readFileSync(path.join(SRC, 'pricing.json'), 'utf8'));
-const faqData = JSON.parse(fs.readFileSync(path.join(SRC, 'faq.json'), 'utf8'));
+// A site with its own catalog/ folder uses any catalog file found there (CPI's own products and categories)
+// instead of the shared one in _src.
+const catalog = (name) => {
+  const own = path.join(SITE_DIR, 'catalog', name);
+  return JSON.parse(fs.readFileSync(OTHER_SITE && fs.existsSync(own) ? own : path.join(SRC, name), 'utf8'));
+};
+const sharedCategories = catalog('categories.json');
+const allProducts = catalog('products.json');
+const pricing = catalog('pricing.json');
+const faqData = catalog('faq.json');
 const YEAR = new Date().getFullYear();
 
 // A site can set "liveProducts" (a list of slugs) to choose its own live products; otherwise products.json decides.
@@ -46,10 +52,19 @@ const FORMS = {
   rdt: { img: 'bottle', suffix: 'Oral Rapid Dissolving Tablets' },
   tablet: { img: 'bottle', suffix: 'Tablets' },
   cream: { img: 'jar', suffix: 'Cream' },
-  capsule: { img: 'bottle', suffix: 'Capsules' }
+  capsule: { img: 'bottle', suffix: 'Capsules' },
+  // Forms without their own container photo yet borrow the closest one.
+  nasal: { img: 'bottle', suffix: 'Nasal Spray' },
+  troche: { img: 'bottle', suffix: 'Troches' },
+  patch: { img: 'jar', suffix: 'Patches' },
+  pen: { img: 'vial', suffix: 'Pens' },
+  topical: { img: 'jar', suffix: '' }
 };
 const formName = (p) => p.formName ?? FORMS[p.form || 'injection'].suffix;
 const title = (p) => `${p.fullName} ${formName(p)}`.trim();
+// "commercial": true marks a manufactured (brand-name or generic) product rather than a compounded one.
+const isAre = (p) => (p.plural ? 'are' : 'is');
+const statusLine = (p) => (p.commercial ? `${p.fullName} ${p.plural ? 'are manufactured prescription medications, not compounded preparations' : 'is a manufactured prescription medication, not a compounded preparation'}.` : `${p.fullName} ${isAre(p)} not FDA-approved.`);
 // A category whose only product shares its slug (Hair Loss) has no hub page: its links go straight to the product.
 const isSingle = (c) => c.items.length === 1 && c.items[0].slug === c.slug;
 
@@ -83,12 +98,17 @@ const plans = (p) => {
 // Strength-based pricing from pricing.json: cost x multiplier, rounded up, unless a row sets "price".
 // Rows with a null cost are skipped until the cost is filled in.
 const strengths = (p) => {
+  // No pricingKey at all means the price has not been set yet; a key with no entry is a typo.
+  if (!p.pricingKey) return { unit: '', all: [], rows: [] };
   const e = pricing.products[p.pricingKey];
   if (!e) throw new Error(`${p.slug || p.name}: no pricing.json entry "${p.pricingKey}"`);
   const all = e.rows.map((x) => ({ ...x, price: x.price ?? (x.cost == null ? null : Math.ceil(x.cost * pricing.multiplier)) }));
   return { ...e, all, rows: all.filter((x) => x.price != null) };
 };
-const fromPrice = (keys) => Math.min(...keys.flatMap((k) => strengths({ pricingKey: k }).rows.map((x) => x.price)));
+const fromPrice = (keys) => {
+  const prices = keys.flatMap((k) => strengths({ pricingKey: k }).rows.map((x) => x.price));
+  return prices.length ? Math.min(...prices) : null;
+};
 
 // Pack-size pricing: strengths down the side, pack sizes across the top.
 // Rows in pricing.json with no cost yet are left off: a pack size or strength with no prices disappears,
@@ -300,7 +320,7 @@ function faqList(items) {
 
 function isiBody(p) {
   const i = p.isi;
-  return `<p class="isi-lede"><strong>${p.fullName} ${p.plural ? 'are' : 'is'} not FDA-approved.</strong> The information below summarizes important risks associated with ${i.subject || p.name.toLowerCase()}. It does not include all possible risks. Discuss your full medical history and all medications with your healthcare provider.</p>
+  return `<p class="isi-lede"><strong>${statusLine(p)}</strong> The information below summarizes important risks associated with ${i.subject || p.name.toLowerCase()}. It does not include all possible risks. Discuss your full medical history and all medications with your healthcare provider.</p>
       ${i.boxed ? `<div class="boxed"><h3>${i.boxedTitle}</h3><p>${i.boxed}</p></div>` : ''}
       <h3>Do not use ${i.subject || p.name.toLowerCase()} if:</h3>
       <ul>${i.doNotUse.map((x) => `<li>${x}</li>`).join('')}</ul>
@@ -332,6 +352,7 @@ function priceBlock(p) {
   }
   if (p.formulas) {
     const from = fromPrice(p.formulas.map((f) => f.pricingKey));
+    if (from == null) return { list: '', note: 'Pricing for this treatment is being finalized.', states: '' };
     return {
       list: `<ul class="pricing pricing-strengths n1" aria-label="Pricing"><li class="plan"><span class="plan-term">${p.formulas.length} formulas</span><span class="plan-price">from <strong>${money(from)}</strong></span><span class="plan-save"><a href="#formulas">Compare formulas and pricing</a></span></li></ul>`,
       note: `${p.heroPriceNote || 'Price depends on the formula and pack size your provider prescribes.'} ${site.pricingNote}.`,
@@ -373,7 +394,7 @@ function formulaSection(p) {
         <h3>${f.name}</h3>
         <p class="formula-ing">${f.ingredients}</p>
         <p>${f.blurb}</p>
-        ${s.rows.some((x) => x.pack) ? priceTable(s, `${f.name} pricing`) : `<p class="formula-price">${s.rows.map((x) => `<strong>${money(x.price)}</strong> ${s.unit}`).join(' &middot; ')}</p>`}
+        ${!s.rows.length ? '' : s.rows.some((x) => x.pack) ? priceTable(s, `${f.name} pricing`) : `<p class="formula-price">${s.rows.map((x) => `<strong>${money(x.price)}</strong> ${s.unit}`).join(' &middot; ')}</p>`}
         ${s.states ? `<p class="formula-states">${s.states}.</p>` : ""}
       </li>`;
       }).join("\n      ")}
@@ -401,7 +422,7 @@ function productPage(p) {
     </div>
   </div>
   <div class="wrap">
-    <div class="notice reveal">${icon('info')}<p><strong>${p.fullName} ${p.plural ? 'are' : 'is'} not FDA-approved.</strong> The FDA has not reviewed this compounded medication for safety, effectiveness, or quality before marketing. A prescription is required, and treatment is available only when medically appropriate.</p></div>
+    <div class="notice reveal">${icon('info')}<p><strong>${statusLine(p)}</strong> ${p.commercial ? '' : 'The FDA has not reviewed this compounded medication for safety, effectiveness, or quality before marketing. '}A prescription is required, and treatment is available only when medically appropriate.</p></div>
     <p class="img-note">Product image is an illustration and does not represent the actual packaging from the dispensing pharmacy.</p>
   </div>
 </section>
@@ -474,12 +495,12 @@ ${p.administration ? `<section class="section admin">
 ${ctaBand('../', 'Your Care Starts Here.', p.ctaSub, site.assessmentLabel, 'Prescription eligibility and medication availability are subject to medical evaluation and applicable law.', intake(p))}
 `;
   const tray = `<aside class="isi-tray" id="isi-tray" aria-label="Important Safety Information summary">
-  <button class="isi-tray-toggle" aria-expanded="false" aria-controls="isi-tray-body"><span><strong>Important Safety Information</strong><em>${p.fullName} ${p.plural ? 'are' : 'is'} not FDA-approved.${p.isi.traySummary ? ' ' + p.isi.traySummary : ''}</em></span>${icon('chevron')}</button>
+  <button class="isi-tray-toggle" aria-expanded="false" aria-controls="isi-tray-body"><span><strong>Important Safety Information</strong><em>${statusLine(p)}${p.isi.traySummary ? ' ' + p.isi.traySummary : ''}</em></span>${icon('chevron')}</button>
   <div class="isi-tray-body" id="isi-tray-body" hidden>${isiBody(p)}</div>
 </aside>`;
   write(`${p.slug}/index.html`, page({
     title: `${title(p)} | {brand}`,
-    desc: p.desc || `Explore ${title(p).toLowerCase()} for ${catOf(p).descPhrase} with a licensed healthcare provider. Prescription required. Not FDA-approved.`,
+    desc: p.desc || `Explore ${title(p).toLowerCase()} for ${catOf(p).descPhrase} with a licensed healthcare provider. Prescription required.${p.commercial ? '' : ' Not FDA-approved.'}`,
     depth: 1,
     canonical: `${p.slug}/`,
     body,
