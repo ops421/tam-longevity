@@ -561,6 +561,29 @@ function whyBlock(r, heading, photo = 'couple-hub', photoAlt = 'Smiling active m
 </section>`;
 }
 
+// A site can add a story section after the homepage's "why" block ("homeStory" in site.json):
+// { eyebrow, heading, paras: [], points: [[title, text]], logo, logoAlt, logoWidth, logoHeight, note }.
+function storyBlock(st) {
+  if (!st) return '';
+  return `<section class="section story" id="our-story">
+  <div class="wrap">
+    <div class="story-card reveal">
+      <div class="story-copy">
+        <p class="eyebrow">${st.eyebrow}</p>
+        <h2>${st.heading}</h2>
+        ${st.paras.map((t) => `<p>${t}</p>`).join('\n        ')}
+      </div>
+      <div class="story-side">
+        <ul class="checks checks-detail">
+          ${st.points.map(([h, t]) => `<li>${icon('check')}<span><strong>${h}</strong>${t}</span></li>`).join('\n          ')}
+        </ul>
+        ${st.logo ? `<figure class="story-logo"><img src="assets/brand/${st.logo}" alt="${st.logoAlt}" width="${st.logoWidth}" height="${st.logoHeight}" loading="lazy">${st.note ? `<figcaption>${st.note}</figcaption>` : ''}</figure>` : ''}
+      </div>
+    </div>
+  </div>
+</section>`;
+}
+
 function faqBlock(r, faqs) {
   return `<section class="section faq-sec" id="faq">
   <div class="wrap faq-grid">
@@ -675,7 +698,7 @@ function homePage() {
 ${howItWorks(STEPS, 'How It Works')}
 
 ${whyBlock('', 'A Trusted Partner in Your Health Journey.')}
-
+${storyBlock(site.homeStory)}
 ${faqBlock('', faqs)}
 
 ${ctaBand('', 'Start Your Journey Today.', 'Complete a medical assessment to explore your treatment options with a licensed healthcare provider.', 'Get Started')}
