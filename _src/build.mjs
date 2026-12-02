@@ -4,6 +4,7 @@
 // and _src/pricing.json (Remedora costs and the price multiplier), then run:
 //   node _src/build.mjs            live build into the site root, ready for GitHub Pages
 //   node _src/build.mjs --preview  review build into _preview/, including "status": "draft" products
+//   add --hide-notes to leave the internal review notes out of the draft banners
 // Draft products are never written to the site root, so they cannot be pushed live by accident.
 
 import fs from 'fs';
@@ -13,6 +14,8 @@ import { fileURLToPath } from 'url';
 const SRC = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(SRC, '..');
 const PREVIEW = process.argv.includes('--preview');
+// --hide-notes keeps the draft banner but leaves out the internal review notes (for a team review site).
+const HIDE_NOTES = process.argv.includes('--hide-notes');
 // --site <folder> builds another brand from the same catalog (for example ../cpi-longevity).
 // That folder holds its own site.json, legal/*.md, assets/ (theme CSS, logo, photos) and output.
 const siteArg = process.argv.indexOf('--site');
@@ -508,7 +511,7 @@ ${ctaBand('../', 'Your Care Starts Here.', p.ctaSub, site.assessmentLabel, 'Pres
     localAnchors: true,
     extra: tray,
     draft: p.status === 'draft',
-    reviewNote: p.reviewNote || '',
+    reviewNote: HIDE_NOTES ? '' : p.reviewNote || '',
     active: p.group
   }));
 }
