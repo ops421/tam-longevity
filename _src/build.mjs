@@ -400,7 +400,7 @@ function formulaSection(p) {
         <p class="formula-ing">${f.ingredients}</p>
         <p>${f.blurb}</p>
         ${!s.rows.length ? '' : s.rows.some((x) => x.pack) ? priceTable(s, `${f.name} pricing`) : `<p class="formula-price">${s.rows.map((x) => `<strong>${money(x.price)}</strong> ${s.unit}`).join(' &middot; ')}</p>`}
-        ${s.states ? `<p class="formula-states">${s.states}.</p>` : ""}
+        ${s.states ? `<p class="formula-states">${s.states}.</p>` : ""}${site.intakeUrls && site.intakeUrls[`${p.slug}#${f.baskId}`] ? `\n        <a class="btn btn-gold btn-sm formula-cta" href="${site.intakeUrls[`${p.slug}#${f.baskId}`]}">${site.assessmentLabel}${icon('arrow')}</a>` : ''}
       </li>`;
       }).join("\n      ")}
     </ul>
