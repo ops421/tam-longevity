@@ -175,8 +175,9 @@ ${site.noindex ? '<meta name="robots" content="noindex, nofollow">\n' : ''}<link
 // Header: logo, page links and CTA, then a bar with one button per treatment category.
 // "active" is the category slug of the current page, highlighted in the bar.
 function header(r, localAnchors, active = '') {
+  // Full URLs (CPI: the Bask patient portal) are used as-is.
   const link = (n) =>
-    n.href.startsWith('#') ? (localAnchors ? n.href : `${r}${n.href}`) : `${r}${n.href}`;
+    /^https?:/.test(n.href) ? n.href : n.href.startsWith('#') ? (localAnchors ? n.href : `${r}${n.href}`) : `${r}${n.href}`;
   const catBar = categories
     .map((c) => `<a href="${r}${c.slug}/"${c.slug === active ? ' aria-current="page"' : ''}>${c.navLabel || c.name}</a>`)
     .join('');
@@ -241,7 +242,7 @@ function footer(r) {
     </div>
     <div>
       <h3>Company</h3>
-      <ul><li><a href="${r}about/">About</a></li><li><a href="${r}faq/">FAQ</a></li><li><a href="${r}${site.assessmentUrl}">Get Started</a></li></ul>
+      <ul><li><a href="${r}about/">About</a></li><li><a href="${r}faq/">FAQ</a></li><li><a href="${r}${site.assessmentUrl}">Get Started</a></li>${site.portalUrl ? `<li><a href="${site.portalUrl}">${site.portalLabel}</a></li>` : ''}</ul>
     </div>
     <div>
       <h3>Legal</h3>
