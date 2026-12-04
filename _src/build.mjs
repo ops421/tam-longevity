@@ -540,7 +540,8 @@ const STEPS = [
   ['Receive Your Treatment Plan', 'Your provider discusses available options, potential risks, and recommended follow-up care.'],
   ['Receive Your Medication', 'If prescribed, medication is dispensed by a licensed pharmacy and shipped where permitted by law.']
 ];
-const SHIP_FAQ = { q: 'Where is my medication shipped from?', a: 'If prescribed, your medication is dispensed by a licensed U.S. pharmacy partner, including Rush Pharmacy and Epiq Scripts, and shipped to your address where permitted by law. Typical pharmacy processing is 24 to 48 hours after prescription approval; carrier delivery times vary.' };
+// A site can replace this answer with its own (site.json "shipFaq").
+const SHIP_FAQ = site.shipFaq || { q: 'Where is my medication shipped from?', a: 'If prescribed, your medication is dispensed by a licensed U.S. pharmacy partner, including Rush Pharmacy and Epiq Scripts, and shipped to your address where permitted by law. Typical pharmacy processing is 24 to 48 hours after prescription approval; carrier delivery times vary.' };
 const RX_FAQ = { q: 'How is the medication prescribed?', a: 'You complete a secure online health assessment. A licensed healthcare provider reviews your information and, if treatment is appropriate, issues a prescription written for you.' };
 const SUPPORT_FAQ = { q: 'What kind of support will I receive during treatment?', a: 'Your care team is available for treatment-related questions and follow-up care throughout your program, and your provider can adjust your plan as needed.' };
 
