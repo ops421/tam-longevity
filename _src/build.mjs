@@ -180,8 +180,9 @@ function header(r, localAnchors, active = '') {
   const catBar = categories
     .map((c) => `<a href="${r}${c.slug}/"${c.slug === active ? ' aria-current="page"' : ''}>${c.navLabel || c.name}</a>`)
     .join('');
+  // site.json "announcement": a one-line bar above the header on every page (CPI: free shipping).
   return `<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
+${site.announcement ? `<div class="announce" role="note">${icon('truck')}<span>${site.announcement}</span></div>\n` : ''}<header class="site-header">
   <div class="wrap header-row">
     <a class="logo" href="${r}" aria-label="{brand} home"><img src="${r}assets/brand/${site.logo}" alt="{brand}" width="${site.logoWidth}" height="${site.logoHeight}"></a>
     <nav class="nav" id="site-nav" aria-label="Main">
@@ -421,7 +422,7 @@ function productPage(p) {
       <p class="hero-sub">${p.category}</p>
       <p class="hero-intro">${p.heroIntro}</p>
       ${price.list}
-      <div class="hero-cta">${cta('../', site.assessmentLabel, '', intake(p))}<p class="price-note">${price.note}</p></div>
+      <div class="hero-cta">${cta('../', site.assessmentLabel, '', intake(p))}<p class="price-note">${price.note}</p>${site.priceShippingNote ? `<p class="ship-note">${icon('truck')}${site.priceShippingNote}</p>` : ''}</div>
       <p class="elig-note">${p.eligibilityNote}${price.states ? ` ${price.states}.` : ''}</p>
     </div>
   </div>
@@ -676,9 +677,7 @@ function homePage() {
       <p class="hero-intro">${site.homeIntroLead ? site.homeIntroLead + ' ' : ''}Explore ${names.length > 1 ? `${count} prescription treatment options across ${names.length} areas of care` : `prescription treatment options for ${names[0]}`}${site.homeIntroLead ? ', with personalized care and ongoing support, all online' : ', with licensed healthcare providers, personalized care, and ongoing support, all online'}.</p>
       <div class="home-hero-cta">${cta('', 'Get Started')}<a class="btn btn-ghost" href="#treatments">Browse Treatments</a></div>
       <ul class="hero-points">
-        <li>${icon('check')}Licensed U.S. providers</li>
-        <li>${icon('check')}No insurance required</li>
-        <li>${icon('check')}American-owned, U.S.-based pharmacies</li>
+        ${(site.heroPoints || ['Licensed U.S. providers', 'No insurance required', 'American-owned, U.S.-based pharmacies']).map((t) => `<li>${icon('check')}${t}</li>`).join('\n        ')}
       </ul>
     </div>
     <picture class="home-hero-img reveal"><img src="assets/img/home-hero-1024.webp" srcset="assets/img/home-hero-640.webp 640w, assets/img/home-hero-1024.webp 1024w, assets/img/home-hero-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" alt="${alt('home-hero', site.homeHeroAlt)}" width="1024" height="768" fetchpriority="high"></picture>
@@ -852,8 +851,11 @@ function legalHtml(md) {
   return out.join('\n    ');
 }
 site.legal.forEach((l) => {
-  const md = fs.readFileSync(path.join(LEGAL_DIR, `${l.slug}.md`), 'utf8');
-  simplePage(l.slug, l.label, 'Legal', `<div class="legal">${legalHtml(md)}</div>`, `${site.legalName} ${l.label}.`);
+  const htmlFile = path.join(LEGAL_DIR, `${l.slug}.html`);
+  const body = fs.existsSync(htmlFile)
+    ? fs.readFileSync(htmlFile, 'utf8')
+    : legalHtml(fs.readFileSync(path.join(LEGAL_DIR, `${l.slug}.md`), 'utf8'));
+  simplePage(l.slug, l.label, 'Legal', `<div class="legal">${body}</div>`, `${site.legalName} ${l.label}.`);
 });
 
 // Full FAQ page from _src/faq.json
