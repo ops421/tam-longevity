@@ -558,7 +558,7 @@ function whyBlock(r, heading, photo = 'couple-hub', photoAlt = 'Smiling active m
       <ul class="checks checks-detail">
         <li>${icon('check')}<span><strong>Licensed U.S. Providers</strong>Care from experienced, licensed healthcare professionals.</span></li>
         <li>${icon('check')}<span><strong>Personalized Treatment</strong>Treatment plans based on your health history and goals.</span></li>
-        <li>${icon('check')}<span><strong>National Access</strong>Patients served in all 50 states through licensed U.S. pharmacy partners, including Rush Pharmacy and Epiq Scripts.</span></li>
+        <li>${icon('check')}<span><strong>National Access</strong>${site.nationalAccess || 'Patients served in all 50 states through licensed U.S. pharmacy partners, including Rush Pharmacy and Epiq Scripts.'}</span></li>
         <li>${icon('check')}<span><strong>Transparent and Simple</strong>Clear pricing with no hidden fees. No insurance required.</span></li>
         <li>${icon('check')}<span><strong>Ongoing Support</strong>Guidance from your care team throughout your program.</span></li>
       </ul>
@@ -814,8 +814,8 @@ simplePage('get-started', 'Online Assessment', 'Get Started',
     <div class="chooser">${products.map((p) => `<a class="chooser-item" href="${(site.intakeUrls ? '' : p.chooserUrl) || intake(p) || `../${p.slug}/`}"><span>${p.chooserLabel || title(p)}</span>${icon('arrow')}</a>`).join('')}</div>
     <p class="chooser-more">Want to learn more first? ${products.length <= 3 ? `Read about ${products.map((p) => `<a href="../${p.slug}/">${p.fullName.toLowerCase()}</a>`).join(' and ')}.` : `<a href="../#treatments">Browse all treatments</a>.`}</p>`,
   'Start your {brand} online health assessment.');
-simplePage('about', 'About {brand}', 'About',
-  `<p class="lead">{brand} is an online healthcare platform that connects patients with licensed medical providers for personalized medical evaluations, treatment options, and ongoing care.</p>
+// A site can supply its own About intro and network list (site.json "about": { paras: [], network: [[title, html]] }).
+const ABOUT_DEFAULT = `<p class="lead">{brand} is an online healthcare platform that connects patients with licensed medical providers for personalized medical evaluations, treatment options, and ongoing care.</p>
     <p>When medically appropriate, prescription medications may be dispensed and shipped directly to patients by licensed U.S. pharmacies.</p>
     <h2>Our Network</h2>
     <ul class="about-list">
@@ -823,7 +823,17 @@ simplePage('about', 'About {brand}', 'About',
       <li><strong>Pharmacy partners.</strong> Prescriptions are fulfilled by licensed U.S. pharmacy partners, including <a href="https://rushpharmacy.com/" rel="noopener" target="_blank">Rush Pharmacy</a> and <a href="https://epiqscripts.com/" rel="noopener" target="_blank">Epiq Scripts</a>. The dispensing pharmacy may vary based on your location, medication availability, and applicable state requirements.</li>
       <li><strong>Where we serve.</strong> {brand} serves patients in all 50 U.S. states through its network of licensed healthcare providers and pharmacy partners. Specific treatments and medications may not be available in every state.</li>
     </ul>
-    <h2>Contact</h2>
+    `;
+function aboutCustom() {
+  return `${site.about.paras.map((t, k) => (k ? `<p>${t}</p>` : `<p class="lead">${t}</p>`)).join('\n    ')}
+    <h2>Our Network</h2>
+    <ul class="about-list">
+      ${site.about.network.map(([h, t]) => `<li><strong>${h}</strong> ${t}</li>`).join('\n      ')}
+    </ul>
+    `;
+}
+simplePage('about', 'About {brand}', 'About',
+  `${site.about ? aboutCustom() : ABOUT_DEFAULT}<h2>Contact</h2>
     <p>${site.legalName}<br>${site.contact.address}<br><a href="tel:${site.contact.phone.replace(/[^0-9]/g, '')}">${site.contact.phone}</a><br><a href="mailto:${site.contact.email}">${site.contact.email}</a></p>`,
   'About {brand}: online medical evaluations with licensed providers and licensed U.S. pharmacy partners.');
 // Legal pages from _src/legal/<slug>.md
