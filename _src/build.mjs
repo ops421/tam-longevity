@@ -862,10 +862,45 @@ function legalHtml(md) {
   flush();
   return out.join('\n    ');
 }
+// HTML policies (copied verbatim from Bask) list their sections near the top as plain paragraphs and
+// repeat each title later in capitals. Link each list entry to its section, give the section an id,
+// and drop the blank paragraphs inside the list. The policy text itself is not changed.
+function linkLegalToc(html) {
+  const plain = (t) => t.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+  const paras = [...html.matchAll(/<p>([\s\S]*?)<\/p>/g)];
+  const slug = (t) => t.toLowerCase().replace(/&amp;/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const headings = new Map();
+  paras.forEach((m) => {
+    const t = plain(m[1]);
+    if (t.length > 3 && /[A-Z]/.test(t) && t === t.toUpperCase() && !headings.has(t)) headings.set(t, m);
+  });
+  const toc = paras.filter((m) => {
+    const t = plain(m[1]);
+    const h = headings.get(t.toUpperCase());
+    return t !== t.toUpperCase() && h && h.index > m.index;
+  });
+  if (toc.length < 2) return html;
+  let out = '';
+  let last = 0;
+  const first = toc[0].index;
+  const end = toc[toc.length - 1].index + toc[toc.length - 1][0].length;
+  const edits = [];
+  toc.forEach((m) => {
+    const t = plain(m[1]);
+    edits.push([m.index, m[0].length, `<p class="toc-item"><a href="#${slug(t)}">${m[1].trim()}</a></p>`]);
+    const h = headings.get(t.toUpperCase());
+    edits.push([h.index, 3, `<p id="${slug(t)}">`]);
+  });
+  // blank paragraphs between the first and last list entry
+  paras.forEach((m) => { if (m.index > first && m.index < end && !plain(m[1])) edits.push([m.index, m[0].length, '']); });
+  edits.sort((a, b) => a[0] - b[0]).forEach(([i, n, rep]) => { out += html.slice(last, i) + rep; last = i + n; });
+  return out + html.slice(last);
+}
+
 site.legal.forEach((l) => {
   const htmlFile = path.join(LEGAL_DIR, `${l.slug}.html`);
   const body = fs.existsSync(htmlFile)
-    ? fs.readFileSync(htmlFile, 'utf8')
+    ? linkLegalToc(fs.readFileSync(htmlFile, 'utf8'))
     : legalHtml(fs.readFileSync(path.join(LEGAL_DIR, `${l.slug}.md`), 'utf8'));
   simplePage(l.slug, l.label, 'Legal', `<div class="legal">${body}</div>`, `${site.legalName} ${l.label}.`);
 });
