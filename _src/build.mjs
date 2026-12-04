@@ -807,7 +807,64 @@ if (PREVIEW) {
 homePage();
 categories.filter((c) => !isSingle(c)).forEach(categoryPage);
 products.forEach(productPage);
-simplePage('get-started', 'Online Assessment', 'Get Started',
+// site.json "startByCategory": true turns Get Started into a search box plus one card per category,
+// each opening that category's intake flow (the product URL without its ?product= part).
+function startByCategory() {
+  const flowOf = (c) => {
+    const u = c.items.map((p) => intake(p)).find(Boolean);
+    return u ? u.split('?')[0] : '';
+  };
+  const data = products.map((p) => ({
+    t: title(p),
+    c: catOf(p).name,
+    k: [p.name, p.fullName, ...(p.formulas || []).map((f) => f.name)].join(' ').toLowerCase(),
+    a: intake(p),
+    p: `../${p.slug}/`
+  }));
+  const cards = categories.map((c) => {
+    const flow = flowOf(c);
+    const n = c.items.length;
+    return `<li class="start-card">
+        <a class="start-media" href="${flow || `../${c.slug}/`}" tabindex="-1" aria-hidden="true"><img src="../assets/img/${c.photo}-640.webp" alt="" width="640" height="360" loading="lazy"></a>
+        <div class="start-copy">
+          <h2>${c.name}</h2>
+          <p>${n} ${n === 1 ? 'treatment' : 'treatments'} &middot; <a href="../${c.slug}/">View treatments</a></p>
+          ${flow ? `<a class="btn btn-gold btn-sm" href="${flow}">Start Assessment${icon('arrow')}</a>` : `<a class="btn btn-ghost btn-sm" href="../${c.slug}/">Learn More${icon('arrow')}</a><p class="start-soon">Online assessment coming soon</p>`}
+        </div>
+      </li>`;
+  }).join('\n      ');
+  return `<p class="lead">Search for a treatment, or choose a health goal to start your secure online assessment.</p>
+    <div class="start-search">
+      <label class="sr-only" for="tx-search">Search treatments</label>
+      <input id="tx-search" type="search" placeholder="Search treatments, for example NAD+, testosterone or semaglutide" autocomplete="off">
+      <ul id="tx-results" class="start-results" hidden></ul>
+    </div>
+    <ul class="start-grid">
+      ${cards}
+    </ul>
+    <p>You will answer questions about your medical history, current medications, and health goals. A licensed healthcare provider will review your information and determine whether treatment is appropriate.</p>
+    <p class="chooser-more">Want to learn more first? <a href="../#treatments">Browse all treatments</a>.</p>
+    <script>
+    (() => {
+      const data = ${JSON.stringify(data).replace(/</g, '\\u003c')};
+      const box = document.getElementById('tx-search');
+      const out = document.getElementById('tx-results');
+      const esc = (t) => t.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
+      box.addEventListener('input', () => {
+        const words = box.value.toLowerCase().split(/\\s+/).filter(Boolean);
+        if (!words.length) { out.hidden = true; out.innerHTML = ''; return; }
+        const hits = data.filter((d) => words.every((w) => (d.k + ' ' + d.t.toLowerCase() + ' ' + d.c.toLowerCase()).includes(w))).slice(0, 8);
+        out.innerHTML = hits.length
+          ? hits.map((d) => '<li><div><strong>' + esc(d.t) + '</strong><span>' + esc(d.c) + '</span></div><div class="start-links">'
+              + (d.a ? '<a class="btn btn-gold btn-sm" href="' + d.a + '">Start Assessment</a>' : '')
+              + '<a href="' + d.p + '">Learn more</a></div></li>').join('')
+          : '<li class="none">No treatments match. <a href="../#treatments">Browse all treatments</a>.</li>';
+        out.hidden = false;
+      });
+    })();
+    </script>`;
+}
+simplePage('get-started', 'Online Assessment', 'Get Started', site.startByCategory ? startByCategory() :
   // Each treatment opens this site's intake form for it when there is one, otherwise its product page.
   `<p class="lead">Choose a treatment below to start your secure online health assessment.</p>
     <p>You will answer questions about your medical history, current medications, and health goals. A licensed healthcare provider will review your information and determine whether treatment is appropriate.</p>
