@@ -407,13 +407,33 @@ function formulaSection(p) {
         <p class="formula-ing">${f.ingredients}</p>
         <p>${f.blurb}</p>
         ${!s.rows.length ? '' : s.rows.some((x) => x.pack) ? priceTable(s, `${f.name} pricing`) : `<p class="formula-price">${s.rows.map((x) => `<strong>${money(x.price)}</strong> ${s.unit}`).join(' &middot; ')}</p>`}
-        ${s.states ? `<p class="formula-states">${s.states}.</p>` : ""}${site.intakeUrls && site.intakeUrls[`${p.slug}#${f.baskId}`] ? `\n        <a class="btn btn-gold btn-sm formula-cta" href="${site.intakeUrls[`${p.slug}#${f.baskId}`]}">${site.assessmentLabel}${icon('arrow')}</a>` : ''}
+        ${s.states ? (site.stateNotice ? `<p class="formula-states state-alert">${icon('info')}<span><strong>${s.states}.</strong></span></p>` : `<p class="formula-states">${s.states}.</p>`) : ""}${site.intakeUrls && site.intakeUrls[`${p.slug}#${f.baskId}`] ? `\n        <a class="btn btn-gold btn-sm formula-cta" href="${site.intakeUrls[`${p.slug}#${f.baskId}`]}">${site.assessmentLabel}${icon('arrow')}</a>` : ''}
       </li>`;
       }).join("\n      ")}
     </ul>
     <p class="formula-note">${p.formulasNote || 'Price per pack. Your provider determines whether a formula is appropriate for you, and which strength and quantity to prescribe.'}</p>
   </div>
 </section>`;
+}
+
+// site.json "stateNotice": true puts any state limits in a highlighted box next to the Start button
+// (and in each limited formula), instead of only in the small eligibility line.
+const statesOf = (txt) => (txt || '').replace(/^Not available in\s*/i, '').replace(/\.$/, '').split(/,\s*(?:or\s+)?|\s+or\s+/).map((x) => x.trim()).filter(Boolean);
+const orList = (a) => (a.length < 3 ? a.join(' or ') : `${a.slice(0, -1).join(', ')}, or ${a[a.length - 1]}`);
+function stateAlert(p) {
+  if (!site.stateNotice) return '';
+  if (p.formulas) {
+    const per = p.formulas.map((f) => statesOf(strengths(f).states));
+    const all = [...new Set(per.flat())].sort();
+    if (!all.length) return '';
+    const everywhere = all.filter((st) => per.every((l) => l.includes(st)));
+    const msg = everywhere.length === all.length
+      ? `Not available in ${orList(all)}.`
+      : `Some formulas are not available in ${orList(all)}. If you live there, check the formula below before you start.`;
+    return `<p class="state-alert">${icon('info')}<span><strong>State availability.</strong> ${msg}</span></p>`;
+  }
+  const all = statesOf(strengths(p).states);
+  return all.length ? `<p class="state-alert">${icon('info')}<span><strong>State availability.</strong> Not available in ${orList(all)}. Patients in ${all.length > 1 ? 'these states' : 'this state'} cannot order this treatment at this time.</span></p>` : '';
 }
 
 function productPage(p) {
@@ -429,8 +449,8 @@ function productPage(p) {
       <p class="hero-sub">${p.category}</p>
       <p class="hero-intro">${p.heroIntro}</p>
       ${price.list}
-      <div class="hero-cta">${cta('../', site.assessmentLabel, '', intake(p))}<p class="price-note">${price.note}</p>${site.priceShippingNote ? `<p class="ship-note">${icon('truck')}${site.priceShippingNote}</p>` : ''}</div>
-      <p class="elig-note">${p.eligibilityNote}${price.states ? ` ${price.states}.` : ''}</p>
+      ${site.stateNotice ? stateAlert(p) : ''}<div class="hero-cta">${cta('../', site.assessmentLabel, '', intake(p))}<p class="price-note">${price.note}</p>${site.priceShippingNote ? `<p class="ship-note">${icon('truck')}${site.priceShippingNote}</p>` : ''}</div>
+      <p class="elig-note">${p.eligibilityNote}${price.states && !site.stateNotice ? ` ${price.states}.` : ''}</p>
     </div>
   </div>
   <div class="wrap">
