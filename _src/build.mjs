@@ -409,7 +409,7 @@ function formulaSection(p) {
         const ch = childOf(p, f.baskId);
         return `<li class="formula reveal">
         <h3>${ch ? `<a href="../${ch.slug}/">${f.name}</a>` : f.name}</h3>
-        <p class="formula-ing">${f.ingredients}</p>
+        ${ch?.aka ? `<p class="formula-aka">Also known as ${ch.aka.join(' or ')}</p>\n        ` : ''}<p class="formula-ing">${f.ingredients}</p>
         <p>${f.blurb}</p>
         ${!s.rows.length ? '' : s.rows.some((x) => x.pack) ? priceTable(s, `${f.name} pricing`) : `<p class="formula-price">${s.rows.map((x) => `<strong>${money(x.price)}</strong> ${s.unit}`).join(' &middot; ')}</p>`}
         ${s.states ? (site.stateNotice ? `<p class="formula-states state-alert">${icon('info')}<span><strong>${s.states}.</strong></span></p>` : `<p class="formula-states">${s.states}.</p>`) : ""}${site.intakeUrls && site.intakeUrls[`${p.slug}#${f.baskId}`] ? `\n        <a class="btn btn-gold btn-sm formula-cta" href="${site.intakeUrls[`${p.slug}#${f.baskId}`]}">${site.assessmentLabel}${icon('arrow')}</a>` : ''}${ch ? `\n        <a class="formula-more" href="../${ch.slug}/">Full details${icon('arrow')}</a>` : ''}
@@ -450,7 +450,7 @@ function productPage(p) {
     <div class="hero-media reveal">${vial(p)}</div>
     <div class="hero-copy">
       <p class="eyebrow">{brand}</p>
-      <h1>${title(p)}</h1>
+      <h1>${title(p)}</h1>${p.aka ? `\n      <p class="aka">Also known as ${p.aka.join(' or ')}</p>` : ''}
       <p class="hero-sub">${p.category}</p>
       <p class="hero-intro">${p.heroIntro}</p>
       ${p.ingredients ? `<p class="hero-ing"><strong>Formula:</strong> ${p.ingredients}</p>\n      ` : ''}${price.list}
@@ -537,7 +537,7 @@ ${ctaBand('../', 'Your Care Starts Here.', p.ctaSub, site.assessmentLabel, 'Pres
 </aside>`;
   write(`${p.slug}/index.html`, page({
     title: `${title(p)} | {brand}`,
-    desc: p.desc || `Explore ${title(p).toLowerCase()} for ${catOf(p).descPhrase} with a licensed healthcare provider. Prescription required.${p.commercial ? '' : ' Not FDA-approved.'}`,
+    desc: p.desc || `Explore ${title(p).toLowerCase()} for ${catOf(p).descPhrase} with a licensed healthcare provider.${p.aka ? ` Also known as ${p.aka.join(' or ')}.` : ''} Prescription required.${p.commercial ? '' : ' Not FDA-approved.'}`,
     depth: 1,
     canonical: `${p.slug}/`,
     body,
@@ -848,7 +848,7 @@ function startByCategory() {
   const data = products.map((p) => ({
     t: title(p),
     c: catOf(p).name,
-    k: [p.name, p.fullName, ...(p.formulas || []).map((f) => f.name)].join(' ').toLowerCase(),
+    k: [p.name, p.fullName, ...(p.aka || []), ...(p.searchTerms || []), ...(p.formulas || []).map((f) => f.name)].join(' ').toLowerCase(),
     a: intake(p),
     p: `../${p.slug}/`
   }));
@@ -1016,7 +1016,7 @@ if (site.siteSearch) {
   const strip = (t) => String(t).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
   const idx = [
     ...products.map((p) => ({ t: title(p), c: catOf(p).name, u: `${p.slug}/`, a: intake(p),
-      k: [p.name, p.fullName, p.cardBlurb, ...(p.formulas || []).map((f) => f.name)].join(' ') })),
+      k: [p.name, p.fullName, p.cardBlurb, ...(p.aka || []), ...(p.searchTerms || []), ...(p.formulas || []).map((f) => f.name)].join(' ') })),
     ...categories.map((c) => ({ t: c.name, c: 'Category', u: `${c.slug}/`, k: c.blurb || '' })),
     ...faqData.flatMap((c, i) => c.items.map((f) => ({ t: f.q, c: 'FAQ', u: `faq/#topic-${i + 1}`, k: strip(f.a.join(' ')).slice(0, 300) }))),
     { t: 'About {brand}', c: 'Page', u: 'about/', k: 'about provider pharmacy contact' },
