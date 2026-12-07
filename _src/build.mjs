@@ -44,8 +44,12 @@ const alt = (photo, fallback) => site.photoAlts?.[photo] ?? fallback;
 // Intake forms belong to one company: a site with "intakeUrls" ({ slug: url }) uses only its own, never products.json's.
 const intake = (p) => (site.intakeUrls ? site.intakeUrls[p.slug] || '' : p.assessmentUrl || '');
 const products = allProducts.filter((p) => PREVIEW || p.status !== 'draft');
+// A product with "parent" was split out of a shared page; the shared page ("overview": true) stays as a
+// comparison page that links to each product, but category lists show the products themselves.
+const childOf = (p, id) => products.find((x) => x.parent === p.slug && x.baskIds?.[0] === id);
+const parentOf = (p) => (p.parent ? products.find((x) => x.slug === p.parent) : null);
 const categories = sharedCategories
-  .map((c) => ({ ...c, items: products.filter((p) => p.group === c.slug) }))
+  .map((c) => ({ ...c, items: products.filter((p) => p.group === c.slug && !p.overview) }))
   .filter((c) => c.items.length);
 const catOf = (p) => categories.find((c) => c.slug === p.group);
 
@@ -402,12 +406,13 @@ function formulaSection(p) {
     <ul class="formula-list">
       ${p.formulas.map((f) => {
         const s = strengths(f);
+        const ch = childOf(p, f.baskId);
         return `<li class="formula reveal">
-        <h3>${f.name}</h3>
+        <h3>${ch ? `<a href="../${ch.slug}/">${f.name}</a>` : f.name}</h3>
         <p class="formula-ing">${f.ingredients}</p>
         <p>${f.blurb}</p>
         ${!s.rows.length ? '' : s.rows.some((x) => x.pack) ? priceTable(s, `${f.name} pricing`) : `<p class="formula-price">${s.rows.map((x) => `<strong>${money(x.price)}</strong> ${s.unit}`).join(' &middot; ')}</p>`}
-        ${s.states ? (site.stateNotice ? `<p class="formula-states state-alert">${icon('info')}<span><strong>${s.states}.</strong></span></p>` : `<p class="formula-states">${s.states}.</p>`) : ""}${site.intakeUrls && site.intakeUrls[`${p.slug}#${f.baskId}`] ? `\n        <a class="btn btn-gold btn-sm formula-cta" href="${site.intakeUrls[`${p.slug}#${f.baskId}`]}">${site.assessmentLabel}${icon('arrow')}</a>` : ''}
+        ${s.states ? (site.stateNotice ? `<p class="formula-states state-alert">${icon('info')}<span><strong>${s.states}.</strong></span></p>` : `<p class="formula-states">${s.states}.</p>`) : ""}${site.intakeUrls && site.intakeUrls[`${p.slug}#${f.baskId}`] ? `\n        <a class="btn btn-gold btn-sm formula-cta" href="${site.intakeUrls[`${p.slug}#${f.baskId}`]}">${site.assessmentLabel}${icon('arrow')}</a>` : ''}${ch ? `\n        <a class="formula-more" href="../${ch.slug}/">Full details${icon('arrow')}</a>` : ''}
       </li>`;
       }).join("\n      ")}
     </ul>
@@ -448,10 +453,10 @@ function productPage(p) {
       <h1>${title(p)}</h1>
       <p class="hero-sub">${p.category}</p>
       <p class="hero-intro">${p.heroIntro}</p>
-      ${price.list}
+      ${p.ingredients ? `<p class="hero-ing"><strong>Formula:</strong> ${p.ingredients}</p>\n      ` : ''}${price.list}
       ${site.stateNotice ? stateAlert(p) : ''}<div class="hero-cta">${cta('../', site.assessmentLabel, '', intake(p))}<p class="price-note">${price.note}</p>${site.priceShippingNote ? `<p class="ship-note">${icon('truck')}${site.priceShippingNote}</p>` : ''}</div>
       <p class="elig-note">${p.eligibilityNote}${price.states && !site.stateNotice ? ` ${price.states}.` : ''}</p>
-    </div>
+${parentOf(p) ? `      <p class="family-note"><a href="../${p.parent}/">Compare all ${parentOf(p).formulas.length} formulas on the ${parentOf(p).name} page${icon('arrow')}</a></p>\n` : ''}    </div>
   </div>
   <div class="wrap">
     <div class="notice reveal">${icon('info')}<p><strong>${statusLine(p)}</strong> ${p.commercial ? '' : 'The FDA has not reviewed this compounded medication for safety, effectiveness, or quality before marketing. '}A prescription is required, and treatment is available only when medically appropriate.</p></div>
@@ -662,7 +667,7 @@ function tile(p) {
 }
 
 function homePage() {
-  const count = products.length;
+  const count = products.filter((p) => !p.overview).length;
   const jump = categories
     .map((c) => `<a href="#cat-${c.slug}">${c.name}<span>${isSingle(c) ? (c.items[0].formulas || []).length || 1 : c.items.length}</span></a>`)
     .join('');
