@@ -353,6 +353,19 @@ function isiBody(p) {
 }
 
 // ---------- product page ----------
+// site.json "longerPlan": {"months": 3, "discount": 0.15} shows the longer-plan price next to each monthly price.
+// A pricing.json entry can list its own "plans": [{"months": 6, "total": 600}], or "plans": [] for monthly only.
+const cents = (n) => '$' + n.toLocaleString('en-US', Number.isInteger(n) ? {} : { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+function longerPlans(s) {
+  if (!site.longerPlan || s.unit !== 'per month' || s.rows.length !== 1) return [];
+  const m = s.rows[0].price;
+  const lp = site.longerPlan;
+  return (s.plans ?? [{ months: lp.months, total: Math.round(m * lp.months * (1 - lp.discount) * 100) / 100 }]).map((x) => {
+    const perMonth = Math.round((x.total / x.months) * 100) / 100;
+    return { ...x, perMonth, pct: Math.round((1 - perMonth / m) * 100) };
+  });
+}
+const planLine = (s) => longerPlans(s).map((x) => `<span class="formula-long">or <strong>${cents(x.perMonth)}</strong>/mo on a ${x.months}-month plan (${cents(x.total)} every ${x.months} months, save ${x.pct}%)</span>`).join('');
 function priceBlock(p) {
   if (p.pricing) {
     const cells = plans(p)
@@ -389,9 +402,19 @@ function priceBlock(p) {
         </li>`
     )
     .join('\n        ');
+  const lps = longerPlans(s);
+  const planCells = lps
+    .map(
+      (x) => `\n        <li class="plan plan-long">
+          <span class="plan-term">${x.months}-Month Plan</span>
+          <span class="plan-price"><strong>${cents(x.perMonth)}</strong>/mo</span>
+          <span class="plan-save">${cents(x.total)} every ${x.months} months &middot; save ${x.pct}%</span>
+        </li>`
+    )
+    .join('');
   return {
-    list: `<ul class="pricing pricing-strengths n${Math.min(s.rows.length, 4)}" aria-label="Pricing by strength">\n        ${cells}\n      </ul>`,
-    note: `${s.rows.length > 1 ? site.pricingNoteStrength : 'Your provider determines whether this treatment and dosage are appropriate for you.'} ${site.pricingNote}.`,
+    list: `<ul class="pricing pricing-strengths n${Math.min(s.rows.length + lps.length, 4)}" aria-label="Pricing by strength">\n        ${cells}${planCells}\n      </ul>`,
+    note: `${s.rows.length > 1 ? site.pricingNoteStrength : 'Your provider determines whether this treatment and dosage are appropriate for you.'}${lps.length && site.longerPlanNote ? ` ${site.longerPlanNote}` : ''} ${site.pricingNote}.`,
     states: s.states || ''
   };
 }
@@ -411,7 +434,7 @@ function formulaSection(p) {
         <h3>${ch ? `<a href="../${ch.slug}/">${f.name}</a>` : f.name}</h3>
         ${ch?.aka ? `<p class="formula-aka">Also known as ${ch.aka.join(' or ')}</p>\n        ` : ''}<p class="formula-ing">${f.ingredients}</p>
         <p>${f.blurb}</p>
-        ${!s.rows.length ? '' : s.rows.some((x) => x.pack) ? priceTable(s, `${f.name} pricing`) : `<p class="formula-price">${s.rows.map((x) => `<strong>${money(x.price)}</strong> ${s.unit}`).join(' &middot; ')}</p>`}
+        ${!s.rows.length ? '' : s.rows.some((x) => x.pack) ? priceTable(s, `${f.name} pricing`) : `<p class="formula-price">${s.rows.map((x) => `<strong>${money(x.price)}</strong> ${s.unit}`).join(' &middot; ')}${planLine(s)}</p>`}
         ${s.states ? (site.stateNotice ? `<p class="formula-states state-alert">${icon('info')}<span><strong>${s.states}.</strong></span></p>` : `<p class="formula-states">${s.states}.</p>`) : ""}${site.intakeUrls && site.intakeUrls[`${p.slug}#${f.baskId}`] ? `\n        <a class="btn btn-gold btn-sm formula-cta" href="${site.intakeUrls[`${p.slug}#${f.baskId}`]}">${site.assessmentLabel}${icon('arrow')}</a>` : ''}${ch ? `\n        <a class="formula-more" href="../${ch.slug}/">Full details${icon('arrow')}</a>` : ''}
       </li>`;
       }).join("\n      ")}
