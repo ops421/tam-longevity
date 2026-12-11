@@ -45,5 +45,9 @@
   "logo": "tam-longevity-logo-gold.svg",
   "logoWidth": 140,
   "logoHeight": 60,
-  "themeColor": "#000000"
+  "themeColor": "#000000",
+  "legitScript": {
+    "domain": "tamlongevity.com",
+    "sealId": "52850963"
+  }
 }
