@@ -139,7 +139,7 @@
   },
   {
     "slug": "semaglutide-oral",
-    "status": "draft",
+    "status": "live",
     "group": "weight-management",
     "form": "rdt",
     "name": "Semaglutide",
@@ -400,7 +400,7 @@
   },
   {
     "slug": "tirzepatide-oral",
-    "status": "draft",
+    "status": "live",
     "group": "weight-management",
     "form": "rdt",
     "name": "Tirzepatide",
@@ -521,7 +521,7 @@
     "ctaSub": "Complete your online medical assessment to explore treatment options with a licensed healthcare provider."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "sexual-health",
     "included": [
       [
@@ -633,7 +633,7 @@
     ]
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "sexual-health",
     "included": [
       [
@@ -745,7 +745,7 @@
     ]
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "sexual-health",
     "included": [
       [
@@ -923,7 +923,7 @@
     ]
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "sexual-health",
     "included": [
       [
@@ -1033,7 +1033,7 @@
   },
   {
     "slug": "hair-loss",
-    "status": "draft",
+    "status": "live",
     "group": "hair-loss",
     "form": "tablet",
     "name": "Hair Loss Formulas",
@@ -1176,7 +1176,7 @@
     "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "wellness",
     "form": "injection",
     "included": [
@@ -1281,7 +1281,7 @@
     ]
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "wellness",
     "form": "injection",
     "included": [
@@ -1385,7 +1385,7 @@
     ]
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "wellness",
     "form": "injection",
     "included": [
@@ -1491,7 +1491,7 @@
     ]
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "wellness",
     "form": "injection",
     "included": [
@@ -1595,7 +1595,7 @@
     ]
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "wellness",
     "form": "injection",
     "included": [
@@ -1704,7 +1704,7 @@
     ]
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -1812,7 +1812,7 @@
     "cardBlurb": "A synthetic 15-amino-acid peptide, available as a compounded injection when prescribed by a licensed provider."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -1922,7 +1922,7 @@
     "cardBlurb": "Two peptides that signal the pituitary gland to release growth hormone, combined in one compounded injection."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -2030,7 +2030,7 @@
     "cardBlurb": "Delta sleep-inducing peptide, a 9-amino-acid peptide available as a compounded injection when prescribed by a licensed provider."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "cream",
     "included": [
@@ -2137,7 +2137,7 @@
     "cardBlurb": "A copper peptide in a compounded topical cream, prescribed by a licensed provider when appropriate."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -2244,7 +2244,7 @@
     "cardBlurb": "A naturally occurring copper peptide, available as a compounded injection when prescribed by a licensed provider."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -2354,7 +2354,7 @@
     "cardBlurb": "A longer-acting form of insulin-like growth factor 1, available as a compounded injection when prescribed by a licensed provider."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -2462,7 +2462,7 @@
     "cardBlurb": "Four peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -2569,7 +2569,7 @@
     "cardBlurb": "A 37-amino-acid peptide made by the immune system, available as a compounded injection when prescribed by a licensed provider."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -2677,7 +2677,7 @@
     "cardBlurb": "A 16-amino-acid peptide encoded in mitochondrial DNA, available as a compounded injection when prescribed by a licensed provider."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -2785,7 +2785,7 @@
     "cardBlurb": "Three peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -2893,7 +2893,7 @@
     "cardBlurb": "Two synthetic peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -3001,7 +3001,7 @@
     "cardBlurb": "A 28-amino-acid peptide first isolated from the thymus gland, available as a compounded injection when prescribed by a licensed provider."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "peptides",
     "form": "injection",
     "included": [
@@ -3109,7 +3109,7 @@
     "cardBlurb": "Two synthetic peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "antiparasitic",
     "form": "capsule",
     "included": [
@@ -3217,7 +3217,7 @@
     ]
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "antiparasitic",
     "form": "capsule",
     "included": [
@@ -3325,7 +3325,7 @@
     ]
   },
   {
-    "status": "draft",
+    "status": "live",
     "group": "antiparasitic",
     "form": "capsule",
     "included": [
