@@ -39,5 +39,9 @@
     }
   ],
   "draft": false,
-  "legalName": "TAM Longevity LLC"
+  "legalName": "TAM Longevity LLC",
+  "legitScript": {
+    "domain": "tamlongevity.com",
+    "sealId": "52850963"
+  }
 }

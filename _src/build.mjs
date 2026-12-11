@@ -133,6 +133,15 @@ function ctaBand(r, title, sub, label, fine = '', url = '') {
 </section>`;
 }
 
+// LegitScript certification seal (site.json "legitScript": { "domain", "sealId" }), markup as issued by LegitScript.
+function legitScriptSeal() {
+  const ls = site.legitScript;
+  if (!ls) return '';
+  return `<div class="legitscript-seal"><a href="https://www.legitscript.com/websites/?checker_keywords=${ls.domain}" target="_blank" title="Verify LegitScript Approval for www.${ls.domain}">
+  <img src="https://static.legitscript.com/seals/${ls.sealId}.png" alt="Verify Approval for www.${ls.domain}" width="73" height="79" />
+</a></div>`;
+}
+
 function footer(r) {
   const c = site.contact;
   const contact = [c.address, c.phone && `<a href="tel:${c.phone.replace(/[^0-9+]/g, '')}">${c.phone}</a>`, c.email && `<a href="mailto:${c.email}">${c.email}</a>`]
@@ -145,6 +154,7 @@ function footer(r) {
       <img src="${r}assets/brand/tam-longevity-logo-gold.svg" alt="TAM Longevity" width="150" height="64" loading="lazy">
       <p>Personalized medical weight management with licensed healthcare providers.</p>
       ${contact ? `<ul class="footer-contact">${contact}</ul>` : ''}
+      ${legitScriptSeal()}
     </div>
     <div>
       <h3>Treatments</h3>

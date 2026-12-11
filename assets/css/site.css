@@ -309,6 +309,8 @@ body:has(.isi-tray) .site-footer { padding-bottom: 96px; }
 .footer-grid { display: grid; gap: 28px; grid-template-columns: 1fr 1fr; }
 .footer-brand { grid-column: 1 / -1; }
 .footer-brand img { height: 52px; width: auto; margin-bottom: 12px; }
+.footer-brand .legitscript-seal { margin-top: 16px; }
+.footer-brand .legitscript-seal img { width: 73px; height: 79px; margin: 0; }
 .site-footer h3 { color: #fff; font-size: .82rem; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 12px; }
 .site-footer li { margin-bottom: 8px; }
 .site-footer a { color: #d8d1c0; text-decoration: none; }
