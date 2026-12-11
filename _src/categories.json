@@ -1,0 +1,136 @@
+[
+  {
+    "slug": "weight-management",
+    "name": "Weight Management",
+    "label": [
+      "Weight",
+      "Management"
+    ],
+    "form": "injection",
+    "blurb": "Compounded GLP-1 treatment options that may support weight management when prescribed by a licensed provider.",
+    "heroTitle": "Medical Weight Management.",
+    "heroSpan": "Personalized For You.",
+    "intro": "Compounded GLP-1 treatment options with licensed healthcare providers, personalized care, and ongoing support.",
+    "descPhrase": "medical weight management",
+    "faqs": [
+      {
+        "q": "Who can take compounded semaglutide or compounded tirzepatide?",
+        "a": "Only a licensed healthcare provider can determine whether treatment is appropriate for you, after reviewing your medical history, current medications, and health goals. These medications are not right for everyone, including people with a personal or family history of medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)."
+      }
+    ],
+    "photo": "wm-hub",
+    "photoAlt": "Smiling middle-aged couple laughing together on a park bench in autumn"
+  },
+  {
+    "slug": "sexual-health",
+    "name": "Sexual Health",
+    "label": [
+      "Sexual",
+      "Health"
+    ],
+    "form": "tablet",
+    "blurb": "Prescription treatment options for erectile dysfunction and low sexual desire, prescribed by a licensed provider when appropriate.",
+    "heroTitle": "Sexual Health.",
+    "heroSpan": "Discreet, Licensed Care.",
+    "intro": "Prescription sexual health treatment options with licensed healthcare providers, delivered discreetly.",
+    "descPhrase": "sexual health",
+    "compList": "compounded sexual health medications",
+    "photo": "sh-hub",
+    "photoAlt": "Smiling middle-aged couple sitting close together outdoors",
+    "faqs": [
+      {
+        "q": "Who can take these medications?",
+        "a": "Only a licensed healthcare provider can determine whether treatment is appropriate for you, after reviewing your medical history, current medications, and health goals. These medications are not safe for everyone, including people who take nitrate medications for chest pain or who have been told that sexual activity is not safe for their heart."
+      }
+    ]
+  },
+  {
+    "slug": "hair-loss",
+    "name": "Hair Loss",
+    "label": [
+      "Hair Loss",
+      "Formulas"
+    ],
+    "form": "tablet",
+    "blurb": "Compounded oral hair loss formulas, prescribed by a licensed provider when appropriate.",
+    "heroTitle": "Hair Loss Treatment.",
+    "heroSpan": "Personalized For You.",
+    "intro": "Compounded oral hair loss treatment options with licensed healthcare providers.",
+    "descPhrase": "hair loss treatment"
+  },
+  {
+    "slug": "wellness",
+    "name": "Wellness",
+    "label": [
+      "Wellness",
+      "Injections"
+    ],
+    "form": "injection",
+    "blurb": "NAD+, glutathione, MIC B12, sermorelin, and tesamorelin injections, prescribed by a licensed provider when appropriate.",
+    "heroTitle": "Wellness Care.",
+    "heroSpan": "Guided By Licensed Providers.",
+    "intro": "Prescription wellness treatment options with licensed healthcare providers and ongoing support.",
+    "descPhrase": "wellness care",
+    "compList": "compounded wellness medications",
+    "photo": "wl-hub",
+    "photoAlt": "Smiling middle-aged couple walking together on a sunny trail",
+    "faqs": [
+      {
+        "q": "Who can use these treatments?",
+        "a": "Only a licensed healthcare provider can determine whether treatment is appropriate for you, after reviewing your medical history, current medications, and health goals. These treatments are not right for everyone, and some are not recommended during pregnancy or breastfeeding."
+      }
+    ]
+  },
+  {
+    "slug": "peptides",
+    "name": "Peptide Therapy",
+    "label": [
+      "Peptide",
+      "Therapy"
+    ],
+    "form": "injection",
+    "blurb": "Compounded peptide injections and a topical cream, prescribed only when a licensed provider determines they are appropriate.",
+    "heroTitle": "Peptide Therapy.",
+    "heroSpan": "Under Licensed Medical Care.",
+    "intro": "Compounded peptide treatment options with licensed healthcare providers.",
+    "descPhrase": "peptide therapy",
+    "compList": "compounded peptides",
+    "photo": "pp-hub",
+    "photoAlt": "Smiling middle-aged couple relaxing together on a sunny deck",
+    "faqs": [
+      {
+        "q": "Who can use peptide therapy?",
+        "a": "Only a licensed healthcare provider can determine whether treatment is appropriate for you, after reviewing your medical history, current medications, and health goals. Peptide therapy is not right for everyone and is not recommended during pregnancy or breastfeeding. Human research on many peptides is limited."
+      }
+    ],
+    "navLabel": "Peptides",
+    "tagline": [
+      "Prescribed by licensed providers",
+      "American-owned, U.S.-based pharmacies",
+      "Not research chemicals"
+    ]
+  },
+  {
+    "slug": "antiparasitic",
+    "name": "Antiparasitic",
+    "label": [
+      "Antiparasitic",
+      "Treatment"
+    ],
+    "form": "tablet",
+    "blurb": "Ivermectin and mebendazole capsules for certain parasitic infections, prescribed by a licensed provider when appropriate.",
+    "heroTitle": "Antiparasitic Treatment.",
+    "heroSpan": "Prescribed By Licensed Providers.",
+    "intro": "Prescription antiparasitic treatment options with licensed healthcare providers.",
+    "descPhrase": "antiparasitic treatment",
+    "compList": "compounded antiparasitic medications",
+    "photo": "ap-hub",
+    "photoAlt": "Smiling middle-aged couple relaxing outdoors after a hike",
+    "faqs": [
+      {
+        "q": "Who can use these medications?",
+        "a": "Only a licensed healthcare provider can determine whether treatment is appropriate for you, after reviewing your medical history, current medications, symptoms, and recent travel. These medications are not right for everyone, and some are not recommended during pregnancy."
+      }
+    ]
+  }
+]
