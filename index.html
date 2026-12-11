@@ -6,7 +6,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TAM Longevity | Personalized Care With Licensed Providers</title>
 <meta name="description" content="Prescription treatment options in weight management, sexual health, hair loss, wellness, peptide therapy and antiparasitic, with licensed healthcare providers, personalized care, and ongoing support. Prescription required.">
-<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://tamlongevity.com/">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
@@ -24,6 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
 <script src="assets/js/site.js" defer></script>
+<script src="assets/js/search.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,10 +35,16 @@
       <a href="about/">About</a>
       <a href="faq/">FAQ</a>
     </nav>
+    <button class="search-btn" type="button" aria-label="Search the site" aria-expanded="false" aria-controls="site-search"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
     <a class="btn btn-gold btn-sm header-cta" href="get-started/">Get Started<svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><svg class="ico i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="ico i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
   </div>
   <nav class="cat-bar" aria-label="Treatments"><div class="wrap cat-bar-row"><a href="weight-management/">Weight Management</a><a href="sexual-health/">Sexual Health</a><a href="hair-loss/">Hair Loss</a><a href="wellness/">Wellness</a><a href="peptides/">Peptides</a><a href="antiparasitic/">Antiparasitic</a></div></nav>
+  <div class="site-search" id="site-search" role="search" hidden><div class="wrap">
+    <label class="sr-only" for="site-search-input">Search the site</label>
+    <input id="site-search-input" type="search" placeholder="Search treatments, questions and pages" autocomplete="off">
+    <ul class="site-search-results" aria-live="polite"></ul>
+  </div></div>
 </header>
 <main id="main">
 
@@ -87,7 +93,7 @@
           <div class="tile-copy">
             <h4><a href="semaglutide/">Compounded Semaglutide Injection</a></h4>
             <p class="tile-blurb">A GLP-1 option that may support weight management when prescribed by a licensed provider.</p>
-            <p class="tile-price">From <strong>$135</strong> per month</p>
+            <p class="tile-price"><strong>$120</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -98,7 +104,7 @@
           <div class="tile-copy">
             <h4><a href="semaglutide-oral/">Compounded Semaglutide Oral Rapid Dissolving Tablets</a></h4>
             <p class="tile-blurb">A needle-free GLP-1 option that may support weight management when prescribed by a licensed provider.</p>
-            <p class="tile-price">From <strong>$152</strong> per month</p>
+            <p class="tile-price"><strong>$179</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -109,7 +115,7 @@
           <div class="tile-copy">
             <h4><a href="tirzepatide/">Compounded Tirzepatide Injection</a></h4>
             <p class="tile-blurb">A dual-acting treatment option that may support weight management when prescribed by a licensed provider.</p>
-            <p class="tile-price">From <strong>$135</strong> per month</p>
+            <p class="tile-price"><strong>$199</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -120,7 +126,7 @@
           <div class="tile-copy">
             <h4><a href="tirzepatide-oral/">Compounded Tirzepatide Oral Rapid Dissolving Tablets</a></h4>
             <p class="tile-blurb">A needle-free, dual-acting option that may support weight management when prescribed by a licensed provider.</p>
-            <p class="tile-price">From <strong>$192</strong> per month</p>
+            <p class="tile-price"><strong>$259</strong> per month</p>
           </div>
         </li>
       </ul>
@@ -144,7 +150,7 @@
           <div class="tile-copy">
             <h4><a href="sildenafil/">Compounded Sildenafil Tablets</a></h4>
             <p class="tile-blurb">A PDE5 inhibitor tablet that may be prescribed for erectile dysfunction by a licensed provider.</p>
-            <p class="tile-price">From <strong>$40</strong> per pack</p>
+            <p class="tile-price"><strong>$39</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -155,7 +161,7 @@
           <div class="tile-copy">
             <h4><a href="tadalafil/">Compounded Tadalafil Tablets</a></h4>
             <p class="tile-blurb">A longer-acting PDE5 inhibitor tablet that may be prescribed for erectile dysfunction by a licensed provider.</p>
-            <p class="tile-price">From <strong>$40</strong> per pack</p>
+            <p class="tile-price"><strong>$49</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -166,7 +172,7 @@
           <div class="tile-copy">
             <h4><a href="sexual-health-formulas/">Compounded Combination Formulas for Sexual Health</a></h4>
             <p class="tile-blurb">Compounded tablets that combine a PDE5 inhibitor with other ingredients, prescribed by a licensed provider when appropriate.</p>
-            <p class="tile-price">9 formulas &middot; From <strong>$52</strong> per pack</p>
+            <p class="tile-price">9 formulas &middot; From <strong>$49</strong> per pack</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -177,7 +183,7 @@
           <div class="tile-copy">
             <h4><a href="pt-141/">Compounded PT-141 Injection</a></h4>
             <p class="tile-blurb">A melanocortin receptor agonist injection that a licensed provider may prescribe for adults with low sexual desire.</p>
-            <p class="tile-price"><strong>$190</strong> per bottle</p>
+            <p class="tile-price"><strong>$179</strong> per month</p>
           </div>
         </li>
       </ul>
@@ -225,7 +231,7 @@
           <div class="tile-copy">
             <h4><a href="nad/">Compounded NAD+ Injection</a></h4>
             <p class="tile-blurb">A coenzyme found in every cell, available as a compounded injection when prescribed by a licensed provider.</p>
-            <p class="tile-price"><strong>$170</strong> per bottle</p>
+            <p class="tile-price"><strong>$149</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -236,7 +242,7 @@
           <div class="tile-copy">
             <h4><a href="glutathione/">Compounded Glutathione Injection</a></h4>
             <p class="tile-blurb">An antioxidant the body makes naturally, available as a compounded injection when prescribed by a licensed provider.</p>
-            <p class="tile-price"><strong>$150</strong> per bottle</p>
+            <p class="tile-price"><strong>$129</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -258,7 +264,7 @@
           <div class="tile-copy">
             <h4><a href="sermorelin/">Compounded Sermorelin Injection</a></h4>
             <p class="tile-blurb">A peptide that signals the pituitary gland to release growth hormone, prescribed by a licensed provider when appropriate.</p>
-            <p class="tile-price"><strong>$160</strong> per bottle</p>
+            <p class="tile-price"><strong>$159</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -269,7 +275,7 @@
           <div class="tile-copy">
             <h4><a href="tesamorelin/">Compounded Tesamorelin Injection</a></h4>
             <p class="tile-blurb">A growth hormone-releasing hormone analog injection, prescribed by a licensed provider when appropriate.</p>
-            <p class="tile-price"><strong>$170</strong> per bottle</p>
+            <p class="tile-price"><strong>$349</strong> per month</p>
           </div>
         </li>
       </ul>
@@ -293,7 +299,7 @@
           <div class="tile-copy">
             <h4><a href="bpc-157/">Compounded BPC-157 Injection</a></h4>
             <p class="tile-blurb">A synthetic 15-amino-acid peptide, available as a compounded injection when prescribed by a licensed provider.</p>
-            <p class="tile-price"><strong>$170</strong> per bottle</p>
+            <p class="tile-price"><strong>$170</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -304,7 +310,7 @@
           <div class="tile-copy">
             <h4><a href="cjc-1295-ipamorelin/">Compounded CJC-1295 / Ipamorelin Injection</a></h4>
             <p class="tile-blurb">Two peptides that signal the pituitary gland to release growth hormone, combined in one compounded injection.</p>
-            <p class="tile-price"><strong>$200</strong> per bottle</p>
+            <p class="tile-price"><strong>$299</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -315,7 +321,7 @@
           <div class="tile-copy">
             <h4><a href="dsip/">Compounded DSIP Injection</a></h4>
             <p class="tile-blurb">Delta sleep-inducing peptide, a 9-amino-acid peptide available as a compounded injection when prescribed by a licensed provider.</p>
-            <p class="tile-price"><strong>$170</strong> per bottle</p>
+            <p class="tile-price"><strong>$199</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -326,7 +332,7 @@
           <div class="tile-copy">
             <h4><a href="ghk-cu-cream/">Compounded GHK-Cu Cream</a></h4>
             <p class="tile-blurb">A copper peptide in a compounded topical cream, prescribed by a licensed provider when appropriate.</p>
-            <p class="tile-price"><strong>$160</strong> per jar</p>
+            <p class="tile-price"><strong>$109</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -337,7 +343,7 @@
           <div class="tile-copy">
             <h4><a href="ghk-cu-injection/">Compounded GHK-Cu Injection</a></h4>
             <p class="tile-blurb">A naturally occurring copper peptide, available as a compounded injection when prescribed by a licensed provider.</p>
-            <p class="tile-price"><strong>$170</strong> per bottle</p>
+            <p class="tile-price"><strong>$199</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -348,7 +354,7 @@
           <div class="tile-copy">
             <h4><a href="igf-lr3/">Compounded IGF-LR3 Injection</a></h4>
             <p class="tile-blurb">A longer-acting form of insulin-like growth factor 1, available as a compounded injection when prescribed by a licensed provider.</p>
-            <p class="tile-price"><strong>$170</strong> per bottle</p>
+            <p class="tile-price"><strong>$279</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -359,7 +365,7 @@
           <div class="tile-copy">
             <h4><a href="ghk-cu-bpc-157-kpv-tb-500/">Compounded GHK-Cu / BPC-157 / KPV / TB-500 Injection</a></h4>
             <p class="tile-blurb">Four peptides combined in one compounded injection, prescribed by a licensed provider when appropriate.</p>
-            <p class="tile-price"><strong>$200</strong> per bottle</p>
+            <p class="tile-price"><strong>$379</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -370,7 +376,7 @@
           <div class="tile-copy">
             <h4><a href="ll-37/">Compounded LL-37 Injection</a></h4>
             <p class="tile-blurb">A 37-amino-acid peptide made by the immune system, available as a compounded injection when prescribed by a licensed provider.</p>
-            <p class="tile-price"><strong>$200</strong> per bottle</p>
+            <p class="tile-price"><strong>$279</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -381,7 +387,7 @@
           <div class="tile-copy">
             <h4><a href="mots-c/">Compounded MOTS-c Injection</a></h4>
             <p class="tile-blurb">A 16-amino-acid peptide encoded in mitochondrial DNA, available as a compounded injection when prescribed by a licensed provider.</p>
-            <p class="tile-price"><strong>$170</strong> per bottle</p>
+            <p class="tile-price"><strong>$170</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -392,7 +398,7 @@
           <div class="tile-copy">
             <h4><a href="pinealon-pe-22-28-selank/">Compounded Pinealon / PE-22-28 / Selank Injection</a></h4>
             <p class="tile-blurb">Three peptides combined in one compounded injection, prescribed by a licensed provider when appropriate.</p>
-            <p class="tile-price"><strong>$200</strong> per bottle</p>
+            <p class="tile-price"><strong>$299</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -403,7 +409,7 @@
           <div class="tile-copy">
             <h4><a href="semax-selank/">Compounded Semax / Selank Injection</a></h4>
             <p class="tile-blurb">Two synthetic peptides combined in one compounded injection, prescribed by a licensed provider when appropriate.</p>
-            <p class="tile-price"><strong>$200</strong> per bottle</p>
+            <p class="tile-price"><strong>$249</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -414,7 +420,7 @@
           <div class="tile-copy">
             <h4><a href="thymosin-alpha-1/">Compounded Thymosin Alpha-1 Injection</a></h4>
             <p class="tile-blurb">A 28-amino-acid peptide first isolated from the thymus gland, available as a compounded injection when prescribed by a licensed provider.</p>
-            <p class="tile-price"><strong>$170</strong> per bottle</p>
+            <p class="tile-price"><strong>$199</strong> per month</p>
           </div>
         </li>
         <li class="tile reveal">
@@ -425,7 +431,7 @@
           <div class="tile-copy">
             <h4><a href="bpc-157-tb-500/">Compounded BPC-157 / TB-500 Injection</a></h4>
             <p class="tile-blurb">Two synthetic peptides combined in one compounded injection, prescribed by a licensed provider when appropriate.</p>
-            <p class="tile-price tile-price-tbd">Pricing coming soon</p>
+            <p class="tile-price"><strong>$299</strong> per month</p>
           </div>
         </li>
       </ul>
@@ -608,7 +614,7 @@
     </div>
     <div>
       <h3>Company</h3>
-      <ul><li><a href="about/">About</a></li><li><a href="faq/">FAQ</a></li><li><a href="get-started/">Get Started</a></li></ul>
+      <ul><li><a href="about/">About</a></li><li><a href="faq/">FAQ</a></li><li><a href="get-started/">Get Started</a></li><li><a href="https://app.tamlongevity.com/login">Patient Login</a></li></ul>
     </div>
     <div>
       <h3>Legal</h3>

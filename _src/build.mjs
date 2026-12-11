@@ -889,7 +889,7 @@ function startByCategory() {
     const flow = flowOf(c);
     const n = c.items.length;
     return `<li class="start-card">
-        <a class="start-media" href="${flow || `../${c.slug}/`}" tabindex="-1" aria-hidden="true"><img src="../assets/img/${c.photo}-640.webp" alt="" width="640" height="360" loading="lazy"></a>
+        <a class="start-media" href="${flow || `../${c.slug}/`}" tabindex="-1" aria-hidden="true"><img src="../assets/img/${c.photo || c.items[0].photo}-640.webp" alt="" width="640" height="360" loading="lazy"></a>
         <div class="start-copy">
           <h2>${c.name}</h2>
           <p>${n} ${n === 1 ? 'treatment' : 'treatments'} &middot; <a href="../${c.slug}/">View treatments</a></p>
@@ -900,7 +900,7 @@ function startByCategory() {
   return `<p class="lead">Search for a treatment, or choose a health goal to start your secure online assessment.</p>
     <div class="start-search">
       <label class="sr-only" for="tx-search">Search treatments</label>
-      <input id="tx-search" type="search" placeholder="Search treatments, for example NAD+, testosterone or semaglutide" autocomplete="off">
+      <input id="tx-search" type="search" placeholder="Search treatments, for example ${site.searchExample || 'NAD+, testosterone or semaglutide'}" autocomplete="off">
       <ul id="tx-results" class="start-results" hidden></ul>
     </div>
     <ul class="start-grid">

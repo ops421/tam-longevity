@@ -1,10 +1,16 @@
 {
-  "_readme": "Remedora cost per fill, copied from app.remedora.com/medications on 2026-11-10. Patient price = cost x multiplier, rounded up to the whole dollar. Change the multiplier to reprice every product that uses this file, or set \"price\" on a single row to override it. A null cost means the row was cut off in the PDF export and still needs filling in; it is left off the site until it has a cost. Products with a \"pricing\" list in products.json (the live Semaglutide and Tirzepatide injection pages) do not use this file.",
+  "_readme": "Patient prices. Products marked matchesCpi use the CPI Longevity website price for the same product (set 2026-12-11; the Remedora cost rows they replaced are kept in remedoraRows for reference). Other products use Remedora cost per fill x multiplier, rounded up to the whole dollar; set \"price\" on a row to override. Single monthly prices also show a 3-month plan at 15% off (site.json longerPlan). These prices must also be set in Remedora, which charges at checkout.",
   "multiplier": 2,
   "products": {
     "semaglutide-oral": {
       "unit": "per month",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 179
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "4 mg",
           "cost": 76
@@ -21,11 +27,18 @@
           "label": "24 mg",
           "cost": 169
         }
-      ]
+      ],
+      "matchesCpi": "bask-30"
     },
     "tirzepatide-oral": {
       "unit": "per month",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 259
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "4 mg",
           "cost": 96
@@ -42,7 +55,8 @@
           "label": "20 mg",
           "cost": 160
         }
-      ]
+      ],
+      "matchesCpi": "bask-127"
     },
     "semaglutide-injection-remedora": {
       "unit": "per month",
@@ -119,9 +133,15 @@
       ]
     },
     "sildenafil-tablets": {
-      "unit": "per pack",
+      "unit": "per month",
       "states": "Not available in California",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 39
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "20 mg",
           "pack": 6,
@@ -182,12 +202,19 @@
           "pack": 18,
           "cost": null
         }
-      ]
+      ],
+      "matchesCpi": "bask-14"
     },
     "tadalafil-tablets": {
-      "unit": "per pack",
+      "unit": "per month",
       "states": "Not available in California",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 49
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "5 mg",
           "pack": 6,
@@ -228,7 +255,8 @@
           "pack": 30,
           "cost": null
         }
-      ]
+      ],
+      "matchesCpi": "bask-10"
     },
     "sildenafil-bremelanotide-pycnogenol": {
       "unit": "per pack",
@@ -271,9 +299,15 @@
       ]
     },
     "sildenafil-tadalafil-apomorphine-rdt": {
-      "unit": "per pack",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 119
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "40mg/14mg/2mg",
           "pack": 6,
@@ -319,7 +353,8 @@
           "pack": 20,
           "cost": 65
         }
-      ]
+      ],
+      "matchesCpi": "bask-226"
     },
     "sildenafil-tadalafil-vardenafil-apomorphine-rdt": {
       "unit": "per pack",
@@ -382,8 +417,14 @@
       ]
     },
     "tadalafil-sildenafil": {
-      "unit": "per pack",
+      "unit": "per month",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 49
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "20mg/70mg Tab",
           "pack": 6,
@@ -399,11 +440,18 @@
           "pack": 18,
           "cost": 78
         }
-      ]
+      ],
+      "matchesCpi": "bask-16"
     },
     "tadalafil-sildenafil-apomorphine-rdt": {
-      "unit": "per pack",
+      "unit": "per month",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 119
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "20mg/70mg/4mg",
           "pack": 6,
@@ -419,7 +467,8 @@
           "pack": 18,
           "cost": 98
         }
-      ]
+      ],
+      "matchesCpi": "bask-226"
     },
     "tadalafil-vardenafil-d3-k2-chewable": {
       "unit": "per pack",
@@ -432,14 +481,21 @@
       ]
     },
     "pt-141": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 179
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "2 mg/mL",
           "cost": 95
         }
-      ]
+      ],
+      "matchesCpi": "bask-40"
     },
     "dutasteride-minoxidil-biotin-d3-k2": {
       "unit": "per month",
@@ -478,24 +534,38 @@
       ]
     },
     "nad-injection": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 149
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "1000 mg/10 mL",
           "cost": 85
         }
-      ]
+      ],
+      "matchesCpi": "bask-6"
     },
     "glutathione": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 129
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "200 mg/mL",
           "cost": 75
         }
-      ]
+      ],
+      "matchesCpi": "bask-5"
     },
     "mic-b12": {
       "unit": "per bottle",
@@ -508,154 +578,259 @@
       ]
     },
     "sermorelin": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 159
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "3 mg/mL",
           "cost": 80
         }
-      ]
+      ],
+      "matchesCpi": "bask-7"
     },
     "tesamorelin": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 349
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "15 mg/5 mL",
           "cost": 85
         }
-      ]
+      ],
+      "matchesCpi": "bask-43"
     },
     "bpc-157": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 170
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "3 mg/mL",
           "cost": 85
         }
-      ]
+      ],
+      "matchesCpi": "bask-78"
     },
     "cjc-1295-ipamorelin": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 299
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "1.2mg/2mg per mL",
           "cost": 100
         }
-      ]
+      ],
+      "matchesCpi": "bask-48"
     },
     "dsip": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 199
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "1 mg/mL",
           "cost": 85
         }
-      ]
+      ],
+      "matchesCpi": "bask-83"
     },
     "ghk-cu-cream": {
-      "unit": "per jar",
+      "unit": "per month",
       "states": "Not available in California or Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 109
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "1.5% cream",
           "cost": 80
         }
-      ]
+      ],
+      "matchesCpi": "bask-46"
     },
     "ghk-cu-injection": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in California or Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 199
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "10 mg/mL",
           "cost": 85
         }
-      ]
+      ],
+      "matchesCpi": "bask-87"
     },
     "igf-1-lr3": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 279
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "200 mcg/mL",
           "cost": 85
         }
-      ]
+      ],
+      "matchesCpi": "bask-88"
     },
     "ghk-cu-bpc-157-kpv-tb-500": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 379
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "3mg/10mg/3mg/3mg per mL",
           "cost": 100
         }
-      ]
+      ],
+      "matchesCpi": "bask-79"
     },
     "ll-37": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 279
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "2 mg/mL",
           "cost": 100
         }
-      ]
+      ],
+      "matchesCpi": "bask-294"
     },
     "mots-c": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 170
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "2 mg/mL",
           "cost": 85
         }
-      ]
+      ],
+      "matchesCpi": "bask-91"
     },
     "pinealon-pe-22-28-selank": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 299
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "2mg/2mg/2mg per mL",
           "cost": 100
         }
-      ]
+      ],
+      "matchesCpi": "bask-92"
     },
     "semax-selank": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 249
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "1mg/1mg per mL",
           "cost": 100
         }
-      ]
+      ],
+      "matchesCpi": "bask-94"
     },
     "thymosin-alpha-1": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 199
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "1 mg/mL",
           "cost": 85
         }
-      ]
+      ],
+      "matchesCpi": "bask-269"
     },
     "bpc-157-tb-500": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 299
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "Strength not captured",
           "cost": null
         }
-      ]
+      ],
+      "matchesCpi": "bask-80"
     },
     "ivermectin": {
       "unit": "per bottle",
@@ -684,6 +859,26 @@
         {
           "label": "25 mg / 250 mg capsules",
           "cost": 110
+        }
+      ]
+    },
+    "semaglutide-injection": {
+      "unit": "per month",
+      "matchesCpi": "bask-4",
+      "rows": [
+        {
+          "label": "Starting at",
+          "price": 120
+        }
+      ]
+    },
+    "tirzepatide-injection": {
+      "unit": "per month",
+      "matchesCpi": "bask-1",
+      "rows": [
+        {
+          "label": "Starting at",
+          "price": 199
         }
       ]
     }

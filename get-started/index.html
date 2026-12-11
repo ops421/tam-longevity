@@ -6,7 +6,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Online Assessment | TAM Longevity</title>
 <meta name="description" content="Start your TAM Longevity online health assessment.">
-<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://tamlongevity.com/get-started/">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
@@ -24,6 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,10 +35,16 @@
       <a href="../about/">About</a>
       <a href="../faq/">FAQ</a>
     </nav>
+    <button class="search-btn" type="button" aria-label="Search the site" aria-expanded="false" aria-controls="site-search"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
     <a class="btn btn-gold btn-sm header-cta" href="../get-started/">Get Started<svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><svg class="ico i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="ico i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
   </div>
   <nav class="cat-bar" aria-label="Treatments"><div class="wrap cat-bar-row"><a href="../weight-management/">Weight Management</a><a href="../sexual-health/">Sexual Health</a><a href="../hair-loss/">Hair Loss</a><a href="../wellness/">Wellness</a><a href="../peptides/">Peptides</a><a href="../antiparasitic/">Antiparasitic</a></div></nav>
+  <div class="site-search" id="site-search" role="search" hidden><div class="wrap">
+    <label class="sr-only" for="site-search-input">Search the site</label>
+    <input id="site-search-input" type="search" placeholder="Search treatments, questions and pages" autocomplete="off">
+    <ul class="site-search-results" aria-live="polite"></ul>
+  </div></div>
 </header>
 <main id="main">
 
@@ -46,10 +52,83 @@
   <div class="wrap narrow">
     <p class="eyebrow">Get Started</p>
     <h1>Online Assessment</h1>
-    <p class="lead">Choose a treatment below to start your secure online health assessment.</p>
+    <p class="lead">Search for a treatment, or choose a health goal to start your secure online assessment.</p>
+    <div class="start-search">
+      <label class="sr-only" for="tx-search">Search treatments</label>
+      <input id="tx-search" type="search" placeholder="Search treatments, for example NAD+, sermorelin or semaglutide" autocomplete="off">
+      <ul id="tx-results" class="start-results" hidden></ul>
+    </div>
+    <ul class="start-grid">
+      <li class="start-card">
+        <a class="start-media" href="https://app.tamlongevity.com/f/glp-1-intake-form" tabindex="-1" aria-hidden="true"><img src="../assets/img/wm-hub-640.webp" alt="" width="640" height="360" loading="lazy"></a>
+        <div class="start-copy">
+          <h2>Weight Management</h2>
+          <p>4 treatments &middot; <a href="../weight-management/">View treatments</a></p>
+          <a class="btn btn-gold btn-sm" href="https://app.tamlongevity.com/f/glp-1-intake-form">Start Assessment<svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </li>
+      <li class="start-card">
+        <a class="start-media" href="../sexual-health/" tabindex="-1" aria-hidden="true"><img src="../assets/img/sh-hub-640.webp" alt="" width="640" height="360" loading="lazy"></a>
+        <div class="start-copy">
+          <h2>Sexual Health</h2>
+          <p>4 treatments &middot; <a href="../sexual-health/">View treatments</a></p>
+          <a class="btn btn-ghost btn-sm" href="../sexual-health/">Learn More<svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><p class="start-soon">Online assessment coming soon</p>
+        </div>
+      </li>
+      <li class="start-card">
+        <a class="start-media" href="../hair-loss/" tabindex="-1" aria-hidden="true"><img src="../assets/img/hl-formulas-640.webp" alt="" width="640" height="360" loading="lazy"></a>
+        <div class="start-copy">
+          <h2>Hair Loss</h2>
+          <p>1 treatment &middot; <a href="../hair-loss/">View treatments</a></p>
+          <a class="btn btn-ghost btn-sm" href="../hair-loss/">Learn More<svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><p class="start-soon">Online assessment coming soon</p>
+        </div>
+      </li>
+      <li class="start-card">
+        <a class="start-media" href="../wellness/" tabindex="-1" aria-hidden="true"><img src="../assets/img/wl-hub-640.webp" alt="" width="640" height="360" loading="lazy"></a>
+        <div class="start-copy">
+          <h2>Wellness</h2>
+          <p>5 treatments &middot; <a href="../wellness/">View treatments</a></p>
+          <a class="btn btn-ghost btn-sm" href="../wellness/">Learn More<svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><p class="start-soon">Online assessment coming soon</p>
+        </div>
+      </li>
+      <li class="start-card">
+        <a class="start-media" href="../peptides/" tabindex="-1" aria-hidden="true"><img src="../assets/img/pp-hub-640.webp" alt="" width="640" height="360" loading="lazy"></a>
+        <div class="start-copy">
+          <h2>Peptide Therapy</h2>
+          <p>13 treatments &middot; <a href="../peptides/">View treatments</a></p>
+          <a class="btn btn-ghost btn-sm" href="../peptides/">Learn More<svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><p class="start-soon">Online assessment coming soon</p>
+        </div>
+      </li>
+      <li class="start-card">
+        <a class="start-media" href="../antiparasitic/" tabindex="-1" aria-hidden="true"><img src="../assets/img/ap-hub-640.webp" alt="" width="640" height="360" loading="lazy"></a>
+        <div class="start-copy">
+          <h2>Antiparasitic</h2>
+          <p>3 treatments &middot; <a href="../antiparasitic/">View treatments</a></p>
+          <a class="btn btn-ghost btn-sm" href="../antiparasitic/">Learn More<svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><p class="start-soon">Online assessment coming soon</p>
+        </div>
+      </li>
+    </ul>
     <p>You will answer questions about your medical history, current medications, and health goals. A licensed healthcare provider will review your information and determine whether treatment is appropriate.</p>
-    <div class="chooser"><a class="chooser-item" href="https://app.tamlongevity.com/f/glp-1-intake-form"><span>Start Semaglutide Online Assessment</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../semaglutide-oral/"><span>Compounded Semaglutide Oral Rapid Dissolving Tablets</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="https://app.tamlongevity.com/f/tesamorelin-intake-form"><span>Start Tirzepatide Online Assessment</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../tirzepatide-oral/"><span>Compounded Tirzepatide Oral Rapid Dissolving Tablets</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../sildenafil/"><span>Compounded Sildenafil Tablets</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../tadalafil/"><span>Compounded Tadalafil Tablets</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../sexual-health-formulas/"><span>Compounded Combination Formulas for Sexual Health</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../pt-141/"><span>Compounded PT-141 Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../hair-loss/"><span>Compounded Hair Loss Formulas</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../nad/"><span>Compounded NAD+ Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../glutathione/"><span>Compounded Glutathione Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../mic-b12/"><span>Compounded MIC B12 Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../sermorelin/"><span>Compounded Sermorelin Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../tesamorelin/"><span>Compounded Tesamorelin Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../bpc-157/"><span>Compounded BPC-157 Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../cjc-1295-ipamorelin/"><span>Compounded CJC-1295 / Ipamorelin Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../dsip/"><span>Compounded DSIP Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../ghk-cu-cream/"><span>Compounded GHK-Cu Cream</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../ghk-cu-injection/"><span>Compounded GHK-Cu Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../igf-lr3/"><span>Compounded IGF-LR3 Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../ghk-cu-bpc-157-kpv-tb-500/"><span>Compounded GHK-Cu / BPC-157 / KPV / TB-500 Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../ll-37/"><span>Compounded LL-37 Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../mots-c/"><span>Compounded MOTS-c Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../pinealon-pe-22-28-selank/"><span>Compounded Pinealon / PE-22-28 / Selank Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../semax-selank/"><span>Compounded Semax / Selank Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../thymosin-alpha-1/"><span>Compounded Thymosin Alpha-1 Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../bpc-157-tb-500/"><span>Compounded BPC-157 / TB-500 Injection</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../ivermectin/"><span>Compounded Ivermectin Capsules</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../mebendazole/"><span>Compounded Mebendazole Capsules</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="chooser-item" href="../ivermectin-mebendazole/"><span>Compounded Ivermectin & Mebendazole Capsules</span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
     <p class="chooser-more">Want to learn more first? <a href="../#treatments">Browse all treatments</a>.</p>
+    <script>
+    (() => {
+      const data = [{"t":"Compounded Semaglutide Injection","c":"Weight Management","k":"semaglutide compounded semaglutide","a":"https://app.tamlongevity.com/f/glp-1-intake-form","p":"../semaglutide/"},{"t":"Compounded Semaglutide Oral Rapid Dissolving Tablets","c":"Weight Management","k":"semaglutide compounded semaglutide","a":"","p":"../semaglutide-oral/"},{"t":"Compounded Tirzepatide Injection","c":"Weight Management","k":"tirzepatide compounded tirzepatide","a":"https://app.tamlongevity.com/f/glp-1-intake-form","p":"../tirzepatide/"},{"t":"Compounded Tirzepatide Oral Rapid Dissolving Tablets","c":"Weight Management","k":"tirzepatide compounded tirzepatide","a":"","p":"../tirzepatide-oral/"},{"t":"Compounded Sildenafil Tablets","c":"Sexual Health","k":"sildenafil compounded sildenafil","a":"","p":"../sildenafil/"},{"t":"Compounded Tadalafil Tablets","c":"Sexual Health","k":"tadalafil compounded tadalafil","a":"","p":"../tadalafil/"},{"t":"Compounded Combination Formulas for Sexual Health","c":"Sexual Health","k":"combination formulas compounded combination formulas compounded sildenafil / pycnogenol compounded tadalafil / pycnogenol compounded tadalafil / sildenafil compounded sildenafil / bremelanotide / pycnogenol compounded tadalafil / bremelanotide / pycnogenol compounded sildenafil / tadalafil / apomorphine rapid dissolving tablets compounded tadalafil / sildenafil / apomorphine rapid dissolving tablets compounded sildenafil / tadalafil / vardenafil / apomorphine rapid dissolving tablets compounded tadalafil / vardenafil / vit d3 / vit k2 chewable tablet","a":"","p":"../sexual-health-formulas/"},{"t":"Compounded PT-141 Injection","c":"Sexual Health","k":"pt-141 compounded pt-141","a":"","p":"../pt-141/"},{"t":"Compounded Hair Loss Formulas","c":"Hair Loss","k":"hair loss formulas compounded hair loss formulas compounded finasteride / minoxidil / biotin / vit d3 / vit k2 compounded dutasteride / minoxidil / biotin / vit d3 / vit k2 compounded minoxidil / biotin / vit d3 / vit k2 compounded minoxidil / ghk-cu / apigenin / fisetin","a":"","p":"../hair-loss/"},{"t":"Compounded NAD+ Injection","c":"Wellness","k":"nad+ compounded nad+","a":"","p":"../nad/"},{"t":"Compounded Glutathione Injection","c":"Wellness","k":"glutathione compounded glutathione","a":"","p":"../glutathione/"},{"t":"Compounded MIC B12 Injection","c":"Wellness","k":"mic b12 compounded mic b12","a":"","p":"../mic-b12/"},{"t":"Compounded Sermorelin Injection","c":"Wellness","k":"sermorelin compounded sermorelin","a":"","p":"../sermorelin/"},{"t":"Compounded Tesamorelin Injection","c":"Wellness","k":"tesamorelin compounded tesamorelin","a":"","p":"../tesamorelin/"},{"t":"Compounded BPC-157 Injection","c":"Peptide Therapy","k":"bpc-157 compounded bpc-157","a":"","p":"../bpc-157/"},{"t":"Compounded CJC-1295 / Ipamorelin Injection","c":"Peptide Therapy","k":"cjc-1295 / ipamorelin compounded cjc-1295 / ipamorelin","a":"","p":"../cjc-1295-ipamorelin/"},{"t":"Compounded DSIP Injection","c":"Peptide Therapy","k":"dsip compounded dsip","a":"","p":"../dsip/"},{"t":"Compounded GHK-Cu Cream","c":"Peptide Therapy","k":"ghk-cu compounded ghk-cu","a":"","p":"../ghk-cu-cream/"},{"t":"Compounded GHK-Cu Injection","c":"Peptide Therapy","k":"ghk-cu compounded ghk-cu","a":"","p":"../ghk-cu-injection/"},{"t":"Compounded IGF-LR3 Injection","c":"Peptide Therapy","k":"igf-lr3 compounded igf-lr3","a":"","p":"../igf-lr3/"},{"t":"Compounded GHK-Cu / BPC-157 / KPV / TB-500 Injection","c":"Peptide Therapy","k":"ghk-cu / bpc-157 / kpv / tb-500 compounded ghk-cu / bpc-157 / kpv / tb-500","a":"","p":"../ghk-cu-bpc-157-kpv-tb-500/"},{"t":"Compounded LL-37 Injection","c":"Peptide Therapy","k":"ll-37 compounded ll-37","a":"","p":"../ll-37/"},{"t":"Compounded MOTS-c Injection","c":"Peptide Therapy","k":"mots-c compounded mots-c","a":"","p":"../mots-c/"},{"t":"Compounded Pinealon / PE-22-28 / Selank Injection","c":"Peptide Therapy","k":"pinealon / pe-22-28 / selank compounded pinealon / pe-22-28 / selank","a":"","p":"../pinealon-pe-22-28-selank/"},{"t":"Compounded Semax / Selank Injection","c":"Peptide Therapy","k":"semax / selank compounded semax / selank","a":"","p":"../semax-selank/"},{"t":"Compounded Thymosin Alpha-1 Injection","c":"Peptide Therapy","k":"thymosin alpha-1 compounded thymosin alpha-1","a":"","p":"../thymosin-alpha-1/"},{"t":"Compounded BPC-157 / TB-500 Injection","c":"Peptide Therapy","k":"bpc-157 / tb-500 compounded bpc-157 / tb-500","a":"","p":"../bpc-157-tb-500/"},{"t":"Compounded Ivermectin Capsules","c":"Antiparasitic","k":"ivermectin compounded ivermectin","a":"","p":"../ivermectin/"},{"t":"Compounded Mebendazole Capsules","c":"Antiparasitic","k":"mebendazole compounded mebendazole","a":"","p":"../mebendazole/"},{"t":"Compounded Ivermectin & Mebendazole Capsules","c":"Antiparasitic","k":"ivermectin & mebendazole compounded ivermectin & mebendazole","a":"","p":"../ivermectin-mebendazole/"}];
+      const box = document.getElementById('tx-search');
+      const out = document.getElementById('tx-results');
+      const esc = (t) => t.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
+      box.addEventListener('input', () => {
+        const words = box.value.toLowerCase().split(/\s+/).filter(Boolean);
+        if (!words.length) { out.hidden = true; out.innerHTML = ''; return; }
+        const hits = data.filter((d) => words.every((w) => (d.k + ' ' + d.t.toLowerCase() + ' ' + d.c.toLowerCase()).includes(w))).slice(0, 8);
+        out.innerHTML = hits.length
+          ? hits.map((d) => '<li><div><strong>' + esc(d.t) + '</strong><span>' + esc(d.c) + '</span></div><div class="start-links">'
+              + (d.a ? '<a class="btn btn-gold btn-sm" href="' + d.a + '">Start Assessment</a>' : '')
+              + '<a href="' + d.p + '">Learn more</a></div></li>').join('')
+          : '<li class="none">No treatments match. <a href="../#treatments">Browse all treatments</a>.</li>';
+        out.hidden = false;
+      });
+    })();
+    </script>
   </div>
 </section>
 <section class="cta-band">
@@ -85,7 +164,7 @@
     </div>
     <div>
       <h3>Company</h3>
-      <ul><li><a href="../about/">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../get-started/">Get Started</a></li></ul>
+      <ul><li><a href="../about/">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../get-started/">Get Started</a></li><li><a href="https://app.tamlongevity.com/login">Patient Login</a></li></ul>
     </div>
     <div>
       <h3>Legal</h3>

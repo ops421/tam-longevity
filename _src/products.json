@@ -10,20 +10,6 @@
       "Semaglutide",
       "Injection"
     ],
-    "pricing": [
-      {
-        "months": 1,
-        "perMonth": 179
-      },
-      {
-        "months": 3,
-        "perMonth": 160
-      },
-      {
-        "months": 6,
-        "perMonth": 135
-      }
-    ],
     "what": [
       "Semaglutide is a glucagon-like peptide-1 (GLP-1) receptor agonist that acts on receptors involved in appetite regulation and blood glucose control.",
       "Compounded semaglutide is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
@@ -135,7 +121,8 @@
     "form": "injection",
     "status": "live",
     "assessmentUrl": "https://app.tamlongevity.com/f/glp-1-intake-form",
-    "chooserLabel": "Start Semaglutide Online Assessment"
+    "chooserLabel": "Start Semaglutide Online Assessment",
+    "pricingKey": "semaglutide-injection"
   },
   {
     "slug": "semaglutide-oral",
@@ -272,20 +259,6 @@
       "Tirzepatide",
       "Injection"
     ],
-    "pricing": [
-      {
-        "months": 1,
-        "perMonth": 179
-      },
-      {
-        "months": 3,
-        "perMonth": 160
-      },
-      {
-        "months": 6,
-        "perMonth": 135
-      }
-    ],
     "what": [
       "Tirzepatide acts on two hormone receptor pathways involved in metabolic regulation: glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1).",
       "Compounded tirzepatide is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
@@ -396,7 +369,8 @@
     "status": "live",
     "assessmentUrl": "https://app.tamlongevity.com/f/glp-1-intake-form",
     "chooserLabel": "Start Tirzepatide Online Assessment",
-    "chooserUrl": "https://app.tamlongevity.com/f/tesamorelin-intake-form"
+    "chooserUrl": "https://app.tamlongevity.com/f/tesamorelin-intake-form",
+    "pricingKey": "tirzepatide-injection"
   },
   {
     "slug": "tirzepatide-oral",
@@ -630,6 +604,11 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "administration": [
+      "Compounded Sildenafil is a tablet taken by mouth, usually before sexual activity, and no more than once a day, as directed by your provider.",
+      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose and timing.",
+      "Always follow the exact instructions on your prescription label."
     ]
   },
   {
@@ -1278,6 +1257,11 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "administration": [
+      "Compounded NAD+ is given as an injection under the skin (subcutaneous), generally once daily, as directed by your provider.",
+      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
+      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
     ]
   },
   {
@@ -1382,6 +1366,11 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "administration": [
+      "Compounded Glutathione is given as an injection under the skin (subcutaneous), generally once weekly, as directed by your provider.",
+      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
+      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
     ]
   },
   {
@@ -1592,6 +1581,11 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "administration": [
+      "Compounded Sermorelin is given as an injection under the skin (subcutaneous), generally once daily, as directed by your provider.",
+      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
+      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
     ]
   },
   {
@@ -1701,6 +1695,11 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "administration": [
+      "Compounded Tesamorelin is given as an injection under the skin (subcutaneous), generally once daily, as directed by your provider.",
+      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
+      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
     ]
   },
   {
@@ -2351,7 +2350,12 @@
     "pricingKey": "igf-1-lr3",
     "photo": "pp-igf",
     "photoAlt": "Smiling man in his forties cooking at home with his partner",
-    "cardBlurb": "A longer-acting form of insulin-like growth factor 1, available as a compounded injection when prescribed by a licensed provider."
+    "cardBlurb": "A longer-acting form of insulin-like growth factor 1, available as a compounded injection when prescribed by a licensed provider.",
+    "administration": [
+      "Compounded IGF-LR3 is given as an injection under the skin (subcutaneous), generally once weekly, as directed by your provider.",
+      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
+      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+    ]
   },
   {
     "status": "live",
@@ -2566,7 +2570,12 @@
     "pricingKey": "ll-37",
     "photo": "pp-ll37",
     "photoAlt": "Smiling woman in her sixties tending potted plants on her patio",
-    "cardBlurb": "A 37-amino-acid peptide made by the immune system, available as a compounded injection when prescribed by a licensed provider."
+    "cardBlurb": "A 37-amino-acid peptide made by the immune system, available as a compounded injection when prescribed by a licensed provider.",
+    "administration": [
+      "Compounded LL-37 is given as an injection under the skin (subcutaneous), generally once weekly, as directed by your provider.",
+      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
+      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+    ]
   },
   {
     "status": "live",
@@ -2782,7 +2791,12 @@
     "pricingKey": "pinealon-pe-22-28-selank",
     "photo": "pp-pinealon",
     "photoAlt": "Smiling woman in her forties working at a desk by a sunny window",
-    "cardBlurb": "Three peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
+    "cardBlurb": "Three peptides combined in one compounded injection, prescribed by a licensed provider when appropriate.",
+    "administration": [
+      "Compounded Pinealon / PE-22-28 / Selank is given as an injection under the skin (subcutaneous), generally once weekly, as directed by your provider.",
+      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
+      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+    ]
   },
   {
     "status": "live",
@@ -2998,7 +3012,12 @@
     "pricingKey": "thymosin-alpha-1",
     "photo": "pp-thymosin",
     "photoAlt": "Smiling grandparents playing with their grandchild in the yard",
-    "cardBlurb": "A 28-amino-acid peptide first isolated from the thymus gland, available as a compounded injection when prescribed by a licensed provider."
+    "cardBlurb": "A 28-amino-acid peptide first isolated from the thymus gland, available as a compounded injection when prescribed by a licensed provider.",
+    "administration": [
+      "Compounded Thymosin Alpha-1 is given as an injection under the skin (subcutaneous), generally once weekly, as directed by your provider.",
+      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
+      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+    ]
   },
   {
     "status": "live",

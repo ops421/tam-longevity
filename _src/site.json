@@ -1,7 +1,7 @@
 {
   "siteName": "TAM Longevity",
   "baseUrl": "https://tamlongevity.com",
-  "noindex": true,
+  "noindex": false,
   "assessmentUrl": "get-started/",
   "assessmentLabel": "Start Online Assessment",
   "pricingNote": "Illustrative pricing • subject to confirmation",
@@ -49,5 +49,15 @@
   "legitScript": {
     "domain": "tamlongevity.com",
     "sealId": "52850963"
-  }
+  },
+  "siteSearch": true,
+  "startByCategory": true,
+  "searchExample": "NAD+, sermorelin or semaglutide",
+  "longerPlan": {
+    "months": 3,
+    "discount": 0.15
+  },
+  "longerPlanNote": "Longer plans are billed once for the full plan period.",
+  "portalUrl": "https://app.tamlongevity.com/login",
+  "portalLabel": "Patient Login"
 }
