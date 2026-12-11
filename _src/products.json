@@ -112,6 +112,7 @@
       ]
     ],
     "administration": [
+      "The pharmacy fulfilling your order dispenses compounded semaglutide combined with vitamin B12 (cyanocobalamin), in 1 mL vials containing 1 mg, 2 mg, 4 mg, 6 mg or 10 mg of semaglutide with 0.5 mg of vitamin B12.",
       "Compounded semaglutide injection may be prescribed for subcutaneous administration, generally once weekly.",
       "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
       "Compounded products may have different concentrations. Always follow the exact instructions on your prescription label. Do not substitute syringe units for milligrams without confirming the conversion with your pharmacist."
@@ -242,6 +243,7 @@
       ]
     ],
     "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as 4 mg, 6 mg, 12 mg or 24 mg rapid dissolving tablets.",
       "Compounded semaglutide oral rapid dissolving tablets are placed in the mouth and allowed to dissolve, according to the instructions on your prescription label. They are commonly prescribed for daily use.",
       "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, timing, and whether to take the tablet with or without food.",
       "Do not chew or swallow the tablet whole unless your instructions say to. Do not take more than one tablet at a time or change your schedule without talking to your provider."
@@ -359,6 +361,7 @@
       ]
     ],
     "administration": [
+      "The pharmacy fulfilling your order dispenses compounded tirzepatide combined with vitamin B12 (cyanocobalamin), in 2 mL vials containing 10 mg, 20 mg, 30 mg, 40 mg, 50 mg or 60 mg of tirzepatide with 1 mg of vitamin B12.",
       "Compounded tirzepatide injection may be prescribed for subcutaneous administration, generally once weekly.",
       "Your provider and dispensing pharmacy will provide instructions specific to your prescription.",
       "Because compounded products may differ in concentration, carefully verify the prescribed dose and injection volume before administration. Contact your pharmacist if you have questions about syringe markings or dosage instructions."
@@ -370,7 +373,21 @@
     "assessmentUrl": "https://app.tamlongevity.com/f/glp-1-intake-form",
     "chooserLabel": "Start Tirzepatide Online Assessment",
     "chooserUrl": "https://app.tamlongevity.com/f/tesamorelin-intake-form",
-    "pricingKey": "tirzepatide-injection"
+    "pricing": [
+      {
+        "months": 1,
+        "perMonth": 179
+      },
+      {
+        "months": 3,
+        "perMonth": 160
+      },
+      {
+        "months": 6,
+        "perMonth": 135
+      }
+    ],
+    "priceNote": "Prices shown are for the 10 mg vial. Higher strengths cost more, and your price is shown before checkout."
   },
   {
     "slug": "tirzepatide-oral",
@@ -488,6 +505,7 @@
       ]
     ],
     "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as 4 mg, 6 mg, 10 mg or 20 mg rapid dissolving tablets.",
       "Compounded tirzepatide oral rapid dissolving tablets are placed in the mouth and allowed to dissolve, according to the instructions on your prescription label. They are commonly prescribed for daily use.",
       "Your provider and dispensing pharmacy will provide instructions specific to your prescription, including dose, timing, and whether to take the tablet with or without food.",
       "Do not chew or swallow the tablet whole unless your instructions say to. Contact your pharmacist if you have questions about your dosage instructions."
@@ -606,9 +624,9 @@
       }
     ],
     "administration": [
-      "Compounded Sildenafil is a tablet taken by mouth, usually before sexual activity, and no more than once a day, as directed by your provider.",
-      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose and timing.",
-      "Always follow the exact instructions on your prescription label."
+      "The pharmacy fulfilling your order dispenses this medication as 20 mg, 25 mg, 50 mg or 100 mg tablets, in packs of 6, 12 or 18 tablets (100 mg in packs of 6 or 12).",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -721,6 +739,11 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as 5 mg or 10 mg tablets, in packs of 6, 12 or 18 tablets.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -899,6 +922,1072 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "overview": true
+  },
+  {
+    "slug": "sildenafil-pycnogenol",
+    "parent": "sexual-health-formulas",
+    "pricingKey": "sildenafil-pycnogenol",
+    "name": "Sildenafil / Pycnogenol",
+    "fullName": "Compounded Sildenafil / Pycnogenol",
+    "category": "Prescription Erectile Dysfunction Care",
+    "group": "sexual-health",
+    "form": "tablet",
+    "photo": "sh-formulas",
+    "photoAlt": "Smiling couple in their fifties walking together outdoors",
+    "vialLabel": [
+      "Sildenafil\n/ Pycnogenol",
+      "Tablets"
+    ],
+    "heroIntro": "Explore compounded sildenafil / Pycnogenol tablets as a potential treatment option for erectile dysfunction, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded tablet that combines sildenafil, a PDE5 inhibitor, with Pycnogenol, a French maritime pine bark extract.",
+    "what": [
+      "Compounded Sildenafil / Pycnogenol combines two ingredients in a single tablet. Sildenafil belongs to a class of medications called phosphodiesterase type 5 (PDE5) inhibitors, which act on blood vessels and are used in the treatment of erectile dysfunction (ED). Pycnogenol is a French maritime pine bark extract. It is not a PDE5 inhibitor.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Sildenafil / Pycnogenol is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you, and which strength and quantity to prescribe."
+    ],
+    "isi": {
+      "subject": "compounded sildenafil / Pycnogenol tablets",
+      "traySummary": "Do not use with nitrates.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol."
+      ],
+      "common": "headache, flushing, upset stomach, nausea, stuffy or runny nose, back pain, muscle aches, dizziness, and abnormal vision.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications and supplements you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded sildenafil / Pycnogenol FDA-approved?",
+        "a": "No. Compounded Sildenafil / Pycnogenol is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is Pycnogenol?",
+        "a": "Pycnogenol is a French maritime pine bark extract. It is not a PDE5 inhibitor. In this formula it is combined with a PDE5 inhibitor in a single compounded tablet."
+      },
+      {
+        "q": "Can I take this formula with my other medications?",
+        "a": "Some medications are not safe with this formula, including nitrates for chest pain and riociguat. Others, such as alpha-blockers and certain HIV, antifungal, and antibiotic medications, may require a different dose. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "plural": false,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as tablets containing 80 mg of sildenafil and 50 mg of Pycnogenol, in packs of 6 or 12 tablets.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
+  },
+  {
+    "slug": "tadalafil-pycnogenol",
+    "parent": "sexual-health-formulas",
+    "pricingKey": "tadalafil-pycnogenol",
+    "name": "Tadalafil / Pycnogenol",
+    "fullName": "Compounded Tadalafil / Pycnogenol",
+    "category": "Prescription Erectile Dysfunction Care",
+    "group": "sexual-health",
+    "form": "tablet",
+    "photo": "sh-formulas",
+    "photoAlt": "Smiling couple in their fifties walking together outdoors",
+    "vialLabel": [
+      "Tadalafil\n/ Pycnogenol",
+      "Tablets"
+    ],
+    "heroIntro": "Explore compounded tadalafil / Pycnogenol tablets as a potential treatment option for erectile dysfunction, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded tablet that combines tadalafil, a longer-acting PDE5 inhibitor, with Pycnogenol.",
+    "what": [
+      "Compounded Tadalafil / Pycnogenol combines two ingredients in a single tablet. Tadalafil belongs to a class of medications called phosphodiesterase type 5 (PDE5) inhibitors, which act on blood vessels and are used in the treatment of erectile dysfunction (ED). Tadalafil stays in the body longer than some other PDE5 inhibitors. Pycnogenol is a French maritime pine bark extract. It is not a PDE5 inhibitor.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Tadalafil / Pycnogenol is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you, and which strength and quantity to prescribe."
+    ],
+    "isi": {
+      "subject": "compounded tadalafil / Pycnogenol tablets",
+      "traySummary": "Do not use with nitrates.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol."
+      ],
+      "common": "headache, flushing, upset stomach, nausea, stuffy or runny nose, back pain, muscle aches, dizziness, and abnormal vision.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications and supplements you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded tadalafil / Pycnogenol FDA-approved?",
+        "a": "No. Compounded Tadalafil / Pycnogenol is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is Pycnogenol?",
+        "a": "Pycnogenol is a French maritime pine bark extract. It is not a PDE5 inhibitor. In this formula it is combined with a PDE5 inhibitor in a single compounded tablet."
+      },
+      {
+        "q": "Can I take this formula with my other medications?",
+        "a": "Some medications are not safe with this formula, including nitrates for chest pain and riociguat. Others, such as alpha-blockers and certain HIV, antifungal, and antibiotic medications, may require a different dose. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "plural": false,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as tablets containing 20 mg of tadalafil and 25 mg of Pycnogenol, in packs of 6, 12 or 18 tablets.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
+  },
+  {
+    "slug": "tadalafil-sildenafil",
+    "parent": "sexual-health-formulas",
+    "pricingKey": "tadalafil-sildenafil",
+    "name": "Tadalafil / Sildenafil",
+    "fullName": "Compounded Tadalafil / Sildenafil",
+    "category": "Prescription Erectile Dysfunction Care",
+    "group": "sexual-health",
+    "form": "tablet",
+    "photo": "sh-formulas",
+    "photoAlt": "Smiling couple in their fifties walking together outdoors",
+    "vialLabel": [
+      "Tadalafil\n/ Sildenafil",
+      "Tablets"
+    ],
+    "heroIntro": "Explore compounded tadalafil / sildenafil tablets as a potential treatment option for erectile dysfunction, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded tablet that combines two PDE5 inhibitors, tadalafil and sildenafil.",
+    "what": [
+      "Compounded Tadalafil / Sildenafil combines two PDE5 inhibitors in a single tablet. Tadalafil and sildenafil each belong to a class of medications called phosphodiesterase type 5 (PDE5) inhibitors, which act on blood vessels and are used in the treatment of erectile dysfunction (ED). Tadalafil stays in the body longer than some other PDE5 inhibitors.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Tadalafil / Sildenafil is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you, and which strength and quantity to prescribe."
+    ],
+    "isi": {
+      "subject": "compounded tadalafil / sildenafil tablets",
+      "traySummary": "Do not use with nitrates.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol."
+      ],
+      "common": "headache, flushing, upset stomach, nausea, stuffy or runny nose, back pain, muscle aches, dizziness, and abnormal vision.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications and supplements you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded tadalafil / sildenafil FDA-approved?",
+        "a": "No. Compounded Tadalafil / Sildenafil is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Can I take this formula with my other medications?",
+        "a": "Some medications are not safe with this formula, including nitrates for chest pain and riociguat. Others, such as alpha-blockers and certain HIV, antifungal, and antibiotic medications, may require a different dose. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "plural": false,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as tablets containing 20 mg of tadalafil and 70 mg of sildenafil, in packs of 6, 12 or 18 tablets.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
+  },
+  {
+    "slug": "sildenafil-bremelanotide-pycnogenol",
+    "parent": "sexual-health-formulas",
+    "pricingKey": "sildenafil-bremelanotide-pycnogenol",
+    "name": "Sildenafil / Bremelanotide / Pycnogenol",
+    "fullName": "Compounded Sildenafil / Bremelanotide / Pycnogenol",
+    "category": "Prescription Erectile Dysfunction Care",
+    "group": "sexual-health",
+    "form": "tablet",
+    "photo": "sh-formulas",
+    "photoAlt": "Smiling couple in their fifties walking together outdoors",
+    "vialLabel": [
+      "Sildenafil / PT-141\n/ Pycnogenol",
+      "Tablets"
+    ],
+    "heroIntro": "Explore compounded sildenafil / bremelanotide / Pycnogenol tablets as a potential treatment option for sexual health concerns, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded tablet that combines sildenafil with bremelanotide, a melanocortin receptor agonist, and Pycnogenol.",
+    "what": [
+      "Compounded Sildenafil / Bremelanotide / Pycnogenol combines three ingredients in a single tablet. Sildenafil belongs to a class of medications called phosphodiesterase type 5 (PDE5) inhibitors, which act on blood vessels and are used in the treatment of erectile dysfunction (ED). Bremelanotide, also known as PT-141, is a melanocortin receptor agonist. It acts on receptors in the brain rather than on blood vessels. Pycnogenol is a French maritime pine bark extract. It is not a PDE5 inhibitor.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Sildenafil / Bremelanotide / Pycnogenol is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you, and which strength and quantity to prescribe."
+    ],
+    "isi": {
+      "subject": "compounded sildenafil / bremelanotide / Pycnogenol tablets",
+      "traySummary": "Do not use with nitrates.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You have uncontrolled high blood pressure or known heart disease.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol.",
+        "A temporary rise in blood pressure and drop in heart rate after a dose, which can occur with bremelanotide. These usually return to normal within 12 hours.",
+        "Nausea, which can be severe, especially with the first doses of bremelanotide.",
+        "Darkening of the skin on the face, gums, or breasts, which may not go away, with repeated use of bremelanotide.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash."
+      ],
+      "common": "headache, flushing, upset stomach, nausea, stuffy or runny nose, back pain, muscle aches, dizziness, and abnormal vision. Bremelanotide may also cause vomiting.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. Stop use and contact your provider if you become pregnant.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications and supplements you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments. Bremelanotide can slow the absorption of some medications taken by mouth, including naltrexone.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded sildenafil / bremelanotide / Pycnogenol FDA-approved?",
+        "a": "No. Compounded Sildenafil / Bremelanotide / Pycnogenol is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "How is bremelanotide different from sildenafil or tadalafil?",
+        "a": "Sildenafil and tadalafil are PDE5 inhibitors that act on blood vessels. Bremelanotide works differently, acting on receptors in the brain involved in sexual desire. Your provider will determine whether a formula that contains it is appropriate for you."
+      },
+      {
+        "q": "Can I take this formula with my other medications?",
+        "a": "Some medications are not safe with this formula, including nitrates for chest pain and riociguat. Others, such as alpha-blockers and certain HIV, antifungal, and antibiotic medications, may require a different dose. Bremelanotide can slow the absorption of some medications taken by mouth, including naltrexone. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "plural": false,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as tablets containing 80 mg of sildenafil, 10 mg of bremelanotide and 50 mg of Pycnogenol, in packs of 12 or 18 tablets.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
+  },
+  {
+    "slug": "tadalafil-bremelanotide-pycnogenol",
+    "parent": "sexual-health-formulas",
+    "pricingKey": "tadalafil-bremelanotide-pycnogenol",
+    "name": "Tadalafil / Bremelanotide / Pycnogenol",
+    "fullName": "Compounded Tadalafil / Bremelanotide / Pycnogenol",
+    "category": "Prescription Erectile Dysfunction Care",
+    "group": "sexual-health",
+    "form": "tablet",
+    "photo": "sh-formulas",
+    "photoAlt": "Smiling couple in their fifties walking together outdoors",
+    "vialLabel": [
+      "Tadalafil / PT-141\n/ Pycnogenol",
+      "Tablets"
+    ],
+    "heroIntro": "Explore compounded tadalafil / bremelanotide / Pycnogenol tablets as a potential treatment option for sexual health concerns, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded tablet that combines tadalafil with bremelanotide, a melanocortin receptor agonist, and Pycnogenol.",
+    "what": [
+      "Compounded Tadalafil / Bremelanotide / Pycnogenol combines three ingredients in a single tablet. Tadalafil belongs to a class of medications called phosphodiesterase type 5 (PDE5) inhibitors, which act on blood vessels and are used in the treatment of erectile dysfunction (ED). Tadalafil stays in the body longer than some other PDE5 inhibitors. Bremelanotide, also known as PT-141, is a melanocortin receptor agonist. It acts on receptors in the brain rather than on blood vessels. Pycnogenol is a French maritime pine bark extract. It is not a PDE5 inhibitor.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Tadalafil / Bremelanotide / Pycnogenol is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you, and which strength and quantity to prescribe."
+    ],
+    "isi": {
+      "subject": "compounded tadalafil / bremelanotide / Pycnogenol tablets",
+      "traySummary": "Do not use with nitrates.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You have uncontrolled high blood pressure or known heart disease.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol.",
+        "A temporary rise in blood pressure and drop in heart rate after a dose, which can occur with bremelanotide. These usually return to normal within 12 hours.",
+        "Nausea, which can be severe, especially with the first doses of bremelanotide.",
+        "Darkening of the skin on the face, gums, or breasts, which may not go away, with repeated use of bremelanotide.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash."
+      ],
+      "common": "headache, flushing, upset stomach, nausea, stuffy or runny nose, back pain, muscle aches, dizziness, and abnormal vision. Bremelanotide may also cause vomiting.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding. Stop use and contact your provider if you become pregnant.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications and supplements you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments. Bremelanotide can slow the absorption of some medications taken by mouth, including naltrexone.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded tadalafil / bremelanotide / Pycnogenol FDA-approved?",
+        "a": "No. Compounded Tadalafil / Bremelanotide / Pycnogenol is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "How is bremelanotide different from sildenafil or tadalafil?",
+        "a": "Sildenafil and tadalafil are PDE5 inhibitors that act on blood vessels. Bremelanotide works differently, acting on receptors in the brain involved in sexual desire. Your provider will determine whether a formula that contains it is appropriate for you."
+      },
+      {
+        "q": "Can I take this formula with my other medications?",
+        "a": "Some medications are not safe with this formula, including nitrates for chest pain and riociguat. Others, such as alpha-blockers and certain HIV, antifungal, and antibiotic medications, may require a different dose. Bremelanotide can slow the absorption of some medications taken by mouth, including naltrexone. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "plural": false,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as tablets containing 20 mg of tadalafil, 5 mg of bremelanotide and 25 mg of Pycnogenol, in packs of 6, 12 or 18 tablets.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
+  },
+  {
+    "slug": "sildenafil-tadalafil-apomorphine",
+    "parent": "sexual-health-formulas",
+    "pricingKey": "sildenafil-tadalafil-apomorphine-rdt",
+    "name": "Sildenafil / Tadalafil / Apomorphine Rapid Dissolving Tablets",
+    "fullName": "Compounded Sildenafil / Tadalafil / Apomorphine Rapid Dissolving Tablets",
+    "category": "Prescription Erectile Dysfunction Care",
+    "group": "sexual-health",
+    "form": "rdt",
+    "photo": "sh-formulas",
+    "photoAlt": "Smiling couple in their fifties walking together outdoors",
+    "vialLabel": [
+      "Sildenafil / Tadalafil\n/ Apomorphine",
+      "Rapid Dissolving Tablets"
+    ],
+    "heroIntro": "Explore compounded sildenafil / tadalafil / apomorphine rapid dissolving tablets as a potential treatment option for erectile dysfunction, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded rapid dissolving tablet that combines two PDE5 inhibitors with apomorphine, a dopamine receptor agonist.",
+    "what": [
+      "Compounded Sildenafil / Tadalafil / Apomorphine Rapid Dissolving Tablets combine three ingredients in a tablet designed to dissolve in the mouth. Sildenafil and tadalafil each belong to a class of medications called phosphodiesterase type 5 (PDE5) inhibitors, which act on blood vessels and are used in the treatment of erectile dysfunction (ED). Apomorphine is a dopamine receptor agonist, a medication that acts on dopamine receptors in the brain.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Sildenafil / Tadalafil / Apomorphine Rapid Dissolving Tablets are not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you, and which strength and quantity to prescribe."
+    ],
+    "isi": {
+      "subject": "compounded sildenafil / tadalafil / apomorphine rapid dissolving tablets",
+      "traySummary": "Do not use with nitrates or ondansetron.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You take ondansetron or a similar anti-nausea medication (a 5-HT3 antagonist). Taking these together with apomorphine can cause a severe drop in blood pressure and fainting.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol.",
+        "Fainting, dizziness when standing, drowsiness, or falling asleep suddenly, which can occur with apomorphine. Do not drive or operate machinery until you know how the medication affects you."
+      ],
+      "common": "headache, flushing, upset stomach, nausea, stuffy or runny nose, back pain, muscle aches, dizziness, and abnormal vision. Apomorphine may also cause yawning and drowsiness.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications and supplements you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments. Tell your provider if you take any anti-nausea medication.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Are compounded sildenafil / tadalafil / apomorphine rapid dissolving tablets FDA-approved?",
+        "a": "No. Compounded Sildenafil / Tadalafil / Apomorphine Rapid Dissolving Tablets are not FDA-approved and have not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is a rapid dissolving tablet?",
+        "a": "A rapid dissolving tablet is designed to dissolve in the mouth instead of being swallowed whole. Follow the instructions on your prescription label."
+      },
+      {
+        "q": "Can I take this formula with my other medications?",
+        "a": "Some medications are not safe with this formula, including nitrates for chest pain, riociguat, and ondansetron and similar anti-nausea medications. Others, such as alpha-blockers and certain HIV, antifungal, and antibiotic medications, may require a different dose. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "formName": "",
+    "plural": true,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as rapid dissolving tablets in three strengths (sildenafil 40 mg, tadalafil 14 mg and apomorphine 2 mg; sildenafil 65 mg, tadalafil 14 mg and apomorphine 2 mg; or sildenafil 80 mg, tadalafil 16 mg and apomorphine 3 mg), in packs of 6, 10 or 20 tablets.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
+  },
+  {
+    "slug": "tadalafil-sildenafil-apomorphine",
+    "parent": "sexual-health-formulas",
+    "pricingKey": "tadalafil-sildenafil-apomorphine-rdt",
+    "name": "Tadalafil / Sildenafil / Apomorphine Rapid Dissolving Tablets",
+    "fullName": "Compounded Tadalafil / Sildenafil / Apomorphine Rapid Dissolving Tablets",
+    "category": "Prescription Erectile Dysfunction Care",
+    "group": "sexual-health",
+    "form": "rdt",
+    "photo": "sh-formulas",
+    "photoAlt": "Smiling couple in their fifties walking together outdoors",
+    "vialLabel": [
+      "Tadalafil / Sildenafil\n/ Apomorphine",
+      "Rapid Dissolving Tablets"
+    ],
+    "heroIntro": "Explore compounded tadalafil / sildenafil / apomorphine rapid dissolving tablets as a potential treatment option for erectile dysfunction, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded rapid dissolving tablet that combines tadalafil and sildenafil, two PDE5 inhibitors, with apomorphine.",
+    "what": [
+      "Compounded Tadalafil / Sildenafil / Apomorphine Rapid Dissolving Tablets combine three ingredients in a tablet designed to dissolve in the mouth. Tadalafil and sildenafil each belong to a class of medications called phosphodiesterase type 5 (PDE5) inhibitors, which act on blood vessels and are used in the treatment of erectile dysfunction (ED). Apomorphine is a dopamine receptor agonist, a medication that acts on dopamine receptors in the brain.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Tadalafil / Sildenafil / Apomorphine Rapid Dissolving Tablets are not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you, and which strength and quantity to prescribe."
+    ],
+    "isi": {
+      "subject": "compounded tadalafil / sildenafil / apomorphine rapid dissolving tablets",
+      "traySummary": "Do not use with nitrates or ondansetron.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You take ondansetron or a similar anti-nausea medication (a 5-HT3 antagonist). Taking these together with apomorphine can cause a severe drop in blood pressure and fainting.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol.",
+        "Fainting, dizziness when standing, drowsiness, or falling asleep suddenly, which can occur with apomorphine. Do not drive or operate machinery until you know how the medication affects you."
+      ],
+      "common": "headache, flushing, upset stomach, nausea, stuffy or runny nose, back pain, muscle aches, dizziness, and abnormal vision. Apomorphine may also cause yawning and drowsiness.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications and supplements you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments. Tell your provider if you take any anti-nausea medication.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Are compounded tadalafil / sildenafil / apomorphine rapid dissolving tablets FDA-approved?",
+        "a": "No. Compounded Tadalafil / Sildenafil / Apomorphine Rapid Dissolving Tablets are not FDA-approved and have not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is a rapid dissolving tablet?",
+        "a": "A rapid dissolving tablet is designed to dissolve in the mouth instead of being swallowed whole. Follow the instructions on your prescription label."
+      },
+      {
+        "q": "Can I take this formula with my other medications?",
+        "a": "Some medications are not safe with this formula, including nitrates for chest pain, riociguat, and ondansetron and similar anti-nausea medications. Others, such as alpha-blockers and certain HIV, antifungal, and antibiotic medications, may require a different dose. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "formName": "",
+    "plural": true,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as rapid dissolving tablets containing 20 mg of tadalafil, 70 mg of sildenafil and 4 mg of apomorphine, in packs of 6, 12 or 18 tablets.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
+  },
+  {
+    "slug": "sildenafil-tadalafil-vardenafil-apomorphine",
+    "parent": "sexual-health-formulas",
+    "pricingKey": "sildenafil-tadalafil-vardenafil-apomorphine-rdt",
+    "name": "Sildenafil / Tadalafil / Vardenafil / Apomorphine Rapid Dissolving Tablets",
+    "fullName": "Compounded Sildenafil / Tadalafil / Vardenafil / Apomorphine Rapid Dissolving Tablets",
+    "category": "Prescription Erectile Dysfunction Care",
+    "group": "sexual-health",
+    "form": "rdt",
+    "photo": "sh-formulas",
+    "photoAlt": "Smiling couple in their fifties walking together outdoors",
+    "vialLabel": [
+      "Sildenafil / Tadalafil\n/ Vardenafil / Apomorphine",
+      "Rapid Dissolving Tablets"
+    ],
+    "heroIntro": "Explore compounded sildenafil / tadalafil / vardenafil / apomorphine rapid dissolving tablets as a potential treatment option for erectile dysfunction, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded rapid dissolving tablet that combines three PDE5 inhibitors with apomorphine.",
+    "what": [
+      "Compounded Sildenafil / Tadalafil / Vardenafil / Apomorphine Rapid Dissolving Tablets combine four ingredients in a tablet designed to dissolve in the mouth. Sildenafil, tadalafil, and vardenafil each belong to a class of medications called phosphodiesterase type 5 (PDE5) inhibitors, which act on blood vessels and are used in the treatment of erectile dysfunction (ED). Apomorphine is a dopamine receptor agonist, a medication that acts on dopamine receptors in the brain.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Sildenafil / Tadalafil / Vardenafil / Apomorphine Rapid Dissolving Tablets are not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you, and which strength and quantity to prescribe."
+    ],
+    "isi": {
+      "subject": "compounded sildenafil / tadalafil / vardenafil / apomorphine rapid dissolving tablets",
+      "traySummary": "Do not use with nitrates or ondansetron.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You take ondansetron or a similar anti-nausea medication (a 5-HT3 antagonist). Taking these together with apomorphine can cause a severe drop in blood pressure and fainting.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol.",
+        "Fainting, dizziness when standing, drowsiness, or falling asleep suddenly, which can occur with apomorphine. Do not drive or operate machinery until you know how the medication affects you."
+      ],
+      "common": "headache, flushing, upset stomach, nausea, stuffy or runny nose, back pain, muscle aches, dizziness, and abnormal vision. Apomorphine may also cause yawning and drowsiness.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, heart rhythm problems such as long QT syndrome, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications and supplements you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments. Also tell your provider if you take medications for heart rhythm problems. Tell your provider if you take any anti-nausea medication.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Are compounded sildenafil / tadalafil / vardenafil / apomorphine rapid dissolving tablets FDA-approved?",
+        "a": "No. Compounded Sildenafil / Tadalafil / Vardenafil / Apomorphine Rapid Dissolving Tablets are not FDA-approved and have not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "What is a rapid dissolving tablet?",
+        "a": "A rapid dissolving tablet is designed to dissolve in the mouth instead of being swallowed whole. Follow the instructions on your prescription label."
+      },
+      {
+        "q": "Can I take this formula with my other medications?",
+        "a": "Some medications are not safe with this formula, including nitrates for chest pain, riociguat, and ondansetron and similar anti-nausea medications. Others, such as alpha-blockers and certain HIV, antifungal, and antibiotic medications, may require a different dose. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "formName": "",
+    "plural": true,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as rapid dissolving tablets containing 40 mg of sildenafil, 4 mg of tadalafil, 7.5 mg of vardenafil and 2 mg of apomorphine, in packs of 6, 12 or 18 tablets.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
+  },
+  {
+    "slug": "tadalafil-vardenafil-d3-k2-chewable",
+    "parent": "sexual-health-formulas",
+    "pricingKey": "tadalafil-vardenafil-d3-k2-chewable",
+    "name": "Tadalafil / Vardenafil / Vitamin D3 / Vitamin K2 Chewable Tablet",
+    "fullName": "Compounded Tadalafil / Vardenafil / Vitamin D3 / Vitamin K2 Chewable Tablet",
+    "category": "Prescription Erectile Dysfunction Care",
+    "group": "sexual-health",
+    "form": "tablet",
+    "photo": "sh-formulas",
+    "photoAlt": "Smiling couple in their fifties walking together outdoors",
+    "vialLabel": [
+      "Tadalafil / Vardenafil\n/ D3 / K2",
+      "Chewable Tablets"
+    ],
+    "heroIntro": "Explore compounded tadalafil / vardenafil / vitamin D3 / vitamin K2 chewable tablets as a potential treatment option for erectile dysfunction, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded lower-strength chewable tablet that combines two PDE5 inhibitors, tadalafil and vardenafil, with vitamins D3 and K2.",
+    "what": [
+      "Compounded Tadalafil / Vardenafil / Vitamin D3 / Vitamin K2 Chewable Tablet combines four ingredients in a lower-strength tablet designed to be chewed. Tadalafil and vardenafil each belong to a class of medications called phosphodiesterase type 5 (PDE5) inhibitors, which act on blood vessels and are used in the treatment of erectile dysfunction (ED). Vitamin D3 (cholecalciferol) and vitamin K2 are vitamins.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Tadalafil / Vardenafil / Vitamin D3 / Vitamin K2 Chewable Tablet is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you, and which strength and quantity to prescribe."
+    ],
+    "isi": {
+      "subject": "compounded tadalafil / vardenafil / vitamin D3 / vitamin K2 chewable tablet",
+      "traySummary": "Do not use with nitrates.",
+      "doNotUse": [
+        "You take any nitrate medication for chest pain, such as nitroglycerin, or use recreational drugs called \"poppers\" (amyl or butyl nitrite). Taking these together can cause a sudden, unsafe drop in blood pressure.",
+        "You take a guanylate cyclase stimulator, such as riociguat.",
+        "Your healthcare provider has told you that your heart is not healthy enough for sexual activity.",
+        "You take warfarin or another blood thinner affected by vitamin K, unless your provider approves it. This formula contains vitamin K2.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "An erection that lasts more than 4 hours (priapism). Get emergency medical help right away to help prevent lasting damage.",
+        "Sudden decrease or loss of vision in one or both eyes. Stop use and contact your provider right away.",
+        "Sudden decrease or loss of hearing, sometimes with ringing in the ears or dizziness. Stop use and contact your provider right away.",
+        "Chest pain, dizziness, or nausea during sexual activity. Stop and get medical help.",
+        "Low blood pressure, especially when taken with alpha-blockers, other blood pressure medications, or large amounts of alcohol."
+      ],
+      "common": "headache, flushing, upset stomach, nausea, stuffy or runny nose, back pain, muscle aches, dizziness, and abnormal vision.",
+      "pregnancy": "Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions, including heart problems, a history of heart attack or stroke, heart rhythm problems such as long QT syndrome, low or high blood pressure, liver or kidney problems, eye conditions such as retinitis pigmentosa, bleeding problems or stomach ulcers, blood cell conditions such as sickle cell anemia, multiple myeloma, or leukemia, or a deformed penis shape. Tell your provider about all medications and supplements you take, especially HIV medications, certain antifungal or antibiotic medications, alpha-blockers, and other erectile dysfunction treatments. Also tell your provider if you take medications for heart rhythm problems. Tell your provider if you take any blood thinner or vitamin supplement.",
+      "closing": "Do not use with other erectile dysfunction treatments unless your provider tells you to."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded tadalafil / vardenafil / vitamin D3 / vitamin K2 chewable tablet FDA-approved?",
+        "a": "No. Compounded Tadalafil / Vardenafil / Vitamin D3 / Vitamin K2 Chewable Tablet is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Yes. A licensed healthcare provider must determine whether treatment is medically appropriate."
+      },
+      {
+        "q": "Can I take this formula with my other medications?",
+        "a": "Some medications are not safe with this formula, including nitrates for chest pain and riociguat. Others, such as alpha-blockers and certain HIV, antifungal, and antibiotic medications, may require a different dose. Because this formula contains vitamin K2, tell your provider if you take warfarin or another blood thinner. List every medication and supplement you take in your health assessment."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including any prescribed strength and quantity, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and sexual health concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "formName": "",
+    "plural": false,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as chewable tablets containing 5 mg of tadalafil, 5 mg of vardenafil, 200 IU of vitamin D3 and 1 mg of vitamin K2, in packs of 30 tablets.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -1008,6 +2097,11 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 2 mg of PT-141 (bremelanotide) per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -1152,7 +2246,468 @@
         "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
       ]
     ],
-    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider."
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "overview": true
+  },
+  {
+    "slug": "finasteride-minoxidil-biotin-d3-k2",
+    "parent": "hair-loss",
+    "pricingKey": "finasteride-minoxidil-biotin-d3-k2",
+    "name": "Finasteride / Minoxidil / Biotin / Vitamin D3 / Vitamin K2",
+    "fullName": "Compounded Finasteride / Minoxidil / Biotin / Vitamin D3 / Vitamin K2",
+    "category": "Prescription Hair Loss Care",
+    "group": "hair-loss",
+    "form": "rdt",
+    "photo": "hl-formulas",
+    "photoAlt": "Smiling middle-aged man relaxing outdoors",
+    "vialLabel": [
+      "Finasteride\n/ Minoxidil +",
+      "Rapid Dissolving Tablets"
+    ],
+    "heroIntro": "Explore compounded finasteride / minoxidil / biotin / vitamin D3 / vitamin K2 rapid dissolving tablets as a potential treatment option for hair loss, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded rapid dissolving tablet that combines finasteride, which blocks the hormone DHT, with oral minoxidil, biotin, and vitamins D3 and K2.",
+    "what": [
+      "Compounded Finasteride / Minoxidil / Biotin / Vitamin D3 / Vitamin K2 combines five ingredients in a single rapid dissolving tablet. Finasteride is a 5-alpha reductase inhibitor, which blocks the conversion of testosterone to dihydrotestosterone (DHT), a hormone involved in hair loss. Minoxidil is a medication that widens blood vessels (a vasodilator). In this formula it is taken by mouth at a low dose. Biotin is a B vitamin. Vitamin D3 (cholecalciferol) and vitamin K2 are vitamins.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Finasteride / Minoxidil / Biotin / Vitamin D3 / Vitamin K2 is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "compounded finasteride / minoxidil / biotin / vitamin D3 / vitamin K2 rapid dissolving tablets",
+      "traySummary": "Must not be used by anyone who is pregnant or may become pregnant.",
+      "doNotUse": [
+        "You are pregnant or may become pregnant. Finasteride can cause birth defects in a male baby. Anyone who is or may become pregnant should not handle broken or crushed tablets.",
+        "You have pheochromocytoma, a rare tumor of the adrenal gland. This formula contains minoxidil.",
+        "You take warfarin or another blood thinner affected by vitamin K, unless your provider approves it. This formula contains vitamin K2.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Low blood pressure, dizziness, lightheadedness, or fainting.",
+        "Fast or irregular heartbeat, chest pain, shortness of breath, swelling of the ankles, feet, or face, or sudden weight gain from fluid. Contact your provider right away.",
+        "Decreased sex drive, erection problems, or changes in ejaculation, which can occur with finasteride. In some people these effects have continued after stopping.",
+        "Depression, mood changes, or thoughts of self-harm. Contact your provider right away.",
+        "Breast tenderness, enlargement, lumps, or nipple discharge, which can occur with finasteride. Report these to your provider.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash."
+      ],
+      "common": "unwanted hair growth on the face or body, headache, and mild swelling. Finasteride may also cause sexual side effects.",
+      "pregnancy": "This formula contains finasteride and must not be used by anyone who is pregnant or may become pregnant. Minoxidil is not recommended during pregnancy or breastfeeding. Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions and medications, including heart problems, blood pressure problems or blood pressure medications, and kidney or liver disease. Biotin can cause falsely high or low results on some lab tests, including heart and thyroid tests, so tell your provider and lab that you take it before any blood test. Finasteride lowers PSA test results; tell your provider before any PSA test. Do not donate blood while taking finasteride, or for a period after you stop."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded finasteride / minoxidil / biotin / vitamin D3 / vitamin K2 FDA-approved?",
+        "a": "No. Compounded Finasteride / Minoxidil / Biotin / Vitamin D3 / Vitamin K2 is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Can women use this formula?",
+        "a": "This formula contains finasteride and must not be used by anyone who is pregnant or may become pregnant. Your provider will determine whether this formula, or a different option, is appropriate for you."
+      },
+      {
+        "q": "What is a rapid dissolving tablet?",
+        "a": "A rapid dissolving tablet is designed to dissolve in the mouth instead of being swallowed whole. Follow the instructions on your prescription label."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including which formula to prescribe, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and hair loss concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "formName": "Rapid Dissolving Tablets",
+    "plural": false,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as rapid dissolving tablets containing 1 mg of finasteride, 2.5 mg of minoxidil, 1 mg of biotin, 2,000 IU of vitamin D3 and 100 mcg of vitamin K2.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
+  },
+  {
+    "slug": "dutasteride-minoxidil-biotin-d3-k2",
+    "parent": "hair-loss",
+    "pricingKey": "dutasteride-minoxidil-biotin-d3-k2",
+    "name": "Dutasteride / Minoxidil / Biotin / Vitamin D3 / Vitamin K2",
+    "fullName": "Compounded Dutasteride / Minoxidil / Biotin / Vitamin D3 / Vitamin K2",
+    "category": "Prescription Hair Loss Care",
+    "group": "hair-loss",
+    "form": "rdt",
+    "photo": "hl-formulas",
+    "photoAlt": "Smiling middle-aged man relaxing outdoors",
+    "vialLabel": [
+      "Dutasteride\n/ Minoxidil +",
+      "Rapid Dissolving Tablets"
+    ],
+    "heroIntro": "Explore compounded dutasteride / minoxidil / biotin / vitamin D3 / vitamin K2 rapid dissolving tablets as a potential treatment option for hair loss, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded rapid dissolving tablet that combines dutasteride, which blocks the hormone DHT, with oral minoxidil, biotin, and vitamins D3 and K2.",
+    "what": [
+      "Compounded Dutasteride / Minoxidil / Biotin / Vitamin D3 / Vitamin K2 combines five ingredients in a single rapid dissolving tablet. Dutasteride is a 5-alpha reductase inhibitor, which blocks the conversion of testosterone to dihydrotestosterone (DHT), a hormone involved in hair loss. Minoxidil is a medication that widens blood vessels (a vasodilator). In this formula it is taken by mouth at a low dose. Biotin is a B vitamin. Vitamin D3 (cholecalciferol) and vitamin K2 are vitamins.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Dutasteride / Minoxidil / Biotin / Vitamin D3 / Vitamin K2 is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "compounded dutasteride / minoxidil / biotin / vitamin D3 / vitamin K2 rapid dissolving tablets",
+      "traySummary": "Must not be used by anyone who is pregnant or may become pregnant.",
+      "doNotUse": [
+        "You are pregnant or may become pregnant. Dutasteride can cause birth defects in a male baby. Anyone who is or may become pregnant should not handle broken or crushed tablets.",
+        "You have pheochromocytoma, a rare tumor of the adrenal gland. This formula contains minoxidil.",
+        "You take warfarin or another blood thinner affected by vitamin K, unless your provider approves it. This formula contains vitamin K2.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Low blood pressure, dizziness, lightheadedness, or fainting.",
+        "Fast or irregular heartbeat, chest pain, shortness of breath, swelling of the ankles, feet, or face, or sudden weight gain from fluid. Contact your provider right away.",
+        "Decreased sex drive, erection problems, or changes in ejaculation, which can occur with dutasteride. In some people these effects have continued after stopping.",
+        "Depression, mood changes, or thoughts of self-harm. Contact your provider right away.",
+        "Breast tenderness, enlargement, lumps, or nipple discharge, which can occur with dutasteride. Report these to your provider.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash."
+      ],
+      "common": "unwanted hair growth on the face or body, headache, and mild swelling. Dutasteride may also cause sexual side effects.",
+      "pregnancy": "This formula contains dutasteride and must not be used by anyone who is pregnant or may become pregnant. Minoxidil is not recommended during pregnancy or breastfeeding. Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions and medications, including heart problems, blood pressure problems or blood pressure medications, and kidney or liver disease. Biotin can cause falsely high or low results on some lab tests, including heart and thyroid tests, so tell your provider and lab that you take it before any blood test. Dutasteride lowers PSA test results; tell your provider before any PSA test. Do not donate blood while taking dutasteride, or for a period after you stop."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded dutasteride / minoxidil / biotin / vitamin D3 / vitamin K2 FDA-approved?",
+        "a": "No. Compounded Dutasteride / Minoxidil / Biotin / Vitamin D3 / Vitamin K2 is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Can women use this formula?",
+        "a": "This formula contains dutasteride and must not be used by anyone who is pregnant or may become pregnant. Your provider will determine whether this formula, or a different option, is appropriate for you."
+      },
+      {
+        "q": "What is a rapid dissolving tablet?",
+        "a": "A rapid dissolving tablet is designed to dissolve in the mouth instead of being swallowed whole. Follow the instructions on your prescription label."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including which formula to prescribe, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and hair loss concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "formName": "Rapid Dissolving Tablets",
+    "plural": false,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as rapid dissolving tablets containing 0.5 mg of dutasteride, 2.5 mg of minoxidil, 1 mg of biotin, 2,000 IU of vitamin D3 and 100 mcg of vitamin K2.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
+  },
+  {
+    "slug": "minoxidil-biotin-d3-k2",
+    "parent": "hair-loss",
+    "pricingKey": "minoxidil-biotin-d3-k2",
+    "name": "Minoxidil / Biotin / Vitamin D3 / Vitamin K2",
+    "fullName": "Compounded Minoxidil / Biotin / Vitamin D3 / Vitamin K2",
+    "category": "Prescription Hair Loss Care",
+    "group": "hair-loss",
+    "form": "rdt",
+    "photo": "hl-formulas",
+    "photoAlt": "Smiling middle-aged man relaxing outdoors",
+    "vialLabel": [
+      "Minoxidil\n/ Biotin / D3 / K2",
+      "Rapid Dissolving Tablets"
+    ],
+    "heroIntro": "Explore compounded minoxidil / biotin / vitamin D3 / vitamin K2 rapid dissolving tablets as a potential treatment option for hair loss, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded rapid dissolving tablet that combines oral minoxidil with biotin and vitamins D3 and K2, without a DHT blocker.",
+    "what": [
+      "Compounded Minoxidil / Biotin / Vitamin D3 / Vitamin K2 combines four ingredients in a single rapid dissolving tablet. Minoxidil is a medication that widens blood vessels (a vasodilator). In this formula it is taken by mouth at a low dose. Biotin is a B vitamin. Vitamin D3 (cholecalciferol) and vitamin K2 are vitamins. This formula does not contain a DHT blocker such as finasteride or dutasteride.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Minoxidil / Biotin / Vitamin D3 / Vitamin K2 is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "compounded minoxidil / biotin / vitamin D3 / vitamin K2 rapid dissolving tablets",
+      "traySummary": "Not for people with pheochromocytoma.",
+      "doNotUse": [
+        "You have pheochromocytoma, a rare tumor of the adrenal gland. This formula contains minoxidil.",
+        "You take warfarin or another blood thinner affected by vitamin K, unless your provider approves it. This formula contains vitamin K2.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Low blood pressure, dizziness, lightheadedness, or fainting.",
+        "Fast or irregular heartbeat, chest pain, shortness of breath, swelling of the ankles, feet, or face, or sudden weight gain from fluid. Contact your provider right away.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash."
+      ],
+      "common": "unwanted hair growth on the face or body, headache, and mild swelling.",
+      "pregnancy": "Minoxidil is not recommended during pregnancy or breastfeeding. Tell your provider if you are pregnant, plan to become pregnant, or are breastfeeding.",
+      "tellProvider": "Tell your provider about all medical conditions and medications, including heart problems, blood pressure problems or blood pressure medications, and kidney or liver disease. Biotin can cause falsely high or low results on some lab tests, including heart and thyroid tests, so tell your provider and lab that you take it before any blood test."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded minoxidil / biotin / vitamin D3 / vitamin K2 FDA-approved?",
+        "a": "No. Compounded Minoxidil / Biotin / Vitamin D3 / Vitamin K2 is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Can women use this formula?",
+        "a": "This formula does not contain finasteride or dutasteride. Minoxidil is not recommended during pregnancy or breastfeeding. Your provider will determine whether this formula is appropriate for you."
+      },
+      {
+        "q": "What is a rapid dissolving tablet?",
+        "a": "A rapid dissolving tablet is designed to dissolve in the mouth instead of being swallowed whole. Follow the instructions on your prescription label."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including which formula to prescribe, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and hair loss concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "formName": "Rapid Dissolving Tablets",
+    "plural": false,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as rapid dissolving tablets containing 2.5 mg of minoxidil, 1 mg of biotin, 2,000 IU of vitamin D3 and 100 mcg of vitamin K2.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
+  },
+  {
+    "slug": "minoxidil-ghk-cu-apigenin-fisetin",
+    "parent": "hair-loss",
+    "pricingKey": "minoxidil-ghk-cu-apigenin-fisetin",
+    "name": "Minoxidil / GHK-Cu / Apigenin / Fisetin",
+    "fullName": "Compounded Minoxidil / GHK-Cu / Apigenin / Fisetin",
+    "category": "Prescription Hair Loss Care",
+    "group": "hair-loss",
+    "form": "rdt",
+    "photo": "hl-formulas",
+    "photoAlt": "Smiling middle-aged man relaxing outdoors",
+    "vialLabel": [
+      "Minoxidil / GHK-Cu\n/ Apigenin / Fisetin",
+      "Rapid Dissolving Tablets"
+    ],
+    "heroIntro": "Explore compounded minoxidil / GHK-Cu / apigenin / fisetin rapid dissolving tablets as a potential treatment option for hair loss, through an online evaluation with a licensed healthcare provider.",
+    "cardBlurb": "A compounded rapid dissolving tablet that combines oral minoxidil with GHK-Cu, a copper peptide, and the plant compounds apigenin and fisetin, without a DHT blocker.",
+    "what": [
+      "Compounded Minoxidil / GHK-Cu / Apigenin / Fisetin combines four ingredients in a single rapid dissolving tablet. Minoxidil is a medication that widens blood vessels (a vasodilator). In this formula it is taken by mouth at a low dose. GHK-Cu is a copper complex of the tripeptide glycyl-L-histidyl-L-lysine, a small peptide found naturally in human plasma. Apigenin and fisetin are plant compounds (flavonoids). This formula does not contain a DHT blocker such as finasteride or dutasteride.",
+      "This formula is a prescription medication prepared by a licensed compounding pharmacy for an individual patient when prescribed by a healthcare provider.",
+      "Compounded Minoxidil / GHK-Cu / Apigenin / Fisetin is not FDA-approved, and no FDA-approved product combines these ingredients.",
+      "Your provider will determine whether this treatment is medically appropriate for you."
+    ],
+    "isi": {
+      "subject": "compounded minoxidil / GHK-Cu / apigenin / fisetin rapid dissolving tablets",
+      "traySummary": "Do not use if you are pregnant or breastfeeding.",
+      "doNotUse": [
+        "You are pregnant or breastfeeding. The safety of GHK-Cu during pregnancy and breastfeeding has not been established, and minoxidil is not recommended during pregnancy or breastfeeding.",
+        "You have pheochromocytoma, a rare tumor of the adrenal gland. This formula contains minoxidil.",
+        "You have had an allergic reaction to any of the ingredients in your medication."
+      ],
+      "serious": [
+        "Low blood pressure, dizziness, lightheadedness, or fainting.",
+        "Fast or irregular heartbeat, chest pain, shortness of breath, swelling of the ankles, feet, or face, or sudden weight gain from fluid. Contact your provider right away.",
+        "Serious allergic reactions, including swelling of the face, lips, tongue, or throat, trouble breathing, or severe rash."
+      ],
+      "common": "unwanted hair growth on the face or body, headache, and mild swelling.",
+      "pregnancy": "Do not use this formula if you are pregnant or breastfeeding. Minoxidil is not recommended during pregnancy or breastfeeding, and the safety of GHK-Cu during pregnancy and breastfeeding has not been established. Tell your provider if you plan to become pregnant.",
+      "tellProvider": "Human research on GHK-Cu is limited, and its long-term safety is not known. Tell your provider about all medical conditions and medications, including heart problems, blood pressure problems or blood pressure medications, kidney or liver disease, and Wilson's disease or any condition affecting copper levels. Tell your provider about all supplements you take."
+    },
+    "faqs": [
+      {
+        "q": "Is compounded minoxidil / GHK-Cu / apigenin / fisetin FDA-approved?",
+        "a": "No. Compounded Minoxidil / GHK-Cu / Apigenin / Fisetin is not FDA-approved and has not undergone FDA premarket review for safety, effectiveness, or quality."
+      },
+      {
+        "q": "Is there research on GHK-Cu?",
+        "a": "Human research on GHK-Cu is limited, and its long-term safety is not known. The FDA has not approved GHK-Cu for any use. Your provider can discuss what is and is not known."
+      },
+      {
+        "q": "What is a rapid dissolving tablet?",
+        "a": "A rapid dissolving tablet is designed to dissolve in the mouth instead of being swallowed whole. Follow the instructions on your prescription label."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Our typical pharmacy processing turnaround is 24 to 48 hours after prescription approval, subject to pharmacy operations and medication availability. Carrier delivery times may vary."
+      },
+      {
+        "q": "Who dispenses my medication?",
+        "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
+      }
+    ],
+    "included": [
+      [
+        "stethoscope",
+        "Licensed Healthcare Providers",
+        "Your medical history and treatment eligibility are reviewed by a licensed healthcare professional."
+      ],
+      [
+        "clipboardList",
+        "Personalized Treatment Planning",
+        "Treatment decisions, including which formula to prescribe, are based on your individual medical needs."
+      ],
+      [
+        "users",
+        "Ongoing Support",
+        "Access your care team for treatment-related questions and follow-up care."
+      ],
+      [
+        "package",
+        "Pharmacy Fulfillment",
+        "If prescribed, medication is dispensed by a licensed U.S. pharmacy and shipped where legally permitted."
+      ]
+    ],
+    "steps": [
+      [
+        "Complete Your Health Assessment",
+        "Answer questions about your health history, current medications, and hair loss concerns."
+      ],
+      [
+        "Connect With a Licensed Provider",
+        "A healthcare provider reviews your information and determines whether treatment is appropriate."
+      ],
+      [
+        "Receive Your Treatment Plan",
+        "Your provider discusses your treatment options, potential risks, and any recommended follow-up care."
+      ],
+      [
+        "Receive Your Medication",
+        "If prescribed, medication is dispensed by a licensed pharmacy and shipped to your address where permitted."
+      ]
+    ],
+    "eligibilityNote": "Prescription required. Treatment eligibility is determined by a licensed healthcare provider.",
+    "ctaSub": "Complete your online medical assessment to explore your treatment options with a licensed healthcare provider.",
+    "status": "live",
+    "formName": "Rapid Dissolving Tablets",
+    "plural": false,
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as rapid dissolving tablets containing 2.5 mg of minoxidil, 5 mg of GHK-Cu, 50 mg of apigenin and 50 mg of fisetin.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
   },
   {
     "status": "live",
@@ -1259,9 +2814,9 @@
       }
     ],
     "administration": [
-      "Compounded NAD+ is given as an injection under the skin (subcutaneous), generally once daily, as directed by your provider.",
-      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
-      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+      "The pharmacy fulfilling your order dispenses this medication as a 10 mL vial containing 1,000 mg of NAD+ (100 mg per mL).",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -1368,9 +2923,9 @@
       }
     ],
     "administration": [
-      "Compounded Glutathione is given as an injection under the skin (subcutaneous), generally once weekly, as directed by your provider.",
-      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
-      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 200 mg of glutathione per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -1477,6 +3032,11 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as a 10 mL vial of injectable solution containing 25 mg methionine, 50 mg inositol, 100 mg choline and 1 mg vitamin B12 per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -1583,9 +3143,9 @@
       }
     ],
     "administration": [
-      "Compounded Sermorelin is given as an injection under the skin (subcutaneous), generally once daily, as directed by your provider.",
-      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
-      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 3 mg of sermorelin per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -1697,9 +3257,9 @@
       }
     ],
     "administration": [
-      "Compounded Tesamorelin is given as an injection under the skin (subcutaneous), generally once daily, as directed by your provider.",
-      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
-      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+      "The pharmacy fulfilling your order dispenses this medication as a 5 mL vial containing 15 mg of tesamorelin.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -1808,7 +3368,12 @@
     "pricingKey": "bpc-157",
     "photo": "pp-bpc",
     "photoAlt": "Smiling man in his forties standing on a park path after a walk",
-    "cardBlurb": "A synthetic 15-amino-acid peptide, available as a compounded injection when prescribed by a licensed provider."
+    "cardBlurb": "A synthetic 15-amino-acid peptide, available as a compounded injection when prescribed by a licensed provider.",
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 3 mg of BPC-157 per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
   },
   {
     "status": "live",
@@ -1918,7 +3483,12 @@
     "pricingKey": "cjc-1295-ipamorelin",
     "photo": "pp-cjc",
     "photoAlt": "Smiling man in his fifties walking his dog in a park",
-    "cardBlurb": "Two peptides that signal the pituitary gland to release growth hormone, combined in one compounded injection."
+    "cardBlurb": "Two peptides that signal the pituitary gland to release growth hormone, combined in one compounded injection.",
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 1.2 mg of CJC-1295 and 2 mg of ipamorelin per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
   },
   {
     "status": "live",
@@ -2026,7 +3596,12 @@
     "pricingKey": "dsip",
     "photo": "pp-dsip",
     "photoAlt": "Smiling couple in their fifties reading together on a porch swing",
-    "cardBlurb": "Delta sleep-inducing peptide, a 9-amino-acid peptide available as a compounded injection when prescribed by a licensed provider."
+    "cardBlurb": "Delta sleep-inducing peptide, a 9-amino-acid peptide available as a compounded injection when prescribed by a licensed provider.",
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 1 mg of DSIP per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
   },
   {
     "status": "live",
@@ -2133,7 +3708,12 @@
     "pricingKey": "ghk-cu-cream",
     "photo": "pp-ghk-cream",
     "photoAlt": "Smiling woman in her forties sitting on a sunlit window seat at home",
-    "cardBlurb": "A copper peptide in a compounded topical cream, prescribed by a licensed provider when appropriate."
+    "cardBlurb": "A copper peptide in a compounded topical cream, prescribed by a licensed provider when appropriate.",
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as a 1.5% GHK-Cu cream.",
+      "Your provider decides how much to apply and how often. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
   },
   {
     "status": "live",
@@ -2240,7 +3820,12 @@
     "pricingKey": "ghk-cu-injection",
     "photo": "pp-ghk-inj",
     "photoAlt": "Smiling woman in her fifties having coffee with a friend outdoors",
-    "cardBlurb": "A naturally occurring copper peptide, available as a compounded injection when prescribed by a licensed provider."
+    "cardBlurb": "A naturally occurring copper peptide, available as a compounded injection when prescribed by a licensed provider.",
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 10 mg of GHK-Cu per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
   },
   {
     "status": "live",
@@ -2352,9 +3937,9 @@
     "photoAlt": "Smiling man in his forties cooking at home with his partner",
     "cardBlurb": "A longer-acting form of insulin-like growth factor 1, available as a compounded injection when prescribed by a licensed provider.",
     "administration": [
-      "Compounded IGF-LR3 is given as an injection under the skin (subcutaneous), generally once weekly, as directed by your provider.",
-      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
-      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 200 mcg of IGF-LR3 per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -2463,7 +4048,20 @@
     "pricingKey": "ghk-cu-bpc-157-kpv-tb-500",
     "photo": "pp-blend4",
     "photoAlt": "Smiling couple in their forties walking on a beach at sunset",
-    "cardBlurb": "Four peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
+    "cardBlurb": "Four peptides combined in one compounded injection, prescribed by a licensed provider when appropriate.",
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 3 mg of GHK-Cu, 10 mg of BPC-157, 3 mg of KPV and 3 mg of TB-500 per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ],
+    "aka": [
+      "KLOW"
+    ],
+    "searchTerms": [
+      "klow",
+      "klow blend",
+      "klow stack"
+    ]
   },
   {
     "status": "live",
@@ -2572,9 +4170,9 @@
     "photoAlt": "Smiling woman in her sixties tending potted plants on her patio",
     "cardBlurb": "A 37-amino-acid peptide made by the immune system, available as a compounded injection when prescribed by a licensed provider.",
     "administration": [
-      "Compounded LL-37 is given as an injection under the skin (subcutaneous), generally once weekly, as directed by your provider.",
-      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
-      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 2 mg of LL-37 per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -2683,7 +4281,12 @@
     "pricingKey": "mots-c",
     "photo": "pp-motsc",
     "photoAlt": "Smiling man in his fifties walking briskly on an autumn park path",
-    "cardBlurb": "A 16-amino-acid peptide encoded in mitochondrial DNA, available as a compounded injection when prescribed by a licensed provider."
+    "cardBlurb": "A 16-amino-acid peptide encoded in mitochondrial DNA, available as a compounded injection when prescribed by a licensed provider.",
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 2 mg of MOTS-c per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
   },
   {
     "status": "live",
@@ -2793,9 +4396,9 @@
     "photoAlt": "Smiling woman in her forties working at a desk by a sunny window",
     "cardBlurb": "Three peptides combined in one compounded injection, prescribed by a licensed provider when appropriate.",
     "administration": [
-      "Compounded Pinealon / PE-22-28 / Selank is given as an injection under the skin (subcutaneous), generally once weekly, as directed by your provider.",
-      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
-      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 2 mg each of Pinealon, PE-22-28 and Selank per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -2904,7 +4507,12 @@
     "pricingKey": "semax-selank",
     "photo": "pp-semax",
     "photoAlt": "Smiling man in his forties with a mug of coffee in a sunlit living room",
-    "cardBlurb": "Two synthetic peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
+    "cardBlurb": "Two synthetic peptides combined in one compounded injection, prescribed by a licensed provider when appropriate.",
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 1 mg of Semax and 1 mg of Selank per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
+    ]
   },
   {
     "status": "live",
@@ -3014,9 +4622,9 @@
     "photoAlt": "Smiling grandparents playing with their grandchild in the yard",
     "cardBlurb": "A 28-amino-acid peptide first isolated from the thymus gland, available as a compounded injection when prescribed by a licensed provider.",
     "administration": [
-      "Compounded Thymosin Alpha-1 is given as an injection under the skin (subcutaneous), generally once weekly, as directed by your provider.",
-      "Your provider and dispensing pharmacy will supply instructions specific to your prescription, including dose, concentration, injection technique, and schedule.",
-      "Always follow the exact instructions on your prescription label. Contact your pharmacist if you have questions about your dose or syringe markings."
+      "The pharmacy fulfilling your order dispenses this medication as a vial of injectable solution containing 1 mg of Thymosin Alpha-1 per mL.",
+      "Your provider decides your dose and how often you use it. The dispensing pharmacy's label gives your exact instructions, including how much to draw up and how to inject.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -3125,7 +4733,15 @@
     "pricingKey": "bpc-157-tb-500",
     "photo": "pp-bpc-tb",
     "photoAlt": "Smiling woman in her fifties walking on a trail with a friend",
-    "cardBlurb": "Two synthetic peptides combined in one compounded injection, prescribed by a licensed provider when appropriate."
+    "cardBlurb": "Two synthetic peptides combined in one compounded injection, prescribed by a licensed provider when appropriate.",
+    "aka": [
+      "Wolverine stack"
+    ],
+    "searchTerms": [
+      "wolverine",
+      "wolverine stack",
+      "wolverine blend"
+    ]
   },
   {
     "status": "live",
@@ -3233,6 +4849,11 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as 12 mg ivermectin capsules.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -3341,6 +4962,11 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as 100 mg mebendazole capsules.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   },
   {
@@ -3455,6 +5081,11 @@
         "q": "Who dispenses my medication?",
         "a": "Prescriptions are filled by appropriately licensed U.S. pharmacies. The dispensing pharmacy may vary by state and medication availability."
       }
+    ],
+    "administration": [
+      "The pharmacy fulfilling your order dispenses this medication as capsules containing 25 mg of ivermectin and 250 mg of mebendazole.",
+      "Your provider decides your dose and how often you take it. The dispensing pharmacy's label gives your exact instructions.",
+      "Always follow the exact instructions on your prescription label, and contact your pharmacist if you have questions about your dose."
     ]
   }
 ]

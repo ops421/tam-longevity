@@ -59,5 +59,7 @@
   },
   "longerPlanNote": "Longer plans are billed once for the full plan period.",
   "portalUrl": "https://app.tamlongevity.com/login",
-  "portalLabel": "Patient Login"
+  "portalLabel": "Patient Login",
+  "stateNotice": true,
+  "themeCss": "tam.css"
 }

@@ -1,4 +1,4 @@
-Last Updated: November 9, 2026
+Last Updated: December 11, 2026
 
 !! Draft for attorney review. These Terms are proposed website and service terms, not a statement that all operational details have been verified. Before publication, counsel and operations should confirm the checkout flow, subscription and refund policies, provider and pharmacy contracts, telehealth consent, state availability, and dispute-resolution choices. Items marked as draft notes are not final terms.
 
@@ -32,17 +32,16 @@ Some products may be compounded medications. Compounded medications are not FDA-
 ## 8. Pricing, Payment, and Insurance
 The applicable price, billing frequency, any shipping charges, taxes, and the services included in a purchase will be disclosed before payment is authorized. Published prices may change prospectively, subject to any required notice and existing contractual commitments. You authorize the payment method you provide to be charged for purchases and any recurring charges you separately authorize. If payment fails, we may request updated payment information or pause nonessential services, subject to law.
 
-Unless specifically stated at checkout, the Platform is not insurance, and insurance reimbursement is not promised. [CONFIRM whether TAM uses authorization holds, when the first charge is captured, whether provider evaluation fees are separately refundable, and whether any program fees are collected on behalf of independent providers or pharmacies.]
+Unless specifically stated at checkout, the Platform is not insurance, and insurance reimbursement is not promised. Your card may be authorized at checkout and charged when your order is sent to the pharmacy. Refunds of the medical review fee are described in our Return, Refund and Subscription Policy.
 
 ## 9. Subscriptions and Automatic Renewal
 Some programs may be sold as recurring subscriptions. If you select one, checkout must clearly disclose the amount and frequency of recurring charges, the renewal date or method of calculating it, any minimum commitment, and how to cancel. Your affirmative consent to recurring billing will be obtained as required by law. You may cancel future renewals using the cancellation method disclosed at enrollment, subject to any lawful cutoff disclosed before purchase. Canceling a subscription does not automatically cancel a prescription already being processed or refund a charge already incurred.
 
-[CONFIRM the exact cancellation channel, advance-notice deadline, monthly versus prepaid multi-month plan structure, and renewal reminders before publishing. Do not activate recurring billing until the actual checkout and cancellation flow match these Terms and applicable automatic-renewal laws.]
+Monthly plans renew each month until cancelled, with no minimum commitment. Prepaid 3-month and 6-month plans are billed in full at the start and renew at the end of the term unless cancelled. To stop the next charge, cancel by phone or email at least 48 hours before your next billing date. Full details are in our Return, Refund and Subscription Policy.
 
 ## 10. Cancellations, Returns, and Refunds
-Orders and prescription medications are subject to the separate TAM Longevity Refund and Cancellation Policy, which will be presented or linked before purchase. As a general principle, a prescription order may not be cancellable after it has been submitted for pharmacy fulfillment, and dispensed prescription medication generally cannot be returned for resale. Requests concerning damaged, defective, incorrect, missing, or temperature-compromised shipments will be reviewed with the dispensing pharmacy. Nothing in these Terms limits nonwaivable rights under applicable law.
+Orders and prescription medications are subject to the separate TAM Longevity Return, Refund and Subscription Policy, which will be presented or linked before purchase. As a general principle, a prescription order may not be cancellable after it has been submitted for pharmacy fulfillment, and dispensed prescription medication generally cannot be returned for resale. Requests concerning damaged, defective, incorrect, missing, or temperature-compromised shipments will be reviewed with the dispensing pharmacy. Nothing in these Terms limits nonwaivable rights under applicable law.
 
-[CONFIRM and publish the complete Refund and Cancellation Policy, including eligibility denials, timing of charge capture, refunds of medical evaluation fees, damaged-package reporting windows, replacement standards, and refund processing times.]
 
 ## 11. Shipping, Delivery, and Storage
 After an eligible prescription is received and approved for fulfillment, typical pharmacy processing may take approximately 24 to 48 hours, but this is an estimate, not a guarantee of dispatch or delivery. Carrier transit, weekends, holidays, inventory, weather, and destination may affect timing. Shipping is performed by the applicable dispensing pharmacy or its fulfillment partners where legally permitted.

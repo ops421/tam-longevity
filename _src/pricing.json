@@ -1,16 +1,10 @@
 {
-  "_readme": "Patient prices. Products marked matchesCpi use the CPI Longevity website price for the same product (set 2026-12-11; the Remedora cost rows they replaced are kept in remedoraRows for reference). Other products use Remedora cost per fill x multiplier, rounded up to the whole dollar; set \"price\" on a row to override. Single monthly prices also show a 3-month plan at 15% off (site.json longerPlan). These prices must also be set in Remedora, which charges at checkout.",
+  "_readme": "Patient prices. Entries with matchesCpi start at the CPI Longevity price for the same product; other strengths and packs keep the same dollar margin as the lowest one (remedoraRows hold Remedora's cost per row, remedoraFee its consult fee). Other entries are Remedora cost x multiplier. Every price is checked against Remedora's charges by /home/tampharm/tam-longevity/remedora/pricing/build-prices.py, which also writes the Remedora price list. Single monthly prices also show a 3-month plan at 15% off (site.json longerPlan). Prices must be set in Remedora too, which charges at checkout.",
   "multiplier": 2,
   "products": {
     "semaglutide-oral": {
       "unit": "per month",
       "rows": [
-        {
-          "label": "Starting at",
-          "price": 179
-        }
-      ],
-      "remedoraRows": [
         {
           "label": "4 mg",
           "cost": 76
@@ -27,8 +21,7 @@
           "label": "24 mg",
           "cost": 169
         }
-      ],
-      "matchesCpi": "bask-30"
+      ]
     },
     "tirzepatide-oral": {
       "unit": "per month",
@@ -56,7 +49,8 @@
           "cost": 160
         }
       ],
-      "matchesCpi": "bask-127"
+      "matchesCpi": "bask-127",
+      "remedoraFee": 55
     },
     "semaglutide-injection-remedora": {
       "unit": "per month",
@@ -133,12 +127,63 @@
       ]
     },
     "sildenafil-tablets": {
-      "unit": "per month",
+      "unit": "per pack",
       "states": "Not available in California",
       "rows": [
         {
-          "label": "Starting at",
-          "price": 39
+          "label": "20 mg",
+          "pack": 6,
+          "price": 49
+        },
+        {
+          "label": "25 mg",
+          "pack": 6,
+          "price": 50
+        },
+        {
+          "label": "50 mg",
+          "pack": 6,
+          "price": 51
+        },
+        {
+          "label": "100 mg",
+          "pack": 6,
+          "price": 52
+        },
+        {
+          "label": "20 mg",
+          "pack": 12,
+          "price": 54
+        },
+        {
+          "label": "25 mg",
+          "pack": 12,
+          "price": 55
+        },
+        {
+          "label": "50 mg",
+          "pack": 12,
+          "price": 56
+        },
+        {
+          "label": "100 mg",
+          "pack": 12,
+          "price": 57
+        },
+        {
+          "label": "20 mg",
+          "pack": 18,
+          "price": 60
+        },
+        {
+          "label": "25 mg",
+          "pack": 18,
+          "price": 61
+        },
+        {
+          "label": "50 mg",
+          "pack": 18,
+          "price": 62
         }
       ],
       "remedoraRows": [
@@ -203,15 +248,42 @@
           "cost": null
         }
       ],
-      "matchesCpi": "bask-14"
+      "matchesCpi": "bask-14",
+      "remedoraFee": 25
     },
     "tadalafil-tablets": {
-      "unit": "per month",
+      "unit": "per pack",
       "states": "Not available in California",
       "rows": [
         {
-          "label": "Starting at",
+          "label": "5 mg",
+          "pack": 6,
           "price": 49
+        },
+        {
+          "label": "10 mg",
+          "pack": 6,
+          "price": 51
+        },
+        {
+          "label": "5 mg",
+          "pack": 12,
+          "price": 54
+        },
+        {
+          "label": "10 mg",
+          "pack": 12,
+          "price": 56
+        },
+        {
+          "label": "5 mg",
+          "pack": 18,
+          "price": 60
+        },
+        {
+          "label": "10 mg",
+          "pack": 18,
+          "price": 62
         }
       ],
       "remedoraRows": [
@@ -256,7 +328,8 @@
           "cost": null
         }
       ],
-      "matchesCpi": "bask-10"
+      "matchesCpi": "bask-10",
+      "remedoraFee": 25
     },
     "sildenafil-bremelanotide-pycnogenol": {
       "unit": "per pack",
@@ -299,12 +372,53 @@
       ]
     },
     "sildenafil-tadalafil-apomorphine-rdt": {
-      "unit": "per month",
+      "unit": "per pack",
       "states": "Not available in Puerto Rico",
       "rows": [
         {
-          "label": "Starting at",
+          "label": "40mg/14mg/2mg",
+          "pack": 6,
           "price": 119
+        },
+        {
+          "label": "65mg/14mg/2mg",
+          "pack": 6,
+          "price": 124
+        },
+        {
+          "label": "80mg/16mg/3mg",
+          "pack": 6,
+          "price": 127
+        },
+        {
+          "label": "40mg/14mg/2mg",
+          "pack": 10,
+          "price": 125
+        },
+        {
+          "label": "65mg/14mg/2mg",
+          "pack": 10,
+          "price": 131
+        },
+        {
+          "label": "80mg/16mg/3mg",
+          "pack": 10,
+          "price": 134
+        },
+        {
+          "label": "40mg/14mg/2mg",
+          "pack": 20,
+          "price": 132
+        },
+        {
+          "label": "65mg/14mg/2mg",
+          "pack": 20,
+          "price": 140
+        },
+        {
+          "label": "80mg/16mg/3mg",
+          "pack": 20,
+          "price": 143
         }
       ],
       "remedoraRows": [
@@ -354,7 +468,8 @@
           "cost": 65
         }
       ],
-      "matchesCpi": "bask-226"
+      "matchesCpi": "bask-226",
+      "remedoraFee": 25
     },
     "sildenafil-tadalafil-vardenafil-apomorphine-rdt": {
       "unit": "per pack",
@@ -417,14 +532,8 @@
       ]
     },
     "tadalafil-sildenafil": {
-      "unit": "per month",
+      "unit": "per pack",
       "rows": [
-        {
-          "label": "Starting at",
-          "price": 49
-        }
-      ],
-      "remedoraRows": [
         {
           "label": "20mg/70mg Tab",
           "pack": 6,
@@ -440,15 +549,25 @@
           "pack": 18,
           "cost": 78
         }
-      ],
-      "matchesCpi": "bask-16"
+      ]
     },
     "tadalafil-sildenafil-apomorphine-rdt": {
-      "unit": "per month",
+      "unit": "per pack",
       "rows": [
         {
-          "label": "Starting at",
+          "label": "20mg/70mg/4mg",
+          "pack": 6,
           "price": 119
+        },
+        {
+          "label": "20mg/70mg/4mg",
+          "pack": 12,
+          "price": 145
+        },
+        {
+          "label": "20mg/70mg/4mg",
+          "pack": 18,
+          "price": 171
         }
       ],
       "remedoraRows": [
@@ -468,7 +587,8 @@
           "cost": 98
         }
       ],
-      "matchesCpi": "bask-226"
+      "matchesCpi": "bask-226",
+      "remedoraFee": 25
     },
     "tadalafil-vardenafil-d3-k2-chewable": {
       "unit": "per pack",
@@ -495,7 +615,8 @@
           "cost": 95
         }
       ],
-      "matchesCpi": "bask-40"
+      "matchesCpi": "bask-40",
+      "remedoraFee": 30
     },
     "dutasteride-minoxidil-biotin-d3-k2": {
       "unit": "per month",
@@ -548,7 +669,8 @@
           "cost": 85
         }
       ],
-      "matchesCpi": "bask-6"
+      "matchesCpi": "bask-6",
+      "remedoraFee": 30
     },
     "glutathione": {
       "unit": "per month",
@@ -565,7 +687,8 @@
           "cost": 75
         }
       ],
-      "matchesCpi": "bask-5"
+      "matchesCpi": "bask-5",
+      "remedoraFee": 30
     },
     "mic-b12": {
       "unit": "per bottle",
@@ -592,7 +715,8 @@
           "cost": 80
         }
       ],
-      "matchesCpi": "bask-7"
+      "matchesCpi": "bask-7",
+      "remedoraFee": 30
     },
     "tesamorelin": {
       "unit": "per month",
@@ -609,7 +733,8 @@
           "cost": 85
         }
       ],
-      "matchesCpi": "bask-43"
+      "matchesCpi": "bask-43",
+      "remedoraFee": 30
     },
     "bpc-157": {
       "unit": "per month",
@@ -626,7 +751,8 @@
           "cost": 85
         }
       ],
-      "matchesCpi": "bask-78"
+      "matchesCpi": "bask-78",
+      "remedoraFee": 30
     },
     "cjc-1295-ipamorelin": {
       "unit": "per month",
@@ -643,7 +769,8 @@
           "cost": 100
         }
       ],
-      "matchesCpi": "bask-48"
+      "matchesCpi": "bask-48",
+      "remedoraFee": 30
     },
     "dsip": {
       "unit": "per month",
@@ -660,7 +787,8 @@
           "cost": 85
         }
       ],
-      "matchesCpi": "bask-83"
+      "matchesCpi": "bask-83",
+      "remedoraFee": 30
     },
     "ghk-cu-cream": {
       "unit": "per month",
@@ -677,7 +805,8 @@
           "cost": 80
         }
       ],
-      "matchesCpi": "bask-46"
+      "matchesCpi": "bask-46",
+      "remedoraFee": 25
     },
     "ghk-cu-injection": {
       "unit": "per month",
@@ -694,7 +823,8 @@
           "cost": 85
         }
       ],
-      "matchesCpi": "bask-87"
+      "matchesCpi": "bask-87",
+      "remedoraFee": 25
     },
     "igf-1-lr3": {
       "unit": "per month",
@@ -711,7 +841,8 @@
           "cost": 85
         }
       ],
-      "matchesCpi": "bask-88"
+      "matchesCpi": "bask-88",
+      "remedoraFee": 30
     },
     "ghk-cu-bpc-157-kpv-tb-500": {
       "unit": "per month",
@@ -728,7 +859,8 @@
           "cost": 100
         }
       ],
-      "matchesCpi": "bask-79"
+      "matchesCpi": "bask-79",
+      "remedoraFee": 25
     },
     "ll-37": {
       "unit": "per month",
@@ -745,7 +877,8 @@
           "cost": 100
         }
       ],
-      "matchesCpi": "bask-294"
+      "matchesCpi": "bask-294",
+      "remedoraFee": 30
     },
     "mots-c": {
       "unit": "per month",
@@ -762,7 +895,8 @@
           "cost": 85
         }
       ],
-      "matchesCpi": "bask-91"
+      "matchesCpi": "bask-91",
+      "remedoraFee": 25
     },
     "pinealon-pe-22-28-selank": {
       "unit": "per month",
@@ -779,7 +913,8 @@
           "cost": 100
         }
       ],
-      "matchesCpi": "bask-92"
+      "matchesCpi": "bask-92",
+      "remedoraFee": 30
     },
     "semax-selank": {
       "unit": "per month",
@@ -796,7 +931,8 @@
           "cost": 100
         }
       ],
-      "matchesCpi": "bask-94"
+      "matchesCpi": "bask-94",
+      "remedoraFee": 30
     },
     "thymosin-alpha-1": {
       "unit": "per month",
@@ -813,24 +949,18 @@
           "cost": 85
         }
       ],
-      "matchesCpi": "bask-269"
+      "matchesCpi": "bask-269",
+      "remedoraFee": 30
     },
     "bpc-157-tb-500": {
-      "unit": "per month",
+      "unit": "per bottle",
       "states": "Not available in Puerto Rico",
       "rows": [
-        {
-          "label": "Starting at",
-          "price": 299
-        }
-      ],
-      "remedoraRows": [
         {
           "label": "Strength not captured",
           "cost": null
         }
-      ],
-      "matchesCpi": "bask-80"
+      ]
     },
     "ivermectin": {
       "unit": "per bottle",
@@ -870,17 +1000,8 @@
           "label": "Starting at",
           "price": 120
         }
-      ]
-    },
-    "tirzepatide-injection": {
-      "unit": "per month",
-      "matchesCpi": "bask-1",
-      "rows": [
-        {
-          "label": "Starting at",
-          "price": 199
-        }
-      ]
+      ],
+      "remedoraFee": 55
     }
   }
 }

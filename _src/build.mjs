@@ -46,7 +46,8 @@ const intake = (p) => (site.intakeUrls ? site.intakeUrls[p.slug] || '' : p.asses
 const products = allProducts.filter((p) => PREVIEW || p.status !== 'draft');
 // A product with "parent" was split out of a shared page; the shared page ("overview": true) stays as a
 // comparison page that links to each product, but category lists show the products themselves.
-const childOf = (p, id) => products.find((x) => x.parent === p.slug && x.baskIds?.[0] === id);
+// Children match their formula card by Bask id (CPI) or, without one, by pricingKey (TAM).
+const childOf = (p, f) => products.find((x) => x.parent === p.slug && (f.baskId != null ? x.baskIds?.[0] === f.baskId : x.pricingKey === f.pricingKey));
 const parentOf = (p) => (p.parent ? products.find((x) => x.slug === p.parent) : null);
 const categories = sharedCategories
   .map((c) => ({ ...c, items: products.filter((p) => p.group === c.slug && !p.overview) }))
@@ -387,7 +388,7 @@ function priceBlock(p) {
         </li>`
       )
       .join('\n        ');
-    return { list: `<ul class="pricing" aria-label="Pricing">\n        ${cells}\n      </ul>`, note: site.pricingNote, states: '' };
+    return { list: `<ul class="pricing" aria-label="Pricing">\n        ${cells}\n      </ul>`, note: `${p.priceNote ? p.priceNote + ' ' : ''}${site.pricingNote}`, states: '' };
   }
   if (p.formulas) {
     const from = fromPrice(p.formulas.map((f) => f.pricingKey));
@@ -439,7 +440,7 @@ function formulaSection(p) {
     <ul class="formula-list">
       ${p.formulas.map((f) => {
         const s = strengths(f);
-        const ch = childOf(p, f.baskId);
+        const ch = childOf(p, f);
         return `<li class="formula reveal">
         <h3>${ch ? `<a href="../${ch.slug}/">${f.name}</a>` : f.name}</h3>
         ${ch?.aka ? `<p class="formula-aka">Also known as ${ch.aka.join(' or ')}</p>\n        ` : ''}<p class="formula-ing">${f.ingredients}</p>
