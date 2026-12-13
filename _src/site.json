@@ -22,6 +22,10 @@
     {
       "label": "FAQ",
       "href": "faq/"
+    },
+    {
+      "label": "Patient Login",
+      "href": "https://app.tamlongevity.com/login"
     }
   ],
   "legal": [
