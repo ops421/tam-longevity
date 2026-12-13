@@ -222,16 +222,24 @@ function waves() {
 </svg>`;
 }
 
-function ctaBand(r, title, sub, label, fine = '', url = '') {
+function ctaBand(r, title, sub, label, fine = '', url = '', extra = '') {
   return `<section class="cta-band">
   ${waves()}
   <div class="wrap cta-inner reveal">
     <h2>${title}</h2>
     <p>${sub}</p>
     ${cta(r, label, '', url)}
-    ${fine ? `<p class="cta-fine">${fine}</p>` : ''}
+    ${fine ? `<p class="cta-fine">${fine}</p>` : ''}${extra}
   </div>
 </section>`;
+}
+
+// HealthProtect verification seal (site.json "healthProtect": { "domain", "theme" }), embed as issued by HealthProtect.
+// variant: "lockup" (compact), "medallion" or "medallion-dated". The script swaps itself for a sandboxed iframe.
+function healthProtectSeal(variant) {
+  const hp = site.healthProtect;
+  if (!hp) return '';
+  return `<div class="hp-seal hp-${variant}"><script src="https://www.healthprotect.ai/badge.js" data-domain="${hp.domain}" data-variant="${variant}" data-theme="${hp.theme || 'auto'}" async></script></div>`;
 }
 
 // LegitScript certification seal (site.json "legitScript": { "domain", "sealId" }), markup as issued by LegitScript.
@@ -255,7 +263,7 @@ function footer(r) {
       <img src="${r}assets/brand/${site.logo}" alt="{brand}" width="${site.footerLogoWidth || 150}" height="${site.footerLogoHeight || 64}" loading="lazy">
       <p>Personalized online care with licensed healthcare providers.</p>
       ${contact ? `<ul class="footer-contact">${contact}</ul>` : ''}
-      ${legitScriptSeal()}
+      ${legitScriptSeal()}${healthProtectSeal('lockup')}
     </div>
     <div>
       <h3>Treatments</h3>
@@ -770,7 +778,7 @@ ${whyBlock('', 'A Trusted Partner in Your Health Journey.')}
 ${storyBlock(site.homeStory)}
 ${faqBlock('', faqs)}
 
-${ctaBand('', 'Start Your Journey Today.', 'Complete a medical assessment to explore your treatment options with a licensed healthcare provider.', 'Get Started')}
+${ctaBand('', 'Start Your Journey Today.', 'Complete a medical assessment to explore your treatment options with a licensed healthcare provider.', 'Get Started', '', '', healthProtectSeal('medallion-dated'))}
 `;
   const bar = `<div class="sticky-cta" id="sticky-cta" aria-hidden="true">${cta('', site.assessmentLabel, 'btn-block')}</div>`;
   write('index.html', page({
@@ -956,7 +964,7 @@ function aboutCustom() {
 }
 simplePage('about', 'About {brand}', 'About',
   `${site.about ? aboutCustom() : ABOUT_DEFAULT}<h2>Contact</h2>
-    <p>${site.legalName}<br>${site.contact.address}<br><a href="tel:${site.contact.phone.replace(/[^0-9]/g, '')}">${site.contact.phone}</a><br><a href="mailto:${site.contact.email}">${site.contact.email}</a></p>`,
+    <p>${site.legalName}<br>${site.contact.address}<br><a href="tel:${site.contact.phone.replace(/[^0-9]/g, '')}">${site.contact.phone}</a><br><a href="mailto:${site.contact.email}">${site.contact.email}</a></p>${healthProtectSeal('medallion-dated')}`,
   'About {brand}: online medical evaluations with licensed providers and licensed U.S. pharmacy partners.');
 // Legal pages from _src/legal/<slug>.md
 //   "## " heading, "- " bullet, "!! " draft banner, "@@ a | b" address block,
