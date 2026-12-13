@@ -962,8 +962,11 @@ simplePage('about', 'About {brand}', 'About',
 //   "## " heading, "- " bullet, "!! " draft banner, "@@ a | b" address block,
 //   [BRACKETED NOTES] shown as highlighted draft notes while site.draft is true, removed otherwise.
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// Legal markdown: **bold** and [text](url) links (mailto:, tel:, https: or a site path), then [draft notes].
 function inline(t) {
-  t = esc(t);
+  t = esc(t)
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[([^\]]+)\]\(((?:mailto:|tel:|https:\/\/|\.\.\/)[^)\s]+)\)/g, '<a href="$2">$1</a>');
   return t.replace(/\s*\[([^\]]+)\]/g, (_, n) => (site.draft ? ` <mark class="draft-note">Draft note: ${n}</mark>` : ''));
 }
 function legalHtml(md) {
@@ -976,6 +979,7 @@ function legalHtml(md) {
     if (line.startsWith('- ')) { (list ||= []).push(`<li>${inline(line.slice(2))}</li>`); continue; }
     flush();
     if (line.startsWith('## ')) out.push(`<h2>${esc(line.slice(3))}</h2>`);
+    else if (line.startsWith('### ')) out.push(`<h3>${inline(line.slice(4))}</h3>`);
     else if (line.startsWith('!! ')) { if (site.draft) out.push(`<div class="draft-banner"><strong>Draft</strong><p>${esc(line.slice(3))}</p></div>`); }
     else if (line.startsWith('@@ ')) out.push(`<p class="address">${line.slice(3).split(' | ').map(esc).join('<br>')}</p>`);
     else if (line.startsWith('Last Updated')) out.push(`<p class="updated">${esc(line)}</p>`);

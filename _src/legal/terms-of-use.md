@@ -1,11 +1,11 @@
-Last Updated: December 11, 2026
+Last Updated: December 13, 2026
 
 !! Draft for attorney review. These Terms are proposed website and service terms, not a statement that all operational details have been verified. Before publication, counsel and operations should confirm the checkout flow, subscription and refund policies, provider and pharmacy contracts, telehealth consent, state availability, and dispute-resolution choices. Items marked as draft notes are not final terms.
 
 ## 1. Acceptance and Scope
 These Terms of Use and Service ("Terms") govern your access to and use of websites, online assessments, accounts, communications, and related services offered by TAM Longevity LLC ("TAM Longevity," "we," "our," or "us") (collectively, the "Platform"). By accessing the Platform or affirmatively accepting these Terms when creating an account, submitting an assessment, or placing an order, you agree to these Terms. If you do not agree, do not use the Platform.
 
-Our Privacy Policy and any applicable checkout disclosures, telehealth informed-consent documents, program terms, subscription terms, and Refund and Cancellation Policy may also apply. If there is a conflict, the more specific terms govern the relevant service to the extent permitted by law. We may update these Terms and will post a revised effective date; where required, we will provide additional notice or obtain consent.
+Our Privacy Policy and any applicable checkout disclosures, telehealth informed-consent documents, program terms, subscription terms, and Cancellation, Refund and Subscription Policy may also apply. If there is a conflict, the more specific terms govern the relevant service to the extent permitted by law. We may update these Terms and will post a revised effective date; where required, we will provide additional notice or obtain consent.
 
 ## 2. TAM Longevity's Role; Independent Clinical Care
 TAM Longevity facilitates access to online health-related services, administrative coordination, and independent licensed healthcare professionals and pharmacies. TAM Longevity LLC is not itself the prescribing clinician or dispensing pharmacy. Independent clinicians exercise their own professional judgment and make all medical decisions, including whether to establish a provider-patient relationship, whether treatment is appropriate, and whether to prescribe, change, renew, or discontinue medication. Licensed pharmacies independently dispense prescriptions in accordance with applicable law.
@@ -30,21 +30,34 @@ Prescription products require a valid prescription issued by an appropriately li
 Some products may be compounded medications. Compounded medications are not FDA-approved, and the FDA does not review them for safety, effectiveness, or quality before marketing. They are not FDA-approved generic equivalents of brand-name drugs. Product pages will identify compounded products prominently. Products and formulations offered may change and are subject to medical appropriateness and legal availability.
 
 ## 8. Pricing, Payment, and Insurance
-The applicable price, billing frequency, any shipping charges, taxes, and the services included in a purchase will be disclosed before payment is authorized. Published prices may change prospectively, subject to any required notice and existing contractual commitments. You authorize the payment method you provide to be charged for purchases and any recurring charges you separately authorize. If payment fails, we may request updated payment information or pause nonessential services, subject to law.
+The applicable price, billing frequency, taxes, and the services included in a purchase will be disclosed before payment is authorized. Published prices may change prospectively, subject to any required notice and existing contractual commitments. You authorize the payment method you provide to be charged for purchases and any recurring charges you separately authorize. If payment fails, we may request updated payment information or pause nonessential services, subject to law.
 
-Unless specifically stated at checkout, the Platform is not insurance, and insurance reimbursement is not promised. Your card may be authorized at checkout and charged when your order is sent to the pharmacy. Refunds of the medical review fee are described in our Return, Refund and Subscription Policy.
+Unless specifically stated at checkout, the Platform is not insurance, and insurance reimbursement is not promised. Your card may be authorized at checkout and charged when your order is sent to the pharmacy. Refunds of the medical review fee are described in our [Cancellation, Refund and Subscription Policy](../return-refund-subscription-policy/).
+
+Shipping is free on every order. There is no shipping charge at checkout.
 
 ## 9. Subscriptions and Automatic Renewal
-Some programs may be sold as recurring subscriptions. If you select one, checkout must clearly disclose the amount and frequency of recurring charges, the renewal date or method of calculating it, any minimum commitment, and how to cancel. Your affirmative consent to recurring billing will be obtained as required by law. You may cancel future renewals using the cancellation method disclosed at enrollment, subject to any lawful cutoff disclosed before purchase. Canceling a subscription does not automatically cancel a prescription already being processed or refund a charge already incurred.
+Some programs may be sold as recurring subscriptions. If you select one, checkout must clearly disclose the amount and frequency of recurring charges, the renewal date or method of calculating it, any minimum commitment, and how to cancel. Your affirmative consent to recurring billing will be obtained as required by law. You may cancel future renewals at any time using the steps below, subject to the 48-hour cutoff disclosed before purchase. Canceling a subscription does not automatically cancel a prescription already being processed or refund a charge already incurred.
 
-Monthly plans renew each month until cancelled, with no minimum commitment. Prepaid 3-month and 6-month plans are billed in full at the start and renew at the end of the term unless cancelled. To stop the next charge, cancel by phone or email at least 48 hours before your next billing date. Full details are in our Return, Refund and Subscription Policy.
+Monthly plans renew each month until cancelled, with no minimum commitment. Prepaid 3-month and 6-month plans are billed in full at the start and renew at the end of the term unless cancelled. To stop the next charge, cancel at least 48 hours before your next billing date.
+
+### How to cancel
+- **Call** [888-423-5988](tel:8884235988), or **email** [info@tamlongevity.com](mailto:info@tamlongevity.com) with the subject line "Cancel My Order" or "Cancel My Plan".
+- Give your full name, the email address and phone number on your account, your order number if you have it, the treatment, and whether you want to cancel one order or end your plan.
+- We will confirm your cancellation by email. If you do not receive a confirmation within 2 business days, call us.
+
+Section 3 of our [Cancellation, Refund and Subscription Policy](../return-refund-subscription-policy/) has the full steps and deadlines.
 
 ## 10. Cancellations, Returns, and Refunds
-Orders and prescription medications are subject to the separate TAM Longevity Return, Refund and Subscription Policy, which will be presented or linked before purchase. As a general principle, a prescription order may not be cancellable after it has been submitted for pharmacy fulfillment, and dispensed prescription medication generally cannot be returned for resale. Requests concerning damaged, defective, incorrect, missing, or temperature-compromised shipments will be reviewed with the dispensing pharmacy. Nothing in these Terms limits nonwaivable rights under applicable law.
-
+Orders and prescription medications are subject to the separate TAM Longevity [Cancellation, Refund and Subscription Policy](../return-refund-subscription-policy/), which will be presented or linked before purchase. In summary:
+- If a provider does not prescribe your treatment, you receive a full refund.
+- If you cancel after a provider approves your treatment but before the pharmacy fills it, you receive a refund minus a $50 provider review fee.
+- Once the pharmacy has filled or shipped your order, it cannot be cancelled, refunded or returned, because dispensed prescription medication cannot be restocked or resold.
+- Damaged, incorrect or lost orders reported within 48 hours of delivery are replaced or refunded once the problem is confirmed.
+- To cancel, follow the steps in Section 9 above. Nothing in these Terms limits nonwaivable rights under applicable law.
 
 ## 11. Shipping, Delivery, and Storage
-After an eligible prescription is received and approved for fulfillment, typical pharmacy processing may take approximately 24 to 48 hours, but this is an estimate, not a guarantee of dispatch or delivery. Carrier transit, weekends, holidays, inventory, weather, and destination may affect timing. Shipping is performed by the applicable dispensing pharmacy or its fulfillment partners where legally permitted.
+After an eligible prescription is received and approved for fulfillment, typical pharmacy processing may take approximately 24 to 48 hours, but this is an estimate, not a guarantee of dispatch or delivery. Carrier transit, weekends, holidays, inventory, weather, and destination may affect timing. Shipping is free on every order and is performed by the applicable dispensing pharmacy or its fulfillment partners where legally permitted. See our [Shipping Policy](../shipping-policy/).
 
 Some medications require temperature-controlled packaging. Ice packs may thaw during transit without necessarily indicating a problem, but suitability for use depends on the specific medication, validated packaging, transit time, and temperature conditions. Promptly follow the product-specific storage instructions and contact the dispensing pharmacy if a package is delayed, damaged, incorrect, or appears to have been exposed to unsuitable temperatures. Do not use a medication of uncertain integrity until the dispensing pharmacy provides guidance.
 

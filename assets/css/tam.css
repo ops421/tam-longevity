@@ -71,3 +71,14 @@
 /* ---------- Also-known-as names ---------- */
 .aka { margin: -.2em 0 .5em; font: italic 600 1rem/1.4 var(--display); color: var(--gold-deep); }
 .formula-aka { margin: -.1em 0 .35em; font-size: .85rem; font-style: italic; color: var(--body); }
+
+/* ---------- Free shipping (site.json announcement, priceShippingNote) ---------- */
+.announce { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 7px 16px; background: var(--gold); color: var(--ink); font-size: .86rem; text-align: center; }
+.announce .ico { width: 17px; height: 17px; flex: none; }
+.announce strong { font-weight: 700; }
+.ship-note { display: flex; align-items: center; gap: 7px; margin: 8px 0 0; font-weight: 700; color: var(--gold-deep); font-size: .92rem; }
+.ship-note .ico { width: 18px; height: 18px; flex: none; }
+
+/* ---------- Legal step headings ---------- */
+.legal h3 { margin: 1.3em 0 .4em; font-size: 1.05rem; }
+.legal a { color: var(--gold-deep); }

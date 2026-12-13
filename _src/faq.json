@@ -117,6 +117,7 @@
       {
         "q": "How is my medication shipped?",
         "a": [
+          "<strong>Shipping is free on every order</strong>.",
           "Medications are packaged according to their specific storage and transportation requirements.",
           "Certain medications require temperature-controlled packaging, while others may be shipped without refrigeration.",
           "Your shipment will include applicable medication storage and handling instructions."
@@ -157,47 +158,58 @@
       {
         "q": "What is your refund policy?",
         "a": [
-          "Prescription medications are prepared and dispensed for individual patients and generally cannot be returned or refunded once an order has been sent to the pharmacy for fulfillment.",
-          "Orders may be canceled before they are submitted to the pharmacy for filling.",
-          "Refund requests involving damaged, defective, or incorrect medication are reviewed individually.",
-          "Please see our full <a href=\"{r}return-refund-subscription-policy/\">Return, Refund and Subscription Policy</a> for additional details."
+          "If a provider does not prescribe your treatment, you receive a full refund.",
+          "If you cancel after a provider approves your treatment but before the pharmacy fills it, you receive a refund minus a $50 provider review fee.",
+          "Once the pharmacy has filled or shipped your order, it cannot be refunded or returned, except for damaged, incorrect or lost orders reported within 48 hours.",
+          "Please see our full <a href=\"{r}return-refund-subscription-policy/\">Cancellation, Refund and Subscription Policy</a> for details."
         ]
       },
       {
         "q": "Can I cancel my order?",
         "a": [
-          "You may request cancellation before your order has been submitted to the pharmacy for filling.",
-          "Once an order has been submitted to the pharmacy, cancellation may no longer be possible.",
-          "If cancellation is approved before pharmacy fulfillment begins, eligible payments will be refunded to the original payment method."
+          "Yes. Before provider review you can cancel for a full refund.",
+          "After your provider approves treatment but before the pharmacy fills it, you can cancel for a refund minus a $50 provider review fee.",
+          "Once the pharmacy has filled or shipped your order, it can no longer be cancelled.",
+          "To cancel, call <a href=\"tel:8884235988\">888-423-5988</a> or email <a href=\"mailto:info@tamlongevity.com\">info@tamlongevity.com</a> with the subject line \"Cancel My Order\" or \"Cancel My Plan\". Include your name, the email and phone number on your account, your order number if you have it, and what you want to cancel. We confirm every cancellation by email."
+        ]
+      },
+      {
+        "q": "How do I cancel my order or plan?",
+        "a": [
+          "Call <a href=\"tel:8884235988\">888-423-5988</a>, or email <a href=\"mailto:info@tamlongevity.com\">info@tamlongevity.com</a> with the subject line \"Cancel My Order\" or \"Cancel My Plan\".",
+          "Tell us your full name, the email address and phone number on your account, your order number if you have it, the treatment, and whether you want to cancel one order or end your plan.",
+          "We will email you to confirm the cancellation and whether a refund applies. If you do not hear from us within 2 business days, call us.",
+          "To stop your next charge, cancel at least 48 hours before your next billing date.",
+          "Step-by-step directions and deadlines are in Section 3 of our <a href=\"{r}return-refund-subscription-policy/\">Cancellation, Refund and Subscription Policy</a>."
         ]
       },
       {
         "q": "What if my provider determines I am not eligible for treatment?",
         "a": [
-          "If your provider determines that prescription treatment is not medically appropriate, no medication will be dispensed.",
-          "Any refund eligibility for payments already collected will be governed by the terms disclosed at checkout and our Refund Policy."
+          "If your provider determines that prescription treatment is not medically appropriate, no medication is dispensed and you receive a full refund of that order."
         ]
       },
       {
         "q": "Can I return unused medication?",
         "a": [
-          "For safety and regulatory reasons, prescription medications generally cannot be returned after dispensing.",
-          "If you receive incorrect, damaged, or defective medication, contact our support team for assistance."
+          "For safety and under state pharmacy rules, prescription medications cannot be returned after dispensing.",
+          "If you receive incorrect, damaged, or defective medication, contact us within 48 hours of delivery and we will replace it or refund you once the problem is confirmed."
         ]
       },
       {
         "q": "How do I request a refund?",
         "a": [
-          "Contact {brand} customer support with your order number, purchase date, and a description of the issue.",
-          "Supporting photographs or additional documentation may be requested.",
-          "Refund requests are reviewed individually in accordance with our Refund Policy."
+          "Contact {brand} customer support at <a href=\"tel:8884235988\">888-423-5988</a> or <a href=\"mailto:info@tamlongevity.com\">info@tamlongevity.com</a> with your order number, purchase date, and a description of the issue.",
+          "For damaged or incorrect orders, include photographs of the shipment and label.",
+          "Approved refunds are issued within 5 business days to your original payment method."
         ]
       },
       {
         "q": "Will my subscription automatically renew?",
         "a": [
-          "If you enroll in a subscription or recurring treatment program, the renewal schedule, payment amount, and cancellation terms will be disclosed before enrollment.",
-          "You can review your subscription terms and available cancellation options through the applicable patient account or support channel."
+          "Yes. Monthly plans renew each month and prepaid 3-month and 6-month plans renew at the end of the term until you cancel. Monthly plans have no minimum commitment.",
+          "Cancel at least 48 hours before your next billing date to stop the next charge.",
+          "If you cancel a prepaid plan early, months that have not shipped are refunded, less the prepay discount on months already shipped. We email a reminder before 6-month plans renew."
         ]
       }
     ]

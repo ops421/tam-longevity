@@ -953,14 +953,21 @@
       "remedoraFee": 30
     },
     "bpc-157-tb-500": {
-      "unit": "per bottle",
+      "unit": "per month",
       "states": "Not available in Puerto Rico",
       "rows": [
+        {
+          "label": "Starting at",
+          "price": 299
+        }
+      ],
+      "remedoraRows": [
         {
           "label": "Strength not captured",
           "cost": null
         }
-      ]
+      ],
+      "matchesCpi": "bask-80"
     },
     "ivermectin": {
       "unit": "per bottle",

@@ -34,7 +34,11 @@
       "slug": "terms-of-use"
     },
     {
-      "label": "Return, Refund and Subscription Policy",
+      "label": "Shipping Policy",
+      "slug": "shipping-policy"
+    },
+    {
+      "label": "Cancellation, Refund and Subscription Policy",
       "slug": "return-refund-subscription-policy"
     }
   ],
@@ -61,5 +65,37 @@
   "portalUrl": "https://app.tamlongevity.com/login",
   "portalLabel": "Patient Login",
   "stateNotice": true,
-  "themeCss": "tam.css"
+  "themeCss": "tam.css",
+  "announcement": "<strong>Free shipping on every order</strong>",
+  "heroPoints": [
+    "<strong>Free shipping on every order</strong>",
+    "Licensed U.S. providers",
+    "No insurance required"
+  ],
+  "priceShippingNote": "<strong>Free shipping on every order</strong>",
+  "shipFaq": {
+    "q": "Where is my medication shipped from?",
+    "a": "If prescribed, your medication is dispensed by a licensed U.S. pharmacy partner, including Rush Pharmacy and Epiq Scripts, and shipped free to your address where permitted by law. Typical pharmacy processing is 24 to 48 hours after prescription approval; carrier delivery times vary."
+  },
+  "nationalAccess": "Patients served in all 50 states through licensed U.S. pharmacy partners, including Rush Pharmacy and Epiq Scripts, with <strong>free shipping on every order</strong>.",
+  "about": {
+    "paras": [
+      "{brand} is an online healthcare platform that connects patients with licensed medical providers for personalized medical evaluations, treatment options, and ongoing care.",
+      "When medically appropriate, prescription medications may be dispensed and shipped directly to patients by licensed U.S. pharmacies, with <strong>free shipping on every order</strong>."
+    ],
+    "network": [
+      [
+        "Provider network.",
+        "{brand} works with <a href=\"https://locumtele.org/\" rel=\"noopener\" target=\"_blank\">LocumTele</a>, a healthcare provider network that connects patients with licensed medical professionals for telehealth evaluations and treatment planning. Prescribing decisions are made independently by licensed healthcare providers based on each patient's medical needs."
+      ],
+      [
+        "Pharmacy partners.",
+        "Prescriptions are fulfilled by licensed U.S. pharmacy partners, including <a href=\"https://rushpharmacy.com/\" rel=\"noopener\" target=\"_blank\">Rush Pharmacy</a> and <a href=\"https://epiqscripts.com/\" rel=\"noopener\" target=\"_blank\">Epiq Scripts</a>. The dispensing pharmacy may vary based on your location, medication availability, and applicable state requirements."
+      ],
+      [
+        "Where we serve.",
+        "{brand} serves patients in all 50 U.S. states through its network of licensed healthcare providers and pharmacy partners. Specific treatments and medications may not be available in every state."
+      ]
+    ]
+  }
 }
