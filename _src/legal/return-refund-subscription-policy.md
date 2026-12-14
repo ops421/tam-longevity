@@ -34,7 +34,7 @@ We will email you to confirm your cancellation and tell you whether a refund app
 ### Deadlines
 - **To stop your next monthly charge:** cancel at least 48 hours before your next billing date.
 - **To stop a prepaid 3-month or 6-month plan from renewing:** cancel at least 48 hours before the plan's renewal date.
-- **To stop a 12-month subscription from renewing:** cancel at least 7 days before the renewal date. Section 9 explains 12-month plans.
+- **To stop a 12-month subscription from renewing:** cancel at least 48 hours before the renewal date. Section 9 explains 12-month plans.
 - **To cancel an order for a refund:** cancel before the pharmacy fills it. Section 5 explains what is refunded at each stage.
 - Requests are timed by when we receive them. A cancellation does not stop an order the pharmacy has already filled or shipped.
 
@@ -68,7 +68,7 @@ Some treatments are offered as prepaid 3-month, 6-month or 12-month plans at a d
 12-month plans are billed in full at checkout (prepaid) or once per 12-month term (subscription). Medication ships in installments over the term.
 - You may cancel future shipments at any time by contacting support before your next shipment is sent to the pharmacy, following the steps in Section 3.
 - Refunds for unshipped months follow the prepaid plan terms in Section 8.
-- 12-month subscriptions renew automatically at the end of the term unless cancelled at least 7 days before the renewal date. We will email you a reminder at least 14 days before renewal.
+- 12-month subscriptions renew automatically at the end of the term unless cancelled at least 48 hours before the renewal date. We will email you a reminder at least 14 days before renewal.
 - If your provider changes or stops your prescription during the term, unshipped months are refunded in full.
 
 ## 10. Our Satisfaction Guarantee
